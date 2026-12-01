@@ -58,6 +58,9 @@ members:
 - name: Sue Rezin
   role: member
   person_id: ocd-person/a1ac69ba-49db-4529-926f-999e73ef9654
+- name: Paul Jacobs
+  role: member
+  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 other_names:
 - name: Senate Committee on Energy and Public Utilities
 - name: Senate Energy and Public Utilities
