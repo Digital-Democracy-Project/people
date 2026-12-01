@@ -40,6 +40,9 @@ members:
 - name: Willie Preston
   role: member
   person_id: ocd-person/34274113-7ea1-4e6e-aa7a-da2c9d1037b4
+- name: Paul Jacobs
+  role: member
+  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 other_names:
 - name: Senate Commerce
 - name: Senate Commerce Committee
