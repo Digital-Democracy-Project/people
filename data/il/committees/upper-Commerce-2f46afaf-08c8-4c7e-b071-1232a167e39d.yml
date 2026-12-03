@@ -31,6 +31,9 @@ members:
 - name: Mike Hastings
   role: member
   person_id: ocd-person/fb433923-65ca-475a-b106-7293c3483c57
+- name: Paul Jacobs
+  role: member
+  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 - name: Steve Stadelman
   role: member
   person_id: ocd-person/ba9c4927-bf9b-4bd5-879f-c515a12a046c
@@ -40,9 +43,6 @@ members:
 - name: Willie Preston
   role: member
   person_id: ocd-person/34274113-7ea1-4e6e-aa7a-da2c9d1037b4
-- name: Paul Jacobs
-  role: member
-  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 other_names:
 - name: Senate Commerce
 - name: Senate Commerce Committee

@@ -16,9 +16,6 @@ members:
 - name: Robert Peters
   role: vice chair
   person_id: ocd-person/86ee52dd-dc32-4895-bf16-746eb76df012
-- name: Paul Jacobs
-  role: republican spokesperson
-  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 - name: Bill Cunningham
   role: member
   person_id: ocd-person/5fe6a4a5-da36-4fa0-8c36-739648b9ce0c
@@ -28,6 +25,9 @@ members:
 - name: Emil Jones
   role: member
   person_id: ocd-person/05030c23-9600-4d1c-ab77-46c17aec2059
+- name: Paul Jacobs
+  role: member
+  person_id: ocd-person/2febe0de-8b57-43c9-b8cd-a5363af4eae3
 other_names:
 - name: Senate Committee on Tourism Special
 - name: Senate Tourism Special
