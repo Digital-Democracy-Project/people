@@ -112,10 +112,10 @@ ms:
   vacancies:
   - chamber: lower
     district: '70'
-    vacant_until: 2026-12-02
+    vacant_until: 2027-01-05
   - chamber: lower
     district: '77'
-    vacant_until: 2026-12-02
+    vacant_until: 2027-01-05
   - chamber: upper
     district: '34'
     vacant_until: 2027-03-10
