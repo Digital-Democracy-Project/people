@@ -10,7 +10,6 @@ party:
 - name: Republican
 roles:
 - start_date: 2026-11-30
-  end_date: 2027-01-03
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/government
   district: Oklahoma
