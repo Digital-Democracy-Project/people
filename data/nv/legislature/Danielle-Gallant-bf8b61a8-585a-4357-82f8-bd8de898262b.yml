@@ -7,6 +7,11 @@ image: http://leg.state.nv.us/Session/82nd2023/legislators/Assembly/Images/Galla
 party:
 - name: Republican
 roles:
+- start_date: 2022-11-09
+  end_date: 2026-11-18
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nv/government
+  district: '23'
 - start_date: 2026-11-04
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:nv/government
