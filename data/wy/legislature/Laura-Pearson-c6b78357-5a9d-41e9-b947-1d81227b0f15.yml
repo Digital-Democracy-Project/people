@@ -1,9 +1,9 @@
 id: ocd-person/c6b78357-5a9d-41e9-b947-1d81227b0f15
-name: Laura Taliaferro
+name: Laura Pearson
 given_name: Laura
-family_name: Taliaferro
+family_name: Pearson
 gender: Female
-email: Laura.Taliaferro@wyoleg.gov
+email: laura.pearson@wyoleg.gov
 image: https://wyoleg.gov/LegislatorSummary/Photos/68th-PearsonLaura.jpg
 party:
 - name: Republican
@@ -25,6 +25,7 @@ other_names:
 - name: L. Pearson
 - name: L.T. Pearson
 - name: Laura Pearson
+- name: Laura Taliaferro
 - name: Laura Taliaferro Pearson
 - name: Pearson
 - name: Pearson, L

@@ -41,10 +41,10 @@ sources:
 - url: https://www.wyoleg.gov/Legislators/2026/S/434
 - url: https://wyoleg.gov/Legislators/2019/R/434
 - url: https://wyoleg.gov/Legislators/2021/R/434
+- url: https://wyoleg.gov/Legislators/2025/S/434
 - url: https://wyoleg.gov/LsoService/api/legislator/2021/S
 - url: https://wyoleg.gov/LsoService/api/legislator/2023/S
 - url: https://wyoleg.gov/LsoService/api/legislator/434
-- url: https://wyoleg.gov/Legislators/2025/S/434
 extras:
   county: Natrona County
   education:
