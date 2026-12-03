@@ -1,0 +1,18 @@
+id: ocd-person/e0e8fc51-dbab-4fda-a1e9-e9f5ffebf437
+name: Bob McLean
+given_name: Bob
+family_name: McLean
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Belknap 6
+other_names:
+- name: McLean, B.
+- name: B. McLean
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-belknap.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm
