@@ -25,7 +25,10 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:az/government
   district: '14'
-offices: []
+offices:
+- classification: capitol
+  address: Room 225, 1700 W. Washington St., Phoenix, AZ 85007
+  voice: 602-926-5895
 links:
 - url: https://www.azleg.gov/house-member/?legislature=55&legislator=2053
 - url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2309
