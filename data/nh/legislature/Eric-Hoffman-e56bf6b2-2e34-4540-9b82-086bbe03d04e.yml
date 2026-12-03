@@ -1,0 +1,18 @@
+id: ocd-person/e56bf6b2-2e34-4540-9b82-086bbe03d04e
+name: Eric Hoffman
+given_name: Eric
+family_name: Hoffman
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Belknap 5
+other_names:
+- name: Hoffman, E.
+- name: E. Hoffman
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-belknap.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm

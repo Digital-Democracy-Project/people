@@ -1,0 +1,18 @@
+id: ocd-person/bb6bad56-5c52-4ddf-81bd-cc82ac18fa93
+name: Richard Umiker
+given_name: Richard
+family_name: Umiker
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Coos 6
+other_names:
+- name: Umiker, R.
+- name: R. Umiker
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-coos.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm
