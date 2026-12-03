@@ -131,17 +131,11 @@ nh:
     district: Belknap 2
     vacant_until: 2027-02-03
   - chamber: lower
-    district: Belknap 6
-    vacant_until: 2027-01-01
-  - chamber: lower
     district: Cheshire 1
     vacant_until: 2027-02-03
   - chamber: lower
     district: Rockingham 5
     vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 1
-    vacant_until: 2027-01-01
   - chamber: lower
     district: Hillsborough 24
     vacant_until: 2027-02-03
