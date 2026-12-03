@@ -1,0 +1,18 @@
+id: ocd-person/e8f1b6d5-c701-4e9f-a28b-cf112a81a24a
+name: Robert Richard-Snipes
+given_name: Robert
+family_name: Richard-Snipes
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 40
+other_names:
+- name: Richard-Snipes, R.
+- name: R. Richard-Snipes
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-hillsborough.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm
