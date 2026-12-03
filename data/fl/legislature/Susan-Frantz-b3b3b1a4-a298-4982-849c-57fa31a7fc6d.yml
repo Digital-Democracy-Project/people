@@ -1,0 +1,22 @@
+id: ocd-person/b3b3b1a4-a298-4982-849c-57fa31a7fc6d
+name: Susan Frantz
+given_name: Susan
+family_name: Frantz
+birth_date: 1984-11-30
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '78'
+offices: []
+links:
+- url: https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080&LegislativeTermId=92
+  note: member detail page
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080&LegislativeTermId=92
+  note: member detail page
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result, House District 78
