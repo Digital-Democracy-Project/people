@@ -1,0 +1,15 @@
+id: ocd-person/1d08b9a4-a64a-4c1b-9758-55d52ffd1287
+name: Stephanie Walsh
+given_name: Stephanie
+family_name: Walsh
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '14'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03

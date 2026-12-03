@@ -1,0 +1,26 @@
+id: ocd-person/2e9c0206-d392-48a3-a599-7f6d226527b7
+name: Anna Abeytia
+given_name: Anna
+family_name: Abeytia
+gender: Female
+email: aabeytia@azleg.gov
+image: https://azleg.gov/alisImages/MemberPhotos/57leg/House/ABEYTIA.jpg
+party:
+- name: Democratic
+roles:
+- start_date: 2025-01-13
+  end_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '24'
+links:
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2366
+other_names:
+- name: A. Abeytia
+- name: A.L. Abeytia
+- name: Abeytia, A.
+sources:
+- url: https://ballotpedia.org/Anna_Abeytia
+- url: https://en.wikipedia.org/wiki/Anna_Abeytia
+- url: https://justfacts.votesmart.org/candidate/biography/205626/anna-abeytia
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2366

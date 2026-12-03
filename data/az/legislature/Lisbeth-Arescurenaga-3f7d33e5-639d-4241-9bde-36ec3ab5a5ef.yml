@@ -1,0 +1,15 @@
+id: ocd-person/3f7d33e5-639d-4241-9bde-36ec3ab5a5ef
+name: Lisbeth Arescurenaga
+given_name: Lisbeth
+family_name: Arescurenaga
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '24'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
