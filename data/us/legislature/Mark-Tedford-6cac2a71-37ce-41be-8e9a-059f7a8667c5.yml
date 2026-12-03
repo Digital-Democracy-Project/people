@@ -9,11 +9,11 @@ party:
 - name: Republican
 roles:
 - start_date: 2022-11-23
-  end_date: 2026-11-28
+  end_date: 2026-11-17
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ok/government
   district: '69'
-- start_date: 2026-11-28
+- start_date: 2026-11-30
   end_date: 2027-01-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government

@@ -1,0 +1,24 @@
+id: ocd-person/b217ec4f-ae84-4e07-9e84-85f8f10bd256
+name: Kristina Gabriel
+given_name: Kristina
+family_name: Gabriel
+email: kristina.gabriel@okhouse.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '77'
+offices:
+- classification: capitol
+  address: Room 500, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7410
+links:
+- url: https://www.okhouse.gov/representatives/kristina-gabriel
+other_names:
+- name: K. Gabriel
+- name: Gabriel, K.
+sources:
+- url: https://www.okhouse.gov/representatives/kristina-gabriel
+- url: https://www.okhouse.gov/posts/news-20261117_1
