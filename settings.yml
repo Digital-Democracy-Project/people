@@ -119,6 +119,14 @@ ms:
   - chamber: upper
     district: '34'
     vacant_until: 2027-03-10
+nv:
+  vacancies:
+  - chamber: upper
+    district: '6'
+    vacant_until: 2027-02-01
+  - chamber: lower
+    district: '3'
+    vacant_until: 2027-02-01
 nc:
   vacancies: []
 nd:
