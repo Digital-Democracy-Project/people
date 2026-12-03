@@ -1,0 +1,19 @@
+id: ocd-person/df9bf412-6121-4015-adf1-01604a597145
+name: Scott Sakakihara
+given_name: Scott
+family_name: Sakakihara
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '10'
+offices: []
+links:
+- url: https://sd10.senate.ca.gov/
+sources:
+- url: https://api.sos.ca.gov/returns/state-senate/district/10
+- url: https://clerk.assembly.ca.gov/sites/clerk.assembly.ca.gov/files/ARTICLE_IV_Session_2017-18.pdf
+- url: https://www.senate.ca.gov/senators
+- url: https://rafu.com/2026/05/scott-sakakihara-running-for-state-senate-in-bay-area/
