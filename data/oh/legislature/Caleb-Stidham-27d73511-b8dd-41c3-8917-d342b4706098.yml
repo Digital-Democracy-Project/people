@@ -1,0 +1,23 @@
+id: ocd-person/27d73511-b8dd-41c3-8917-d342b4706098
+name: Caleb Stidham
+given_name: Caleb
+family_name: Stidham
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-10
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '89'
+offices:
+- classification: capitol
+  address: 77 S. High St. 10th Floor, Columbus, OH 43215
+links:
+- url: https://ohiohouse.gov/members/caleb-stidham
+other_names:
+- name: Stidham, C.
+- name: C. Stidham
+sources:
+- url: https://ohiohouse.gov/members/caleb-stidham
+- url: https://ohiohouse.gov/members/caleb-stidham/news/caleb-stidham-appointed-as-state-representative-for-the-89th-house-district-149413
+- url: https://www.legislature.ohio.gov/legislators/house-directory
