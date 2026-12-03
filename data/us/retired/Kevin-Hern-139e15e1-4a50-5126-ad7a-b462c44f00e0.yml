@@ -10,10 +10,11 @@ party:
 - name: Republican
 roles:
 - start_date: 2025-01-03
-  end_date: 2027-01-03
+  end_date: 2026-11-27
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: OK-1
+  end_reason: Resigned
 - start_date: 2023-01-03
   end_date: 2025-01-03
   type: lower
@@ -75,6 +76,7 @@ other_identifiers:
 - scheme: wikidata
   identifier: Q58333614
 sources:
+- url: https://clerk.house.gov/members/H001082
 - url: https://ballotpedia.org/Kevin_Hern
 - url: https://en.wikipedia.org/wiki/Kevin_Hern
 - url: https://hern.house.gov
