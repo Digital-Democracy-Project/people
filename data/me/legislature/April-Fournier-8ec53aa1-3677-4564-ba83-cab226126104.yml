@@ -1,0 +1,15 @@
+id: ocd-person/8ec53aa1-3677-4564-ba83-cab226126104
+name: April Fournier
+given_name: April
+family_name: Fournier
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '114'
+other_names:
+- name: FOURNIER of Portland
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

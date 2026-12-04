@@ -1,0 +1,17 @@
+id: ocd-person/2fd29433-a25e-4191-a125-49347458a63e
+name: Marshall Rawson
+given_name: Marshall
+family_name: Rawson
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '10'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

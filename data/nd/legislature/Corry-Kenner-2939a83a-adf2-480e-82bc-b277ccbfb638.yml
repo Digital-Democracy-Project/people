@@ -1,0 +1,21 @@
+id: ocd-person/2939a83a-adf2-480e-82bc-b277ccbfb638
+name: Corry Kenner
+given_name: Corry
+family_name: Kenner
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '15'
+links:
+- url: https://ndlegis.gov/biography/corry-g-kenner
+other_names:
+- name: Corry G. Kenner
+sources:
+- url: https://ndlegis.gov/biography/corry-g-kenner
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

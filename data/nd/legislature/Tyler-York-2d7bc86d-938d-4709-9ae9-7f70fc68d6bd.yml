@@ -1,0 +1,19 @@
+id: ocd-person/2d7bc86d-938d-4709-9ae9-7f70fc68d6bd
+name: Tyler York
+given_name: Tyler
+family_name: York
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '43'
+links:
+- url: https://ndlegis.gov/biography/tyler-york
+sources:
+- url: https://ndlegis.gov/biography/tyler-york
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

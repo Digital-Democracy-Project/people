@@ -1,0 +1,15 @@
+id: ocd-person/45e72ecd-9dee-4e2d-ae7e-ab462db8cca6
+name: Sierra McNeil
+given_name: Sierra
+family_name: McNeil
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '195'
+links:
+- url: https://www.palegis.us/house/members/bio/2073/rep-s-mcneil
+sources:
+- url: https://www.palegis.us/house/members

@@ -1,0 +1,15 @@
+id: ocd-person/b8a5b689-0bdd-4818-832a-ddf5cc81259a
+name: Timothy Becker
+given_name: Timothy
+family_name: Becker
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '83'
+other_names:
+- name: BECKER of Bridgton
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
