@@ -1,0 +1,15 @@
+id: ocd-person/e4540787-fe2d-4f09-91e5-90318b868e0d
+name: Melissa G. Brewer
+given_name: Melissa
+family_name: Brewer
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '130'
+links:
+- url: https://www.palegis.us/house/members/bio/2069/rep-brewer
+sources:
+- url: https://www.palegis.us/house/members

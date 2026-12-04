@@ -1,0 +1,17 @@
+id: ocd-person/5efdefb7-b6da-4224-a9d4-d0ea360a8376
+name: Chris Nocco
+given_name: Chris
+family_name: Nocco
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '21'
+offices: []
+sources:
+- url: https://www.flsenate.gov/Senators/
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateSenator
+  note: official 2026 general election result

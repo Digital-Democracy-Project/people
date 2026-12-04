@@ -1,0 +1,19 @@
+id: ocd-person/2ae207d2-7caa-4b00-902c-db96775cbed9
+name: Chris Tiongson
+given_name: Chris
+family_name: Tiongson
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '41'
+links:
+- url: https://ndlegis.gov/biography/chris-tiongson
+sources:
+- url: https://ndlegis.gov/biography/chris-tiongson
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results
