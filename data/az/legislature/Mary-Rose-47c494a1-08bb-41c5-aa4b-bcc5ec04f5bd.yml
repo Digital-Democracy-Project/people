@@ -1,0 +1,15 @@
+id: ocd-person/47c494a1-08bb-41c5-aa4b-bcc5ec04f5bd
+name: Mary Rose
+given_name: Mary
+family_name: Rose
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '14'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
