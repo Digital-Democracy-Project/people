@@ -1,0 +1,13 @@
+id: ocd-person/cc66f099-a01e-44c6-948d-7d28a7d9d750
+name: Ryan Turner
+given_name: Ryan
+family_name: Turner
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '41'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

@@ -1,0 +1,13 @@
+id: ocd-person/e7e4ccbd-b0d9-4df7-a7e6-e9a5679102a9
+name: Kevin Ford
+given_name: Kevin
+family_name: Ford
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '42'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_5.html

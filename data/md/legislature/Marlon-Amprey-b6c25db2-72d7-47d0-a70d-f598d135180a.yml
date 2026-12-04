@@ -9,7 +9,12 @@ image: http://mgaleg.maryland.gov/2021RS/images/amprey01.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '40'
 - start_date: 2021-01-13
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '40'

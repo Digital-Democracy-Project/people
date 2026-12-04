@@ -9,7 +9,12 @@ image: https://mgaleg.maryland.gov/2025RS/images/barnes.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '21'
 - start_date: 2007-01-10
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '21'
