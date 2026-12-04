@@ -21,15 +21,6 @@ co:
   vacancies: []
 fl:
   vacancies:
-  - chamber: lower
-    district: '55'
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: '113'
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: '116'
-    vacant_until: 2027-02-27
   - chamber: upper
     district: '39'
     vacant_until: 2027-02-27
@@ -180,14 +171,6 @@ oh:
   vacancies:
   - chamber: upper
     district: '13'
-    vacant_until: 2027-02-03
-ok:
-  vacancies:
-  - chamber: lower
-    district: 99
-    vacant_until: 2027-02-03
-  - chamber: upper
-    district: '24'
     vacant_until: 2027-02-03
 ri:
   vacancies:
