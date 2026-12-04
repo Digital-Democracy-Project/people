@@ -1,0 +1,13 @@
+id: ocd-person/c25ad864-3830-4201-85ae-bc143a7c4e79
+name: Ken McCool
+given_name: Ken
+family_name: McCool
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '105'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

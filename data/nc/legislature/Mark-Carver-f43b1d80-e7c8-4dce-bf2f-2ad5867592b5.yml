@@ -1,0 +1,15 @@
+id: ocd-person/f43b1d80-e7c8-4dce-bf2f-2ad5867592b5
+name: Mark Carver
+given_name: Mark
+family_name: Carver
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '109'
+other_names:
+- name: Mark D. Carver
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
