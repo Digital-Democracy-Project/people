@@ -6,6 +6,10 @@ image: http://www.house.ga.gov/SiteCollectionImages/ClarkJosh772.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '100'
 - start_date: '2011-01-01'
   end_date: '2014-12-31'
   type: lower

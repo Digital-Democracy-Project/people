@@ -1,0 +1,14 @@
+id: ocd-person/f9ebadfa-61c5-499f-9942-09f64f4548e1
+name: Scott Soracco
+given_name: Scott
+family_name: Soracco
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '29'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results
