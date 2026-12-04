@@ -1,0 +1,13 @@
+id: ocd-person/faf267c9-3251-4bf2-9e3e-9b8c39449470
+name: Virginia Stapleton
+given_name: Virginia
+family_name: Stapleton
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '11'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY

@@ -1,0 +1,13 @@
+id: ocd-person/cdacd043-1128-485d-863a-1951ca1e878e
+name: Tammy Carpenter
+given_name: Tammy
+family_name: Carpenter
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '27'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY
