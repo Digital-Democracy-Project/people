@@ -1,0 +1,13 @@
+id: ocd-person/50d92a55-eabe-4cb0-824c-21b281779c6c
+name: Andrew Torbett
+given_name: Andrew
+family_name: Torbett
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '31'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

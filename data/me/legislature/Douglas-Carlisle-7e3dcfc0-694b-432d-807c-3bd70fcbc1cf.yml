@@ -1,0 +1,13 @@
+id: ocd-person/7e3dcfc0-694b-432d-807c-3bd70fcbc1cf
+name: Douglas Carlisle
+given_name: Douglas
+family_name: Carlisle
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '5'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

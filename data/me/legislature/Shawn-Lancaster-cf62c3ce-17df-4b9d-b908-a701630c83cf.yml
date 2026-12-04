@@ -1,0 +1,13 @@
+id: ocd-person/cf62c3ce-17df-4b9d-b908-a701630c83cf
+name: Shawn Lancaster
+given_name: Shawn
+family_name: Lancaster
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '32'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

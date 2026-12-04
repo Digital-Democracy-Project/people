@@ -1,0 +1,13 @@
+id: ocd-person/8faf4184-1aa0-45d1-ab4c-cbeaf8184a63
+name: Kiernan Majerus-Collins
+given_name: Kiernan
+family_name: Majerus-Collins
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '95'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

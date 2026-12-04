@@ -1,0 +1,13 @@
+id: ocd-person/85955adf-15d2-455f-be1f-0cee5442cd92
+name: Michael R. Scott
+given_name: Michael
+family_name: R. Scott
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '20'
+sources:
+- url: https://legislature.maine.gov/senate/senators/9536

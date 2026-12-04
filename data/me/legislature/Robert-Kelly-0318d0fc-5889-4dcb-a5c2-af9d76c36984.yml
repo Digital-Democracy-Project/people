@@ -1,0 +1,13 @@
+id: ocd-person/0318d0fc-5889-4dcb-a5c2-af9d76c36984
+name: Robert Kelly
+given_name: Robert
+family_name: Kelly
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '131'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

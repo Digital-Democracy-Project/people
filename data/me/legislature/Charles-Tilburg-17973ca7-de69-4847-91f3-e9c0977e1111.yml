@@ -1,0 +1,13 @@
+id: ocd-person/17973ca7-de69-4847-91f3-e9c0977e1111
+name: Charles Tilburg
+given_name: Charles
+family_name: Tilburg
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '137'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

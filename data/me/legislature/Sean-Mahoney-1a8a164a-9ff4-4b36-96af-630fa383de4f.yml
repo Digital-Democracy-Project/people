@@ -1,0 +1,13 @@
+id: ocd-person/1a8a164a-9ff4-4b36-96af-630fa383de4f
+name: Sean Mahoney
+given_name: Sean
+family_name: Mahoney
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '112'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

@@ -1,0 +1,13 @@
+id: ocd-person/2d02c524-581d-4540-a29e-229502ec22d9
+name: Kristin Davis
+given_name: Kristin
+family_name: Davis
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '145'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

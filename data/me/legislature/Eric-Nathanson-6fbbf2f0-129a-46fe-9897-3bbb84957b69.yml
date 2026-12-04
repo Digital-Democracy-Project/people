@@ -1,0 +1,13 @@
+id: ocd-person/6fbbf2f0-129a-46fe-9897-3bbb84957b69
+name: Eric Nathanson
+given_name: Eric
+family_name: Nathanson
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '124'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

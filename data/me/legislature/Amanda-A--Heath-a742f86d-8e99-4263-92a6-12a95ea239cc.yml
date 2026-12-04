@@ -1,0 +1,13 @@
+id: ocd-person/a742f86d-8e99-4263-92a6-12a95ea239cc
+name: Amanda A. Heath
+given_name: Amanda
+family_name: A. Heath
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '15'
+sources:
+- url: https://legislature.maine.gov/senate/senators/9536

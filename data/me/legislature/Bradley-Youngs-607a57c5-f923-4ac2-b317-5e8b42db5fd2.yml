@@ -1,0 +1,13 @@
+id: ocd-person/607a57c5-f923-4ac2-b317-5e8b42db5fd2
+name: Bradley Youngs
+given_name: Bradley
+family_name: Youngs
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '106'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

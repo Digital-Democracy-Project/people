@@ -1,0 +1,13 @@
+id: ocd-person/b58fcc48-7a62-4e61-b9c5-ac65de75709e
+name: Kerryl Clement
+given_name: Kerryl
+family_name: Clement
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '96'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

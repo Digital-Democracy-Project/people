@@ -1,0 +1,13 @@
+id: ocd-person/f41321d9-4e46-460f-9afe-281186ed2093
+name: Adrienne Volpe
+given_name: Adrienne
+family_name: Volpe
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '85'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

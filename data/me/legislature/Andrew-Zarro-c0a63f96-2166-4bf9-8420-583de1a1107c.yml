@@ -1,0 +1,13 @@
+id: ocd-person/c0a63f96-2166-4bf9-8420-583de1a1107c
+name: Andrew Zarro
+given_name: Andrew
+family_name: Zarro
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '115'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

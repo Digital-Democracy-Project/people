@@ -1,0 +1,13 @@
+id: ocd-person/a8bd0c35-3bf4-407a-b04b-b1efe9dd69f9
+name: Michael Dixon
+given_name: Michael
+family_name: Dixon
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '119'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

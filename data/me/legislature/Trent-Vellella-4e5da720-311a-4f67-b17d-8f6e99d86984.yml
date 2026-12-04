@@ -1,0 +1,13 @@
+id: ocd-person/4e5da720-311a-4f67-b17d-8f6e99d86984
+name: Trent Vellella
+given_name: Trent
+family_name: Vellella
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '49'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

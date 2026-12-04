@@ -1,0 +1,13 @@
+id: ocd-person/5a6e347b-c016-43aa-a2d6-0acf550a6275
+name: Alexandros Orestis
+given_name: Alexandros
+family_name: Orestis
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '150'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

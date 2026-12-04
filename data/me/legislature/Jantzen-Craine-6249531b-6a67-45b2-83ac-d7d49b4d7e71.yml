@@ -1,0 +1,13 @@
+id: ocd-person/6249531b-6a67-45b2-83ac-d7d49b4d7e71
+name: Jantzen Craine
+given_name: Jantzen
+family_name: Craine
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '7'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

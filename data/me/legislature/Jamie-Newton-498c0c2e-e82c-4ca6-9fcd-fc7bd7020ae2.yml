@@ -1,0 +1,13 @@
+id: ocd-person/498c0c2e-e82c-4ca6-9fcd-fc7bd7020ae2
+name: Jamie Newton
+given_name: Jamie
+family_name: Newton
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '139'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

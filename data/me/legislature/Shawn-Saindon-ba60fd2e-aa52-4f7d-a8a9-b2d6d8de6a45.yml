@@ -1,0 +1,13 @@
+id: ocd-person/ba60fd2e-aa52-4f7d-a8a9-b2d6d8de6a45
+name: Shawn Saindon
+given_name: Shawn
+family_name: Saindon
+party:
+- name: Independent
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '44'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

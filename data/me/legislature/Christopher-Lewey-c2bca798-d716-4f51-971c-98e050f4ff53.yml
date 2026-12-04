@@ -1,0 +1,13 @@
+id: ocd-person/c2bca798-d716-4f51-971c-98e050f4ff53
+name: Christopher Lewey
+given_name: Christopher
+family_name: Lewey
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '82'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

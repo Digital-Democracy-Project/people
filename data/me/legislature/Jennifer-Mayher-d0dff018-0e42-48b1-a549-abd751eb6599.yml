@@ -1,0 +1,13 @@
+id: ocd-person/d0dff018-0e42-48b1-a549-abd751eb6599
+name: Jennifer Mayher
+given_name: Jennifer
+family_name: Mayher
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '46'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

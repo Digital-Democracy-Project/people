@@ -1,0 +1,13 @@
+id: ocd-person/6775414c-93fd-4514-8395-e5f2b78d3b5c
+name: Ayn Hanselmann
+given_name: Ayn
+family_name: Hanselmann
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '142'
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

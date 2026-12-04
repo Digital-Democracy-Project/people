@@ -1,0 +1,13 @@
+id: ocd-person/bdbbf442-0b9f-4920-9dbe-85c713086cca
+name: Shanna Cox
+given_name: Shanna
+family_name: Cox
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '21'
+sources:
+- url: https://legislature.maine.gov/senate/senators/9536

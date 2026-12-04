@@ -1,0 +1,13 @@
+id: ocd-person/0b207b80-5c4f-4801-aadb-5e10a58bac48
+name: Elizabeth D. Bosworth
+given_name: Elizabeth
+family_name: D. Bosworth
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '18'
+sources:
+- url: https://legislature.maine.gov/senate/senators/9536
