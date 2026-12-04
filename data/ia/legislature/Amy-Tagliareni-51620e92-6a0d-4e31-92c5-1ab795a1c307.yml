@@ -1,0 +1,13 @@
+id: ocd-person/51620e92-6a0d-4e31-92c5-1ab795a1c307
+name: Amy Tagliareni
+given_name: Amy
+family_name: Tagliareni
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '42'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

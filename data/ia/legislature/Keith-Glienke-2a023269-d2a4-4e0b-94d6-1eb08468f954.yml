@@ -1,0 +1,13 @@
+id: ocd-person/2a023269-d2a4-4e0b-94d6-1eb08468f954
+name: Keith Glienke
+given_name: Keith
+family_name: Glienke
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '5'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

@@ -1,0 +1,13 @@
+id: ocd-person/42dd3414-31d7-408d-bd13-6620e259855f
+name: Dani Ollenburg
+given_name: Dani
+family_name: Ollenburg
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '60'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary
