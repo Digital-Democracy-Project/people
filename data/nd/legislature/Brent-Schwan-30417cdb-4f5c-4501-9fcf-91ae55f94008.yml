@@ -1,0 +1,19 @@
+id: ocd-person/30417cdb-4f5c-4501-9fcf-91ae55f94008
+name: Brent Schwan
+given_name: Brent
+family_name: Schwan
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '26'
+links:
+- url: https://ndlegis.gov/biography/brent-schwan
+sources:
+- url: https://ndlegis.gov/biography/brent-schwan
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

@@ -1,0 +1,17 @@
+id: ocd-person/a001cd7e-daa6-4a8d-9172-787a728a5ad5
+name: Ashley Herrmann
+given_name: Ashley
+family_name: Herrmann
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '69'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

@@ -1,0 +1,15 @@
+id: ocd-person/dede0671-412e-435d-9a7c-87fffe13255e
+name: Rachel Cuevas
+given_name: Rachel
+family_name: Cuevas
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '187'
+links:
+- url: https://www.palegis.us/house/members/bio/2079/rep-cuevas
+sources:
+- url: https://www.palegis.us/house/members

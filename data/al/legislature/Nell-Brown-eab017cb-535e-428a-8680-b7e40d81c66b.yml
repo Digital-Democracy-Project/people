@@ -1,0 +1,14 @@
+id: ocd-person/eab017cb-535e-428a-8680-b7e40d81c66b
+name: Nell Brown
+given_name: Nell
+family_name: Brown
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:al/government
+  district: '15'
+sources:
+- url: https://www.alreporter.com/election-results/176514
+  note: Alabama Secretary of State results for 2026-11-03 general election, via Alabama Political Reporter

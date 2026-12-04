@@ -1,0 +1,15 @@
+id: ocd-person/1b3bb0b1-9fbc-4bc3-9ccd-5d54f0717069
+name: Seven Siegel
+given_name: Seven
+family_name: Siegel
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '109'
+other_names:
+- name: SIEGEL of Gorham
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
