@@ -1,0 +1,15 @@
+id: ocd-person/83b1a5dc-5442-4841-8d34-8fad98868fcb
+name: Judy Trombetta
+given_name: Judy
+family_name: Trombetta
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '166'
+links:
+- url: https://www.palegis.us/house/members/bio/2085/rep-trombetta
+sources:
+- url: https://www.palegis.us/house/members

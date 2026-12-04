@@ -1,0 +1,17 @@
+id: ocd-person/cfbf7ce5-b883-4ae9-93e3-f90db3f7991f
+name: Jarod Fox
+given_name: Jarod
+family_name: Fox
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '39'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result
