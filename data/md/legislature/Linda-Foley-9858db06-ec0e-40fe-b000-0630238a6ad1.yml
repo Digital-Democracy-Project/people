@@ -9,7 +9,12 @@ image: https://mgaleg.maryland.gov/2022RS/images/foley01.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '15'
 - start_date: 2021-12-17
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '15'

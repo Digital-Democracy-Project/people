@@ -1,0 +1,13 @@
+id: ocd-person/b96f6f5e-a9af-4c72-b651-83e30bbdb75a
+name: Adrianne M. Mathis
+given_name: Adrianne M.
+family_name: Mathis
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 29B
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

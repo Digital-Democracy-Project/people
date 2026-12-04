@@ -1,0 +1,13 @@
+id: ocd-person/a0da124e-77db-4cab-b495-8b9c5f28e295
+name: Christa Tichy
+given_name: Christa
+family_name: Tichy
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '19'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

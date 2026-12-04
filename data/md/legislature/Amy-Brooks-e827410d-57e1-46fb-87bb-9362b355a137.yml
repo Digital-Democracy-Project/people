@@ -1,0 +1,13 @@
+id: ocd-person/e827410d-57e1-46fb-87bb-9362b355a137
+name: Amy Brooks
+given_name: Amy
+family_name: Brooks
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '13'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html
