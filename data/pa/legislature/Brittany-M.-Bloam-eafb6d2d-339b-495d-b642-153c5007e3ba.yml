@@ -1,0 +1,15 @@
+id: ocd-person/eafb6d2d-339b-495d-b642-153c5007e3ba
+name: Brittany M. Bloam
+given_name: Brittany
+family_name: Bloam
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '45'
+links:
+- url: https://www.palegis.us/house/members/bio/2081/rep-bloam
+sources:
+- url: https://www.palegis.us/house/members

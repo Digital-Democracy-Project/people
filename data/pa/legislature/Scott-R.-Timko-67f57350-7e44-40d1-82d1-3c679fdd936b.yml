@@ -1,0 +1,15 @@
+id: ocd-person/67f57350-7e44-40d1-82d1-3c679fdd936b
+name: Scott R. Timko
+given_name: Scott
+family_name: Timko
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '12'
+links:
+- url: https://www.palegis.us/house/members/bio/2076/rep-timko
+sources:
+- url: https://www.palegis.us/house/members
