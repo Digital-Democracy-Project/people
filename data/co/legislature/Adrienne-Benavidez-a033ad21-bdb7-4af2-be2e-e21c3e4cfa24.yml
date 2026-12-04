@@ -12,7 +12,6 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
   district: '21'
-  end_date: 2027-01-13
 - end_date: 2023-01-05
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:co/government
