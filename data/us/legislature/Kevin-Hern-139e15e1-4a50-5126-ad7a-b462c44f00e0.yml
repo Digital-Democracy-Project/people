@@ -71,6 +71,8 @@ other_identifiers:
   identifier: '412748'
 - scheme: icpsr
   identifier: '21760'
+- scheme: lis
+  identifier: S442
 - scheme: opensecrets
   identifier: N00040829
 - scheme: pictorial
@@ -81,6 +83,7 @@ other_identifiers:
   identifier: Q58333614
 sources:
 - url: https://clerk.house.gov/members/H001082
+- url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00293.xml
 - url: https://rollcall.com/2026/11/30/oklahomas-armstrong-out-hern-and-tedford-in
 - url: https://ballotpedia.org/Kevin_Hern
 - url: https://en.wikipedia.org/wiki/Kevin_Hern

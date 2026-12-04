@@ -1,0 +1,21 @@
+id: ocd-person/0a1f022b-6863-4d11-9efa-46c668737043
+name: Michael Brittingham
+given_name: Michael
+family_name: Brittingham
+email: michael.brittingham@okhouse.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '19'
+offices:
+- classification: capitol
+  address: Room 304, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7382
+links:
+- url: https://www.okhouse.gov/representatives/michael-brittingham
+sources:
+- url: https://www.okhouse.gov/representatives/michael-brittingham
+- url: https://www.okhouse.gov/posts/news-20261116_2

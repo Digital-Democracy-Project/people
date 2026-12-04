@@ -1,0 +1,17 @@
+id: ocd-person/75119dbe-b736-4a0f-8616-6a3663a6e52c
+name: Anthony Nieves
+given_name: Anthony
+family_name: Nieves
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '47'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

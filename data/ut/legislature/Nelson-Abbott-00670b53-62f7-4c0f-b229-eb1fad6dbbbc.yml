@@ -10,7 +10,6 @@ party:
 - name: Republican
 roles:
 - start_date: 2023-01-01
-  end_date: 2027-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '57'
@@ -50,6 +49,7 @@ other_names:
 - name: Nelson Abbott
 - name: Nelson T. Abbott
 sources:
+- url: https://electionresults.utah.gov/results/public/Utah/elections/General11032026
 - url: https://ballotpedia.org/Nelson_Abbott
 - url: https://en.wikipedia.org/wiki/Nelson_Abbott
 - url: https://house.utah.gov/rep/ABBOTN

@@ -1,0 +1,19 @@
+id: ocd-person/68a65416-30dd-4965-b007-d405d332df4e
+name: Terry Goerger
+given_name: Terry
+family_name: Goerger
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '25'
+links:
+- url: https://ndlegis.gov/biography/terry-goerger
+sources:
+- url: https://ndlegis.gov/biography/terry-goerger
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results
