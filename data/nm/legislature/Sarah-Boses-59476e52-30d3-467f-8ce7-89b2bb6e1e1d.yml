@@ -1,0 +1,15 @@
+id: ocd-person/59476e52-30d3-467f-8ce7-89b2bb6e1e1d
+name: Sarah Boses
+given_name: Sarah
+family_name: Boses
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '50'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
