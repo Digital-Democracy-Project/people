@@ -1,0 +1,13 @@
+id: ocd-person/1418df27-128d-4982-a352-f8a5072915c9
+name: Caroline Eason
+given_name: Caroline
+family_name: Eason
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '110'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
