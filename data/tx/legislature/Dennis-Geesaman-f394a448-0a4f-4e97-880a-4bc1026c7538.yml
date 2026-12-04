@@ -1,0 +1,13 @@
+id: ocd-person/f394a448-0a4f-4e97-880a-4bc1026c7538
+name: Dennis Geesaman
+given_name: Dennis
+family_name: Geesaman
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '85'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

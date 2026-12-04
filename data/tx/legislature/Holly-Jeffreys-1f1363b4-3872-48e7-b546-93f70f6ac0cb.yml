@@ -1,0 +1,13 @@
+id: ocd-person/1f1363b4-3872-48e7-b546-93f70f6ac0cb
+name: Holly Jeffreys
+given_name: Holly
+family_name: Jeffreys
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '86'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

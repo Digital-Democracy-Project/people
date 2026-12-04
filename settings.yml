@@ -185,15 +185,9 @@ ri:
     vacant_until: 2027-01-05
 tx:
   vacancies:
-  - chamber: lower
-    district: '1'
-    vacant_until: 2027-01-12
-  - chamber: lower
-    district: '93'
-    vacant_until: 2027-02-03
   - chamber: upper
     district: '22'
-    vacant_until: 2027-02-03
+    vacant_until: 2027-01-12
 ut:
   vacancies:
   - chamber: lower

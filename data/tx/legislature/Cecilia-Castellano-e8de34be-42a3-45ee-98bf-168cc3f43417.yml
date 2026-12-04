@@ -1,0 +1,13 @@
+id: ocd-person/e8de34be-42a3-45ee-98bf-168cc3f43417
+name: Cecilia Castellano
+given_name: Cecilia
+family_name: Castellano
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '80'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html
