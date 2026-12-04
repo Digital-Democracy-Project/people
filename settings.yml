@@ -178,14 +178,6 @@ oh:
   - chamber: upper
     district: '13'
     vacant_until: 2027-02-03
-ok:
-  vacancies:
-  - chamber: lower
-    district: 99
-    vacant_until: 2027-02-03
-  - chamber: upper
-    district: '24'
-    vacant_until: 2027-02-03
 ri:
   vacancies:
   - chamber: lower
