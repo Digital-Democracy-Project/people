@@ -1,0 +1,21 @@
+id: ocd-person/6b23d4a4-5f10-4a0a-ba66-843e7c6a92b9
+name: Cole Stevens
+given_name: Cole
+family_name: Stevens
+email: cole.stevens@okhouse.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '51'
+offices:
+- classification: capitol
+  address: Room 347, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7405
+links:
+- url: https://www.okhouse.gov/representatives/cole-stevens
+sources:
+- url: https://www.okhouse.gov/representatives/cole-stevens
+- url: https://www.okhouse.gov/posts/news-20261116_2

@@ -1,0 +1,15 @@
+id: ocd-person/80c44120-731b-4ec1-826e-e9609f948ac6
+name: Madison Cook
+given_name: Madison
+family_name: Cook
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '39'
+other_names:
+- name: COOK of Belfast
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

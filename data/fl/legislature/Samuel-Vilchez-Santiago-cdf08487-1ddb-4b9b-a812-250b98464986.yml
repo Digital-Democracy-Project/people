@@ -1,0 +1,17 @@
+id: ocd-person/cdf08487-1ddb-4b9b-a812-250b98464986
+name: Samuel Vilchez Santiago
+given_name: Samuel
+family_name: Vilchez Santiago
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '43'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result
