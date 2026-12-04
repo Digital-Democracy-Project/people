@@ -1,0 +1,13 @@
+id: ocd-person/bd286112-3826-4189-9a04-d1fdd767fa75
+name: Tanner Hesterberg
+given_name: Tanner
+family_name: Hesterberg
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '95'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx
