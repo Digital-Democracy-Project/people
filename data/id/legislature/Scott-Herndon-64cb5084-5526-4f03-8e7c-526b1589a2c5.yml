@@ -8,6 +8,10 @@ image: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/directo
 party:
 - name: Republican
 roles:
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '1'
 - start_date: 2022-12-01
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:id/government

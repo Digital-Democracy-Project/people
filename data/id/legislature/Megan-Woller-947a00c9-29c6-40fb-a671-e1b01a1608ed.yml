@@ -2,7 +2,13 @@ id: ocd-person/947a00c9-29c6-40fb-a671-e1b01a1608ed
 name: Megan Woller
 given_name: Megan
 family_name: Woller
+party:
+- name: Democratic
 roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: 16A
 - start_date: 2026-03-13
   end_date: 2026-03-17
   type: upper
