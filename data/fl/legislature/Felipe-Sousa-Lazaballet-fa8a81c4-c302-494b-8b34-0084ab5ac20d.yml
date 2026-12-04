@@ -1,0 +1,17 @@
+id: ocd-person/fa8a81c4-c302-494b-8b34-0084ab5ac20d
+name: Felipe Sousa Lazaballet
+given_name: Felipe
+family_name: Sousa Lazaballet
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '42'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

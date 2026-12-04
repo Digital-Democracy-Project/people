@@ -1,0 +1,17 @@
+id: ocd-person/87611cb6-ed1f-48db-9092-63e64e27f20f
+name: Jane Aman
+given_name: Jane
+family_name: Aman
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '37'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result
