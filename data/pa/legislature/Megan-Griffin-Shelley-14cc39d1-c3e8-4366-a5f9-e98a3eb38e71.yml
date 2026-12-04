@@ -1,0 +1,15 @@
+id: ocd-person/14cc39d1-c3e8-4366-a5f9-e98a3eb38e71
+name: Megan Griffin-Shelley
+given_name: Megan
+family_name: Griffin-Shelley
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '148'
+links:
+- url: https://www.palegis.us/house/members/bio/2072/rep-griffin-shelley
+sources:
+- url: https://www.palegis.us/house/members

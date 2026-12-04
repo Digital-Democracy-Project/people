@@ -1,0 +1,15 @@
+id: ocd-person/eeb07031-b66c-4714-aa77-28c0610502c6
+name: Ben Humble
+given_name: Ben
+family_name: Humble
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '50'
+links:
+- url: https://www.palegis.us/house/members/bio/2068/rep-humble
+sources:
+- url: https://www.palegis.us/house/members

@@ -1,0 +1,15 @@
+id: ocd-person/c6c95fcf-5aed-4658-968c-1525fa167cb8
+name: Tim Hayes
+given_name: Tim
+family_name: Hayes
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '143'
+links:
+- url: https://www.palegis.us/house/members/bio/2074/rep-hayes
+sources:
+- url: https://www.palegis.us/house/members

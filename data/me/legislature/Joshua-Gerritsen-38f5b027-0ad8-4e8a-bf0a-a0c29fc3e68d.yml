@@ -1,0 +1,15 @@
+id: ocd-person/38f5b027-0ad8-4e8a-bf0a-a0c29fc3e68d
+name: Joshua Gerritsen
+given_name: Joshua
+family_name: Gerritsen
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '41'
+other_names:
+- name: GERRITSEN of Rockport
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

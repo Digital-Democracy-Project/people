@@ -1,0 +1,15 @@
+id: ocd-person/b4632197-ddb5-4e21-af1b-66546420751a
+name: Kristin Egan
+given_name: Kristin
+family_name: Egan
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '142'
+links:
+- url: https://www.palegis.us/house/members/bio/2090/rep-egan
+sources:
+- url: https://www.palegis.us/house/members

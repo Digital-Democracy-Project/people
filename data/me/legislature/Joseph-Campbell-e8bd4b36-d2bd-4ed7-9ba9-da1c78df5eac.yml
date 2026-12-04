@@ -1,0 +1,15 @@
+id: ocd-person/e8bd4b36-d2bd-4ed7-9ba9-da1c78df5eac
+name: Joseph Campbell
+given_name: Joseph
+family_name: Campbell
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '107'
+other_names:
+- name: CAMPBELL of Windham
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
