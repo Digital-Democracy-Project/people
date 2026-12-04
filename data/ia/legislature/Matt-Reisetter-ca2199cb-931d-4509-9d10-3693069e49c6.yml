@@ -1,0 +1,13 @@
+id: ocd-person/ca2199cb-931d-4509-9d10-3693069e49c6
+name: Matt Reisetter
+given_name: Matt
+family_name: Reisetter
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '76'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

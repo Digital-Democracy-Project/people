@@ -1,0 +1,13 @@
+id: ocd-person/967d4ec5-e2f1-4056-b78a-9d3984aad819
+name: Meghann Foster
+given_name: Meghann
+family_name: Foster
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '43'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

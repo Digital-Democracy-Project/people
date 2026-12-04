@@ -1,0 +1,13 @@
+id: ocd-person/26cea492-a902-4dd3-a505-04a904c10a58
+name: Shawn Olorundami
+given_name: Shawn
+family_name: Olorundami
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '1'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

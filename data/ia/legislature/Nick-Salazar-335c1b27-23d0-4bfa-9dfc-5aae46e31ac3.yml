@@ -1,0 +1,13 @@
+id: ocd-person/335c1b27-23d0-4bfa-9dfc-5aae46e31ac3
+name: Nick Salazar
+given_name: Nick
+family_name: Salazar
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '96'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

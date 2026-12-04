@@ -1,0 +1,13 @@
+id: ocd-person/df1044e2-dfdd-4101-9515-573613b35a7c
+name: Mike Tupper
+given_name: Mike
+family_name: Tupper
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '52'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

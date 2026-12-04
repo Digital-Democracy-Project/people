@@ -8,6 +8,10 @@ image: https://www.legis.iowa.gov/photo?action=getPhoto&ga=90&pid=33979
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '41'
 - start_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government

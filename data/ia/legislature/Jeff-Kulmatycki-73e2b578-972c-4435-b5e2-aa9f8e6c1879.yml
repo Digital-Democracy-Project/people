@@ -1,0 +1,13 @@
+id: ocd-person/73e2b578-972c-4435-b5e2-aa9f8e6c1879
+name: Jeff Kulmatycki
+given_name: Jeff
+family_name: Kulmatycki
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '13'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

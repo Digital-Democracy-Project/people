@@ -1,0 +1,13 @@
+id: ocd-person/807d30d6-8d28-42a8-9f95-7e25c2938700
+name: Jacob Welper
+given_name: Jacob
+family_name: Welper
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '59'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary
