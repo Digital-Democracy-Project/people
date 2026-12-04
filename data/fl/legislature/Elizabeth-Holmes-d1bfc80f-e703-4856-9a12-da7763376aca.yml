@@ -1,0 +1,17 @@
+id: ocd-person/d1bfc80f-e703-4856-9a12-da7763376aca
+name: Elizabeth Holmes
+given_name: Elizabeth
+family_name: Holmes
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '94'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result
