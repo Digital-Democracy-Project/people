@@ -1,0 +1,15 @@
+id: ocd-person/acac8235-78db-4928-b118-f292c3ee5065
+name: Rickie Gonzales
+given_name: Rickie
+family_name: Gonzales
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '7'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

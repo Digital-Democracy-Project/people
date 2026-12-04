@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
   district: '7'
+  end_date: 2026-12-31
 offices:
 - classification: capitol
   address: State Capitol Room 201B, New Mexico  490 Old Santa Fe Trail, Santa Fe,

@@ -1,0 +1,15 @@
+id: ocd-person/26b0c312-adb9-42de-9bb9-42c5118cf355
+name: Yolanda Jaramillo
+given_name: Yolanda
+family_name: Jaramillo
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '41'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

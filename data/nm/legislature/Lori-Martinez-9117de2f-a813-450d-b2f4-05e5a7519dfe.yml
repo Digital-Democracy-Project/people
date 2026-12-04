@@ -1,0 +1,15 @@
+id: ocd-person/9117de2f-a813-450d-b2f4-05e5a7519dfe
+name: Lori Martinez
+given_name: Lori
+family_name: Martinez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '37'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
