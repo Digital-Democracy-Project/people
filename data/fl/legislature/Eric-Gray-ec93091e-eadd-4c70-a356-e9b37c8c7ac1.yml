@@ -1,0 +1,17 @@
+id: ocd-person/ec93091e-eadd-4c70-a356-e9b37c8c7ac1
+name: Eric Gray
+given_name: Eric
+family_name: Gray
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '35'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

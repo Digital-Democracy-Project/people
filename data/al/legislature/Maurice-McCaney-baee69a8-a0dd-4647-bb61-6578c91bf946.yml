@@ -1,0 +1,14 @@
+id: ocd-person/baee69a8-a0dd-4647-bb61-6578c91bf946
+name: Maurice McCaney
+given_name: Maurice
+family_name: McCaney
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:al/government
+  district: '1'
+sources:
+- url: https://www.alreporter.com/election-results/176500
+  note: Alabama Secretary of State results for 2026-11-03 general election, via Alabama Political Reporter

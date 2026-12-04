@@ -1,0 +1,15 @@
+id: ocd-person/08692b5b-6b4d-4888-bd0b-c6005f501a27
+name: Christopher Easton
+given_name: Christopher
+family_name: Easton
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '81'
+other_names:
+- name: EASTON of Waterford
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

@@ -1,0 +1,19 @@
+id: ocd-person/6103bb54-4396-411a-a799-8835a57d59e4
+name: Greg Vetter
+given_name: Greg
+family_name: Vetter
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '7'
+links:
+- url: https://ndlegis.gov/biography/greg-vetter
+sources:
+- url: https://ndlegis.gov/biography/greg-vetter
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

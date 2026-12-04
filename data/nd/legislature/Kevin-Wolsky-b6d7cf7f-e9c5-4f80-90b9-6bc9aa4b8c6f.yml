@@ -1,0 +1,19 @@
+id: ocd-person/b6d7cf7f-e9c5-4f80-90b9-6bc9aa4b8c6f
+name: Kevin Wolsky
+given_name: Kevin
+family_name: Wolsky
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '29'
+links:
+- url: https://ndlegis.gov/biography/kevin-wolsky
+sources:
+- url: https://ndlegis.gov/biography/kevin-wolsky
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

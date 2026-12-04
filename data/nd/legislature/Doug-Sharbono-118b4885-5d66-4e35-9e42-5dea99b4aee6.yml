@@ -1,0 +1,19 @@
+id: ocd-person/118b4885-5d66-4e35-9e42-5dea99b4aee6
+name: Doug Sharbono
+given_name: Doug
+family_name: Sharbono
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '11'
+links:
+- url: https://ndlegis.gov/biography/doug-sharbono
+sources:
+- url: https://ndlegis.gov/biography/doug-sharbono
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

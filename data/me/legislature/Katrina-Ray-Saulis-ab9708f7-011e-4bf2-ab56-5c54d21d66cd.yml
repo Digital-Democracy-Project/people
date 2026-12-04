@@ -1,0 +1,15 @@
+id: ocd-person/ab9708f7-011e-4bf2-ab56-5c54d21d66cd
+name: Katrina Ray-Saulis
+given_name: Katrina
+family_name: Ray-Saulis
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '59'
+other_names:
+- name: RAY-SAULIS of Augusta
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
