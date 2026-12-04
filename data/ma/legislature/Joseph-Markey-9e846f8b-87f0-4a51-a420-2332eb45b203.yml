@@ -1,0 +1,13 @@
+id: ocd-person/9e846f8b-87f0-4a51-a420-2332eb45b203
+name: Joseph Markey
+given_name: Joseph
+family_name: Markey
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 20th Middlesex
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03
