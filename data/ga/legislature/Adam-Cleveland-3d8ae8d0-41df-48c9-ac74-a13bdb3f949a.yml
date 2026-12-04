@@ -1,0 +1,14 @@
+id: ocd-person/3d8ae8d0-41df-48c9-ac74-a13bdb3f949a
+name: Adam Cleveland
+given_name: Adam
+family_name: Cleveland
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '48'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

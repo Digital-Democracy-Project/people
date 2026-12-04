@@ -1,0 +1,14 @@
+id: ocd-person/6fe0402e-59d5-4f9d-b3d3-1d4c49b50c73
+name: Chris Dockery
+given_name: Chris
+family_name: Dockery
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '9'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '53'
+  end_date: 2027-01-11
 - end_date: 2020-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government

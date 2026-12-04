@@ -9,10 +9,15 @@ image: https://www.legis.ga.gov/api/images/default-source/portraits/romman-ruwa-
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '7'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '97'
+  end_date: 2027-01-11
 offices:
 - classification: capitol
   address: Room 509-C, Coverdell Legislative Office Building 18 Capitol Square SW,
