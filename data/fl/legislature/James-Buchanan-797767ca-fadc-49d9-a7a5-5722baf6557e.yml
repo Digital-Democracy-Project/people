@@ -9,10 +9,15 @@ image: https://www.flhouse.gov/FileStores/Web/Imaging/Member/4731.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2026-11-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '22'
 - start_date: 2018-11-06
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:fl/government
   district: '74'
+  end_date: 2026-11-02
 offices:
 - classification: capitol
   address: Room 418, The Capitol 402 S. Monroe St., Tallahassee, FL 32399

@@ -1,0 +1,15 @@
+id: ocd-person/a3ce5e9b-9be4-492a-821e-53e316eac3b4
+name: Jason Shedlock
+given_name: Jason
+family_name: Shedlock
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '120'
+other_names:
+- name: SHEDLOCK of South Portland
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

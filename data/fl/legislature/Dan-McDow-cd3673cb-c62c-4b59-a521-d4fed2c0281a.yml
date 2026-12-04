@@ -1,0 +1,17 @@
+id: ocd-person/cd3673cb-c62c-4b59-a521-d4fed2c0281a
+name: Dan McDow
+given_name: Dan
+family_name: McDow
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '33'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

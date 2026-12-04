@@ -1,0 +1,17 @@
+id: ocd-person/ccc9992b-2c9c-49f3-b40b-e5070ba8cd38
+name: Anthony Bonna
+given_name: Anthony
+family_name: Bonna
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '85'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

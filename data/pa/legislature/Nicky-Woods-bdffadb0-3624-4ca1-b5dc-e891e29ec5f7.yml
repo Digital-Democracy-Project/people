@@ -1,0 +1,15 @@
+id: ocd-person/bdffadb0-3624-4ca1-b5dc-e891e29ec5f7
+name: Nicky Woods
+given_name: Nicky
+family_name: Woods
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '98'
+links:
+- url: https://www.palegis.us/house/members/bio/2078/rep-woods
+sources:
+- url: https://www.palegis.us/house/members
