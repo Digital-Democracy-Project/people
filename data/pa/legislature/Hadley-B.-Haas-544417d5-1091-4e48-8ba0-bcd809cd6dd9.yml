@@ -1,0 +1,15 @@
+id: ocd-person/544417d5-1091-4e48-8ba0-bcd809cd6dd9
+name: Hadley B. Haas
+given_name: Hadley
+family_name: Haas
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '44'
+links:
+- url: https://www.palegis.us/house/members/bio/2089/rep-haas
+sources:
+- url: https://www.palegis.us/house/members

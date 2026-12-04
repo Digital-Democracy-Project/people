@@ -1,0 +1,15 @@
+id: ocd-person/a84eda1a-ce4a-425f-9590-70036bce0abf
+name: Sara Agerton
+given_name: Sara
+family_name: Agerton
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '88'
+links:
+- url: https://www.palegis.us/house/members/bio/2071/rep-agerton
+sources:
+- url: https://www.palegis.us/house/members

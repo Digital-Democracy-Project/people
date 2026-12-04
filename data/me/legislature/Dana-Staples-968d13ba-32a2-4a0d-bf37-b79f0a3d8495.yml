@@ -1,0 +1,15 @@
+id: ocd-person/968d13ba-32a2-4a0d-bf37-b79f0a3d8495
+name: Dana Staples
+given_name: Dana
+family_name: Staples
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '88'
+other_names:
+- name: STAPLES of Auburn
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

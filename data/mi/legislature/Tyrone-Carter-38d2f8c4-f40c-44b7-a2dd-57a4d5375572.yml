@@ -9,7 +9,6 @@ party:
 - name: Democratic
 roles:
 - start_date: 2022-12-31
-  end_date: 2027-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mi/government
   district: '1'
@@ -36,6 +35,8 @@ sources:
 - url: https://en.wikipedia.org/wiki/Tyrone_Carter_(politician)
 - url: https://housedems.com/tyrone-carter
 - url: https://housedems.com/tyrone-carter/
+- url: https://www.bridgedetroit.com/detroit-representatives-us-house-state-senate-representatives/
+- url: https://www.clickondetroit.com/news/local/2026/08/03/2026-michigan-state-house-primary-election-results/
 - url: https://justfacts.votesmart.org/candidate/biography/153394/tyrone-carter
 - url: https://www.house.mi.gov/AllRepresentatives
 - url: https://www.house.mi.gov/MHRPublic/frmRepListMilenia.aspx?all=true
