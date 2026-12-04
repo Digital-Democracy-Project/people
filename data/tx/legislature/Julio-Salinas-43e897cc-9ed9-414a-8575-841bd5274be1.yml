@@ -1,0 +1,13 @@
+id: ocd-person/43e897cc-9ed9-414a-8575-841bd5274be1
+name: Julio Salinas
+given_name: Julio
+family_name: Salinas
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '41'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

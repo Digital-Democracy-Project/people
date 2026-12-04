@@ -1,0 +1,13 @@
+id: ocd-person/ebcc2c2c-ec30-4f09-9928-3bbf19f6a7cb
+name: Tyler Smith
+given_name: Tyler
+family_name: Smith
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '138'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html
