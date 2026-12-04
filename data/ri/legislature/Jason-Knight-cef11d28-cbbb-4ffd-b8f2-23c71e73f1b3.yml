@@ -13,6 +13,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ri/government
   district: '67'
+  end_date: 2027-01-05
 offices:
 - classification: capitol
   address: Room B-5, 82 Smith St., Providence, RI 02903
