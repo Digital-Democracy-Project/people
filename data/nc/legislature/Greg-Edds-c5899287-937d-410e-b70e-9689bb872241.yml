@@ -1,0 +1,13 @@
+id: ocd-person/c5899287-937d-410e-b70e-9689bb872241
+name: Greg Edds
+given_name: Greg
+family_name: Edds
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '76'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

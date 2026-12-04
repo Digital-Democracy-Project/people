@@ -1,0 +1,13 @@
+id: ocd-person/2e37dcd3-1d0d-4567-8712-f85434e95d27
+name: April Montgomery
+given_name: April
+family_name: Montgomery
+party:
+- name: Independent
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '51'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
