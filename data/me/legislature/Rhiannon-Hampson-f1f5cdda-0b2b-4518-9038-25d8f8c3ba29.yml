@@ -1,0 +1,15 @@
+id: ocd-person/f1f5cdda-0b2b-4518-9038-25d8f8c3ba29
+name: Rhiannon Hampson
+given_name: Rhiannon
+family_name: Hampson
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '43'
+other_names:
+- name: HAMPSON of Thomaston
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

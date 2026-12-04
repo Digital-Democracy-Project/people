@@ -1,0 +1,15 @@
+id: ocd-person/f373ff60-5b28-4bc9-acc6-bd009f4fe8cf
+name: Jessica McClay
+given_name: Jessica
+family_name: McClay
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '121'
+links:
+- url: https://www.palegis.us/house/members/bio/2077/rep-mcclay
+sources:
+- url: https://www.palegis.us/house/members

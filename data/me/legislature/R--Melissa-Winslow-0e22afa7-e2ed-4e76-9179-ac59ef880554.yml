@@ -1,0 +1,15 @@
+id: ocd-person/0e22afa7-e2ed-4e76-9179-ac59ef880554
+name: R. Melissa Winslow
+given_name: R. Melissa
+family_name: Winslow
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '104'
+other_names:
+- name: WINSLOW of New Gloucester
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

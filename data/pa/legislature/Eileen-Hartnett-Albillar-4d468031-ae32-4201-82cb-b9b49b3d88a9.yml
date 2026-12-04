@@ -1,0 +1,15 @@
+id: ocd-person/4d468031-ae32-4201-82cb-b9b49b3d88a9
+name: Eileen Hartnett Albillar
+given_name: Eileen
+family_name: Albillar
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '6'
+links:
+- url: https://www.palegis.us/senate/members/bio/2092/sen-albillar
+sources:
+- url: https://www.palegis.us/senate/members

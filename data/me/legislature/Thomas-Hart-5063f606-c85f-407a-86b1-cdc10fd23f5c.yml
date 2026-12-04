@@ -1,0 +1,15 @@
+id: ocd-person/5063f606-c85f-407a-86b1-cdc10fd23f5c
+name: Thomas Hart
+given_name: Thomas
+family_name: Hart
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '12'
+other_names:
+- name: HART of Gouldsboro
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

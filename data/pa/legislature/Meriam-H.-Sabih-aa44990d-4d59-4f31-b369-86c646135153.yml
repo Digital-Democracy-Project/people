@@ -1,0 +1,15 @@
+id: ocd-person/aa44990d-4d59-4f31-b369-86c646135153
+name: Meriam H. Sabih
+given_name: Meriam
+family_name: Sabih
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '131'
+links:
+- url: https://www.palegis.us/house/members/bio/2091/rep-sabih
+sources:
+- url: https://www.palegis.us/house/members

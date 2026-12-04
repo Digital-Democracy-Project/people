@@ -1,0 +1,19 @@
+id: ocd-person/977a7af3-de94-4e6f-a15c-54d9d5245420
+name: Kristin Kenner
+given_name: Kristin
+family_name: Kenner
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '15'
+links:
+- url: https://ndlegis.gov/biography/kristin-kenner
+sources:
+- url: https://ndlegis.gov/biography/kristin-kenner
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

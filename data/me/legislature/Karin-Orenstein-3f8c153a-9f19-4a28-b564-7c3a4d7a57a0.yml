@@ -1,0 +1,15 @@
+id: ocd-person/3f8c153a-9f19-4a28-b564-7c3a4d7a57a0
+name: Karin Orenstein
+given_name: Karin
+family_name: Orenstein
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '103'
+other_names:
+- name: ORENSTEIN of Yarmouth
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
