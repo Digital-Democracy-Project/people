@@ -1,0 +1,14 @@
+id: ocd-person/45e42bc2-2a5f-41d6-8695-231efdf6eaf8
+name: Edward Brown
+given_name: Edward
+family_name: Brown
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '12'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results
