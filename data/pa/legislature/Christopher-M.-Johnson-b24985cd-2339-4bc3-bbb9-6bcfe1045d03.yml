@@ -1,0 +1,15 @@
+id: ocd-person/b24985cd-2339-4bc3-bbb9-6bcfe1045d03
+name: Christopher M. Johnson
+given_name: Christopher
+family_name: Johnson
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '200'
+links:
+- url: https://www.palegis.us/house/members/bio/2088/rep-johnson
+sources:
+- url: https://www.palegis.us/house/members

@@ -1,0 +1,15 @@
+id: ocd-person/cf39ff90-7171-4e01-ae67-827a77593551
+name: Charlotte Nutt
+given_name: Charlotte
+family_name: Nutt
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '48'
+other_names:
+- name: NUTT of Edgecomb
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

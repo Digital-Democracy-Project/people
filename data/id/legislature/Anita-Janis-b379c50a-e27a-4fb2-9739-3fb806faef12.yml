@@ -1,0 +1,23 @@
+id: ocd-person/b379c50a-e27a-4fb2-9739-3fb806faef12
+name: Anita Janis
+given_name: Anita
+family_name: Janis
+image: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2027/directory/Janis10606.jpg
+party:
+- name: Democratic
+roles:
+- start_date: '2026-12-01'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: 26A
+offices:
+- classification: capitol
+  address: P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720
+  voice: 208-332-1174
+links:
+- url: https://legislature.idaho.gov/legislators/3cosi6/
+other_names:
+- name: Anita G. Janis
+sources:
+- url: https://legislature.idaho.gov/legislators/3cosi6/
+- url: https://legislature.idaho.gov/house/house-membership/

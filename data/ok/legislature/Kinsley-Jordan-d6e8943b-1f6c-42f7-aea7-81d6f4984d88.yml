@@ -1,0 +1,21 @@
+id: ocd-person/d6e8943b-1f6c-42f7-aea7-81d6f4984d88
+name: Kinsley Jordan
+given_name: Kinsley
+family_name: Jordan
+email: kinsley.jordan@okhouse.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '40'
+offices:
+- classification: capitol
+  address: Room 243, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7317
+links:
+- url: https://www.okhouse.gov/representatives/kinsley-jordan
+sources:
+- url: https://www.okhouse.gov/representatives/kinsley-jordan
+- url: https://www.okhouse.gov/posts/news-20261116_2
