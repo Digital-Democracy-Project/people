@@ -1,0 +1,14 @@
+id: ocd-person/e12a16ef-1083-43d0-b899-4b555a8a1835
+name: Stephanie Arne
+given_name: Stephanie
+family_name: Arne
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '12'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

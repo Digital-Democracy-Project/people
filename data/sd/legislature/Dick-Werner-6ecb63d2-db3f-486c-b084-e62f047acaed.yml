@@ -5,6 +5,10 @@ family_name: Werner
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '23'
 - start_date: '2013-01-01'
   end_date: '2016-12-31'
   type: lower
@@ -16,3 +20,4 @@ other_identifiers:
 sources:
 - url: http://legis.sd.gov/Legislators/Legislators/MemberDetail.aspx?Member=1032&Session=2016
 - url: http://legis.sd.gov/Legislators/Legislators/MemberCommittees.aspx?Member=1032&Session=2016
+- url: https://ballotpedia.org/Dick_Werner

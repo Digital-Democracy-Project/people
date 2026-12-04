@@ -1,0 +1,14 @@
+id: ocd-person/982a16b4-148f-4633-ac4b-4da1f5972a39
+name: Jerry Jongeling
+given_name: Jerry
+family_name: Jongeling
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '6'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

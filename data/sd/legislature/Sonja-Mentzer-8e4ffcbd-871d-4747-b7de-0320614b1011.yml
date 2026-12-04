@@ -1,0 +1,14 @@
+id: ocd-person/8e4ffcbd-871d-4747-b7de-0320614b1011
+name: Sonja Mentzer
+given_name: Sonja
+family_name: Mentzer
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '11'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)
