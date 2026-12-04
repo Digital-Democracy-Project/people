@@ -1,0 +1,13 @@
+id: ocd-person/648948e9-c6e5-4275-94a7-6a42eba7962f
+name: Joshua Thompson
+given_name: Joshua
+family_name: Thompson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '13'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
