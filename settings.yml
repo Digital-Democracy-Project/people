@@ -18,18 +18,6 @@ co:
   vacancies: []
 fl:
   vacancies:
-  - chamber: lower
-    district: '55'
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: '78'
-    vacant_until: 2026-12-05
-  - chamber: lower
-    district: '113'
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: '116'
-    vacant_until: 2027-02-27
   - chamber: upper
     district: '39'
     vacant_until: 2027-02-27
@@ -52,9 +40,6 @@ la:
   - chamber: upper
     district: '14'
     vacant_until: 2027-01-10
-  - chamber: lower
-    district: '92'
-    vacant_until: 2026-12-13
   - chamber: lower
     district: '77'
     vacant_until: 2027-03-13
@@ -134,17 +119,11 @@ nh:
     district: Belknap 2
     vacant_until: 2027-02-03
   - chamber: lower
-    district: Belknap 6
-    vacant_until: 2027-01-01
-  - chamber: lower
     district: Cheshire 1
     vacant_until: 2027-02-03
   - chamber: lower
     district: Rockingham 5
     vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 1
-    vacant_until: 2027-01-01
   - chamber: lower
     district: Hillsborough 24
     vacant_until: 2027-02-03
@@ -196,14 +175,6 @@ oh:
   - chamber: upper
     district: '13'
     vacant_until: 2027-02-03
-ok:
-  vacancies:
-  - chamber: lower
-    district: 99
-    vacant_until: 2027-02-03
-  - chamber: upper
-    district: '24'
-    vacant_until: 2027-02-03
 ri:
   vacancies:
   - chamber: lower
@@ -229,12 +200,9 @@ us:
   vacancies:
   - chamber: lower
     district: FL-20
-    vacant_until: 2027-01-01
+    vacant_until: 2027-01-03
   - chamber: lower
     district: TX-23
-    vacant_until: 2027-01-01
+    vacant_until: 2027-01-03
 va:
-  vacancies:
-  - chamber: lower
-    district: '20'
-    vacant_until: 2026-12-05
+  vacancies: []

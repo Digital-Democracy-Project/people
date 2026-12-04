@@ -1,0 +1,18 @@
+id: ocd-person/28a17995-d166-4d98-a67b-2c14ae2d0105
+name: Diane Rogers
+given_name: Diane
+family_name: Rogers
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 1
+other_names:
+- name: Rogers, D.
+- name: D. Rogers
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-hillsborough.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm

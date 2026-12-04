@@ -1,0 +1,15 @@
+id: ocd-person/061cbb9b-e520-4f78-8f8f-20e50e4bf26e
+name: Margaret Burke
+given_name: Margaret
+family_name: Burke
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '147'
+links:
+- url: https://www.palegis.us/house/members/bio/2082/rep-burke
+sources:
+- url: https://www.palegis.us/house/members

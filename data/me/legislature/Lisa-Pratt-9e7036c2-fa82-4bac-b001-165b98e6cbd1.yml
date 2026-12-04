@@ -1,0 +1,15 @@
+id: ocd-person/9e7036c2-fa82-4bac-b001-165b98e6cbd1
+name: Lisa Pratt
+given_name: Lisa
+family_name: Pratt
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '135'
+other_names:
+- name: PRATT of Kennebunk
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

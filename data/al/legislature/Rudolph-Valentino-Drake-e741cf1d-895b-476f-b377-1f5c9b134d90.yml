@@ -1,0 +1,14 @@
+id: ocd-person/e741cf1d-895b-476f-b377-1f5c9b134d90
+name: Rudolph Valentino Drake
+given_name: Rudolph Valentino
+family_name: Drake
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:al/government
+  district: '2'
+sources:
+- url: https://www.alreporter.com/election-results/176606
+  note: Alabama Secretary of State results for 2026-11-03 general election, via Alabama Political Reporter

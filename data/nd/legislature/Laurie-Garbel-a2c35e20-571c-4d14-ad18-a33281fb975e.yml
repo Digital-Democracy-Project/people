@@ -1,0 +1,19 @@
+id: ocd-person/a2c35e20-571c-4d14-ad18-a33281fb975e
+name: Laurie Garbel
+given_name: Laurie
+family_name: Garbel
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '1'
+links:
+- url: https://ndlegis.gov/biography/laurie-garbel
+sources:
+- url: https://ndlegis.gov/biography/laurie-garbel
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

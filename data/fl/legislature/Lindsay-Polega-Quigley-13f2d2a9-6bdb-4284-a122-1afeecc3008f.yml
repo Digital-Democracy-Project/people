@@ -1,0 +1,17 @@
+id: ocd-person/13f2d2a9-6bdb-4284-a122-1afeecc3008f
+name: Lindsay Polega-Quigley
+given_name: Lindsay
+family_name: Polega-Quigley
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '60'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

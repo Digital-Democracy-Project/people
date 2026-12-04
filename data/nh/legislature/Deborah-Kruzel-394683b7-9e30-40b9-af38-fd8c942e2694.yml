@@ -1,0 +1,18 @@
+id: ocd-person/394683b7-9e30-40b9-af38-fd8c942e2694
+name: Deborah Kruzel
+given_name: Deborah
+family_name: Kruzel
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 1
+other_names:
+- name: Kruzel, D.
+- name: D. Kruzel
+sources:
+- url: https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-hillsborough.xlsx
+- url: https://www.sos.nh.gov/2026-general-election-results
+- url: https://gc.nh.gov/rsa/html/I/14/14-2-b.htm

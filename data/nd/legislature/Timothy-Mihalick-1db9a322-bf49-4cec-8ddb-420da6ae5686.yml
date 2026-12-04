@@ -1,0 +1,19 @@
+id: ocd-person/1db9a322-bf49-4cec-8ddb-420da6ae5686
+name: Timothy Mihalick
+given_name: Timothy
+family_name: Mihalick
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '3'
+links:
+- url: https://ndlegis.gov/biography/timothy-mihalick
+sources:
+- url: https://ndlegis.gov/biography/timothy-mihalick
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

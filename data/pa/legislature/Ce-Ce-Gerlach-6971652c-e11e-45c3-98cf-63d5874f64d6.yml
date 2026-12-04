@@ -1,0 +1,15 @@
+id: ocd-person/6971652c-e11e-45c3-98cf-63d5874f64d6
+name: Ce-Ce Gerlach
+given_name: Ce-Ce
+family_name: Gerlach
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '22'
+links:
+- url: https://www.palegis.us/house/members/bio/2075/rep-gerlach
+sources:
+- url: https://www.palegis.us/house/members

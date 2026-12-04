@@ -1,0 +1,24 @@
+id: ocd-person/b0880e56-434b-4138-bc64-d8d09b652e4d
+name: Sonia Vásquez Luna
+given_name: Sonia
+family_name: Vásquez Luna
+email: DelSVasquezLuna@house.virginia.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:va/government
+  district: '20'
+offices:
+- classification: capitol
+  address: Room 921, General Assembly Building 201 N. 9th St., Richmond, VA 23219
+  voice: 804-698-1020
+- classification: district-mail
+  address: P.O. Box 1171, Manassas, VA 20110
+  voice: 571-390-4382
+links:
+- url: https://house.vga.virginia.gov/members/H0408
+sources:
+- url: https://house.vga.virginia.gov/members/H0408
+- url: https://house.vga.virginia.gov/member_table
