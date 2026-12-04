@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wy/government
   district: '25'
+  end_date: 2027-01-04
 offices:
 - classification: capitol
   address: State Capitol 200 W. 24th St., Cheyenne, WY 82002

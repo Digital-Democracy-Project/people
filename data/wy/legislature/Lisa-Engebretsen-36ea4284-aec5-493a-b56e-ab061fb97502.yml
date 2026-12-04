@@ -1,0 +1,13 @@
+id: ocd-person/36ea4284-aec5-493a-b56e-ab061fb97502
+name: Lisa Engebretsen
+given_name: Lisa
+family_name: Engebretsen
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '29'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf

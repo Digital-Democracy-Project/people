@@ -1,0 +1,13 @@
+id: ocd-person/14c49db4-ea77-4dba-a380-fd12d8ce0197
+name: Melissa Butcher
+given_name: Melissa
+family_name: Butcher
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '21'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf
