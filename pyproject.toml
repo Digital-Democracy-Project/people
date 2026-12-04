@@ -21,6 +21,13 @@ package = false
 # support, https://github.com/benjaminp/six/issues/517). Force a modern six.
 override-dependencies = ["six>=1.16"]
 
+# Install openstates (os-people and its lint) from our fork of openstates-core until upstream releases
+# the same lint change (future-start legislators, real --date, --lookahead-days: openstates-core fork
+# PR #232). Remove this source and re-lock when a PyPI release contains it; the dependency line above
+# stays the same.
+[tool.uv.sources]
+openstates = { git = "https://github.com/Digital-Democracy-Project/openstates-core", rev = "5be05b60869f342179b60b210909ba999c8d3616" }
+
 [tool.ruff]
 target-version = "py313"
 
