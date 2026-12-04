@@ -1,0 +1,15 @@
+id: ocd-person/07731a26-8f28-4a07-903b-78d6e9bebc28
+name: Patric A. Moore
+given_name: Patric
+family_name: Moore
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '16'
+other_names:
+- name: MOORE of Kennebec
+sources:
+- url: https://legislature.maine.gov/senate/senators/9536
