@@ -1,0 +1,15 @@
+id: ocd-person/ad65bbcb-f847-4d39-808a-697c7cc9f396
+name: Mallory Cook
+given_name: Mallory
+family_name: Cook
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '149'
+other_names:
+- name: COOK of South Berwick
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

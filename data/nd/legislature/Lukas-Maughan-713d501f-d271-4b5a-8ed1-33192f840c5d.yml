@@ -1,0 +1,21 @@
+id: ocd-person/713d501f-d271-4b5a-8ed1-33192f840c5d
+name: Lukas Maughan
+given_name: Lukas
+family_name: Maughan
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '43'
+links:
+- url: https://ndlegis.gov/biography/lukas-arthur-maughan
+other_names:
+- name: Lukas Arthur Maughan
+sources:
+- url: https://ndlegis.gov/biography/lukas-arthur-maughan
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

@@ -1,0 +1,15 @@
+id: ocd-person/3c828cfa-4114-4c71-93c4-b15cfcb2c255
+name: Brian Wrightson
+given_name: Brian
+family_name: Wrightson
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '40'
+links:
+- url: https://www.palegis.us/senate/members/bio/2093/sen-wrightson
+sources:
+- url: https://www.palegis.us/senate/members

@@ -1,0 +1,13 @@
+id: ocd-person/2a5b5a3d-3d78-49b5-843c-ae49b894cc51
+name: Rena Newell
+given_name: Rena
+family_name: Newell
+party:
+- name: Independent
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: Passamaquoddy Tribe
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

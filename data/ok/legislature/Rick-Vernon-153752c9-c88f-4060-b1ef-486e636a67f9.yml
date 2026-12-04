@@ -1,0 +1,20 @@
+id: ocd-person/153752c9-c88f-4060-b1ef-486e636a67f9
+name: Rick Vernon
+given_name: Rick
+family_name: Vernon
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-16
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '38'
+offices:
+- classification: capitol
+  address: Room 432, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-521-5612
+links:
+- url: https://oksenate.gov/senators/rick-vernon
+sources:
+- url: https://oksenate.gov/senators/rick-vernon
+- url: https://oksenate.gov/senators

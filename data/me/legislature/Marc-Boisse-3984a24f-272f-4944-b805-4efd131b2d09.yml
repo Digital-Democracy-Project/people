@@ -1,0 +1,15 @@
+id: ocd-person/3984a24f-272f-4944-b805-4efd131b2d09
+name: Marc Boisse
+given_name: Marc
+family_name: Boisse
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '141'
+other_names:
+- name: BOISSE of Shapleigh
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

@@ -1,0 +1,15 @@
+id: ocd-person/41c7c9ff-e4c3-4899-a290-fca9d0978c4c
+name: Maura Pillsbury
+given_name: Maura
+family_name: Pillsbury
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '102'
+other_names:
+- name: PILLSBURY of Freeport
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
