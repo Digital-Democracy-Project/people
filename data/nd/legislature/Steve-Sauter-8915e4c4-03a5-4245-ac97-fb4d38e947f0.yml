@@ -1,0 +1,19 @@
+id: ocd-person/8915e4c4-03a5-4245-ac97-fb4d38e947f0
+name: Steve Sauter
+given_name: Steve
+family_name: Sauter
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '7'
+links:
+- url: https://ndlegis.gov/biography/steve-sauter
+sources:
+- url: https://ndlegis.gov/biography/steve-sauter
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

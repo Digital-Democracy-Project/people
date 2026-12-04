@@ -1,0 +1,15 @@
+id: ocd-person/672274fb-af95-4dff-b210-ca7d0bf07ca6
+name: Marissa Tasker
+given_name: Marissa
+family_name: Tasker
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '148'
+other_names:
+- name: TASKER of Berwick
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

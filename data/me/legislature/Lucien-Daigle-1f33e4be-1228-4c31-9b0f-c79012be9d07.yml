@@ -8,10 +8,15 @@ image: https://legislature.maine.gov/house/Repository/MemberProfiles/834a7b36-80
 party:
 - name: Republican
 roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '1'
 - start_date: 2024-12-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '1'
+  end_date: 2026-12-01
 offices:
 - classification: capitol
   address: Room 332, House Republican Office 2 State House Station, Augusta, ME 04330
