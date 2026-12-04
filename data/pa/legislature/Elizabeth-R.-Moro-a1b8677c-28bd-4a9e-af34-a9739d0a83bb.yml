@@ -1,0 +1,15 @@
+id: ocd-person/a1b8677c-28bd-4a9e-af34-a9739d0a83bb
+name: Elizabeth R. Moro
+given_name: Elizabeth
+family_name: Moro
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '160'
+links:
+- url: https://www.palegis.us/house/members/bio/2083/rep-moro
+sources:
+- url: https://www.palegis.us/house/members

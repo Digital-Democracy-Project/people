@@ -1,0 +1,17 @@
+id: ocd-person/b6b384e4-7874-47bf-b9e3-a8c7f2c3eace
+name: Nick Pachota
+given_name: Nick
+family_name: Pachota
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '74'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

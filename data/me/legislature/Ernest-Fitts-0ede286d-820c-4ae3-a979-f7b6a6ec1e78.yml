@@ -1,0 +1,15 @@
+id: ocd-person/0ede286d-820c-4ae3-a979-f7b6a6ec1e78
+name: Ernest Fitts
+given_name: Ernest
+family_name: Fitts
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '80'
+other_names:
+- name: FITTS of Oxford
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
