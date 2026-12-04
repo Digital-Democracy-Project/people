@@ -1,0 +1,13 @@
+id: ocd-person/36799b68-dd8a-482a-9423-83842c56ca8a
+name: Tricia Nakamatsu
+given_name: Tricia
+family_name: Nakamatsu
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '13'
+sources:
+- url: https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt

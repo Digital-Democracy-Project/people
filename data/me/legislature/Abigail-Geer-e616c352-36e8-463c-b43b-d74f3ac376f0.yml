@@ -1,0 +1,15 @@
+id: ocd-person/e616c352-36e8-463c-b43b-d74f3ac376f0
+name: Abigail Geer
+given_name: Abigail
+family_name: Geer
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '86'
+other_names:
+- name: GEER of Raymond
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

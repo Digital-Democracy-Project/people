@@ -1,0 +1,19 @@
+id: ocd-person/0dbc2d50-a373-4638-8b8e-218a10dd2130
+name: Kylan Klauzer
+given_name: Kylan
+family_name: Klauzer
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '37'
+links:
+- url: https://ndlegis.gov/biography/kylan-klauzer
+sources:
+- url: https://ndlegis.gov/biography/kylan-klauzer
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results
