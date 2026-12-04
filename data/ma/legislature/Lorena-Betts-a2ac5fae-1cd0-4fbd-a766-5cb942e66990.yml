@@ -1,0 +1,15 @@
+id: ocd-person/a2ac5fae-1cd0-4fbd-a766-5cb942e66990
+name: Lorena Betts
+given_name: Lorena
+family_name: Betts
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 16th Middlesex
+other_names:
+- name: Lorena G. Betts
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03
