@@ -1,0 +1,13 @@
+id: ocd-person/19eff595-2ddc-41b2-b929-81814b949aba
+name: David Hill
+given_name: David
+family_name: Hill
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '50'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

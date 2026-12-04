@@ -1,0 +1,13 @@
+id: ocd-person/3d9c8355-f9e1-4406-b490-517f85d1f394
+name: Douglas Moore
+given_name: Douglas
+family_name: Moore
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '31'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

@@ -1,0 +1,13 @@
+id: ocd-person/bafc7b60-4e6b-4e11-8245-d7bd4186402f
+name: Robert L. Hendry
+given_name: Robert
+family_name: Hendry
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '38'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf
