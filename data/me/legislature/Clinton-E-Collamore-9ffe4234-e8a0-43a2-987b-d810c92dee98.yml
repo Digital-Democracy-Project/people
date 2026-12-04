@@ -1,5 +1,7 @@
 id: ocd-person/9ffe4234-e8a0-43a2-987b-d810c92dee98
 name: Clinton E. Collamore
+given_name: Clinton E.
+family_name: Collamore
 email: Clinton.Collamore@legislature.maine.gov
 image: https://legislature.maine.gov/house/house/Repository/MemberProfiles/5b7cfc0e-1be4-47e3-9c7a-6c1267a5c3f5_COLLAMOREC.jpg
 party:
@@ -17,6 +19,8 @@ roles:
 links:
 - url: https://legislature.maine.gov/house/house/MemberProfiles/Details/1498
   note: homepage
+other_names:
+- name: COLLAMORE of Waldoboro
 sources:
 - url: https://legislature.maine.gov/house/house/MemberProfiles/ListAlpha
 - url: https://legislature.maine.gov/house/house/MemberProfiles/Details/1498

@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '95'
+other_names:
+- name: MAJERUS-COLLINS of Lewiston
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

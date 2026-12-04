@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '86'
+other_names:
+- name: GEER of Raymond
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

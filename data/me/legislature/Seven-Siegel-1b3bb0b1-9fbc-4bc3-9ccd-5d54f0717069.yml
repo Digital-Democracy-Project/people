@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '109'
+other_names:
+- name: SIEGEL of Gorham
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

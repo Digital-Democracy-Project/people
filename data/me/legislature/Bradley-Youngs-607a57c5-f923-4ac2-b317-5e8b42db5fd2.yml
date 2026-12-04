@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '106'
+other_names:
+- name: YOUNGS of Windham
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '137'
+other_names:
+- name: TILBURG of Buxton
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

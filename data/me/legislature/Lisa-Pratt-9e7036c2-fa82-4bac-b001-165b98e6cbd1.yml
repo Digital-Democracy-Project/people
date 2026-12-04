@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '135'
+other_names:
+- name: PRATT of Kennebunk
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

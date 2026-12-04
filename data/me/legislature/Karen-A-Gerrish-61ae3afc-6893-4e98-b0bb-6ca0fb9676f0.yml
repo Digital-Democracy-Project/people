@@ -16,6 +16,8 @@ roles:
 other_identifiers:
 - scheme: legacy_openstates
   identifier: MEL000362
+other_names:
+- name: GERRISH of Lebanon
 sources:
 - url: http://www.maine.gov/legis/house/hsebios/gerrka.htm
 extras:

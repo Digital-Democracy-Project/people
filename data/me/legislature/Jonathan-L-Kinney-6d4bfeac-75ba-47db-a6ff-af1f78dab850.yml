@@ -18,6 +18,8 @@ other_identifiers:
   identifier: MEL000253
 - scheme: legacy_openstates
   identifier: MEL000306
+other_names:
+- name: KINNEY of Buxton
 sources:
 - url: http://www.maine.gov/legis/house/hsebios/kinnjl.htm
 extras:

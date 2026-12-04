@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '142'
+other_names:
+- name: HANSELMANN of Sanford
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

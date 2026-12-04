@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '88'
+other_names:
+- name: STAPLES of Auburn
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

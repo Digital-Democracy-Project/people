@@ -20,6 +20,8 @@ other_identifiers:
   identifier: MEL000217
 - scheme: legacy_openstates
   identifier: MEL000449
+other_names:
+- name: KORNFIELD of Bangor
 sources:
 - url: http://www.maine.gov/legis/house/hsebios/kornvp.htm
 - url: https://legislature.maine.gov/house/house/MemberProfiles/Details/97

@@ -9,5 +9,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:me/government
   district: '43'
+other_names:
+- name: HAMPSON of Thomaston
 sources:
 - url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
