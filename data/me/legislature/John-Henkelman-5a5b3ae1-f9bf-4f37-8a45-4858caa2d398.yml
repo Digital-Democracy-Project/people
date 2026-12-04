@@ -1,0 +1,15 @@
+id: ocd-person/5a5b3ae1-f9bf-4f37-8a45-4858caa2d398
+name: John Henkelman
+given_name: John
+family_name: Henkelman
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '143'
+other_names:
+- name: HENKELMAN of Sanford
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

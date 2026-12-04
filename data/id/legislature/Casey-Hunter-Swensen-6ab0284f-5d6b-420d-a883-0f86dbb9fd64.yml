@@ -1,0 +1,23 @@
+id: ocd-person/6ab0284f-5d6b-420d-a883-0f86dbb9fd64
+name: Casey Hunter Swensen
+given_name: Casey
+family_name: Swensen
+image: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2027/directory/Swensen10597.jpg
+party:
+- name: Republican
+roles:
+- start_date: '2026-12-01'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: '25'
+offices:
+- classification: capitol
+  address: P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720
+  voice: 208-332-1318
+links:
+- url: https://legislature.idaho.gov/legislators/3coshx/
+other_names:
+- name: Casey Swensen
+sources:
+- url: https://legislature.idaho.gov/legislators/3coshx/
+- url: https://legislature.idaho.gov/senate/senate-membership/

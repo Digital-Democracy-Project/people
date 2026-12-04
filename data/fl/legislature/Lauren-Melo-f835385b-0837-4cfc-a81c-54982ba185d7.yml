@@ -9,10 +9,15 @@ image: https://www.flhouse.gov/FileStores/Web/Imaging/Member/4784.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2026-11-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '28'
 - start_date: 2022-11-08
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:fl/government
   district: '82'
+  end_date: 2026-11-02
 - end_date: 2022-11-08
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:fl/government

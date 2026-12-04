@@ -1,0 +1,17 @@
+id: ocd-person/5576164b-9431-40a8-ac45-f8e70e17c186
+name: Amy Trask
+given_name: Amy
+family_name: Trask
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '22'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

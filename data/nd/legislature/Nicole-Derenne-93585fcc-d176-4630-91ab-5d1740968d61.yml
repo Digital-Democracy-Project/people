@@ -1,0 +1,19 @@
+id: ocd-person/93585fcc-d176-4630-91ab-5d1740968d61
+name: Nicole Derenne
+given_name: Nicole
+family_name: Derenne
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '42'
+links:
+- url: https://ndlegis.gov/biography/nicole-derenne
+sources:
+- url: https://ndlegis.gov/biography/nicole-derenne
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

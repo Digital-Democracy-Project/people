@@ -1,0 +1,23 @@
+id: ocd-person/719ab935-37cb-433e-90f4-5e486ca1c9a1
+name: Jae' Etchart
+given_name: Jae'
+family_name: Etchart
+image: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2027/directory/Etchart10602.jpg
+party:
+- name: Democratic
+roles:
+- start_date: '2026-12-01'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: 15B
+offices:
+- classification: capitol
+  address: P.O. Box 83720 700 W. Jefferson St., Boise, ID 83720
+  voice: 208-332-1176
+links:
+- url: https://legislature.idaho.gov/legislators/3cosi2/
+other_names:
+- name: Jae' M. Etchart
+sources:
+- url: https://legislature.idaho.gov/legislators/3cosi2/
+- url: https://legislature.idaho.gov/house/house-membership/
