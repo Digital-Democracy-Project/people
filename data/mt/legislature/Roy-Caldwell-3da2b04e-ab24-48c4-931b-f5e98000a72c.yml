@@ -1,0 +1,14 @@
+id: ocd-person/3da2b04e-ab24-48c4-931b-f5e98000a72c
+name: Roy Caldwell
+given_name: Roy
+family_name: Caldwell
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '84'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

@@ -1,0 +1,14 @@
+id: ocd-person/3d8405c2-52e6-402f-90d0-906271271d47
+name: Kim Dailey
+given_name: Kim
+family_name: Dailey
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '85'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

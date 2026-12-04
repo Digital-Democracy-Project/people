@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '85'
+  end_date: 2027-01-03
 offices:
 - classification: capitol
   address: Capitol Building, 1301 E. 6th Ave. P.O. Box 200400, Helena, MT 59620

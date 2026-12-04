@@ -1,0 +1,14 @@
+id: ocd-person/f8ed98e5-bb4d-4d2b-a647-5436f4f39b66
+name: Monica Tranel
+given_name: Monica
+family_name: Tranel
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '92'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)
