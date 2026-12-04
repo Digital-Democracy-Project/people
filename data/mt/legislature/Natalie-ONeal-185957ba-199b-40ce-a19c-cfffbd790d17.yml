@@ -1,0 +1,14 @@
+id: ocd-person/185957ba-199b-40ce-a19c-cfffbd790d17
+name: Natalie ONeal
+given_name: Natalie
+family_name: ONeal
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '31'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

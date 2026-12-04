@@ -1,0 +1,14 @@
+id: ocd-person/8f8efb14-1232-4d54-ba85-7573a4b6ac8a
+name: Margaret Mitchell
+given_name: Margaret
+family_name: Mitchell
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '10'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

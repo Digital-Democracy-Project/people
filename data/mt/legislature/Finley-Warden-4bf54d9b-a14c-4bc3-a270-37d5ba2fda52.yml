@@ -1,0 +1,14 @@
+id: ocd-person/4bf54d9b-a14c-4bc3-a270-37d5ba2fda52
+name: Finley Warden
+given_name: Finley
+family_name: Warden
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '13'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

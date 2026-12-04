@@ -1,0 +1,14 @@
+id: ocd-person/0a39ebff-f8c3-45b2-84a7-a36d975b5442
+name: Stewart Harris
+given_name: Stewart
+family_name: Harris
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '50'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

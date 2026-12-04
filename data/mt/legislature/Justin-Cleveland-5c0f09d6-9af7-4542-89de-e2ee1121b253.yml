@@ -1,0 +1,14 @@
+id: ocd-person/5c0f09d6-9af7-4542-89de-e2ee1121b253
+name: Justin Cleveland
+given_name: Justin
+family_name: Cleveland
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '17'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)
