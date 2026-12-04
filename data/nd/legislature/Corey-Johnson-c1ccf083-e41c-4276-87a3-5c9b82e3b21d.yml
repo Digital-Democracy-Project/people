@@ -1,0 +1,21 @@
+id: ocd-person/c1ccf083-e41c-4276-87a3-5c9b82e3b21d
+name: Corey Johnson
+given_name: Corey
+family_name: Johnson
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '23'
+links:
+- url: https://ndlegis.gov/biography/corey-a-johnson
+other_names:
+- name: Corey A. Johnson
+sources:
+- url: https://ndlegis.gov/biography/corey-a-johnson
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

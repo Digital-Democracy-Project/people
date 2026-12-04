@@ -1,0 +1,15 @@
+id: ocd-person/bca6c20d-c737-4018-a579-d1436f24e8b6
+name: David Giles
+given_name: David
+family_name: Giles
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '27'
+other_names:
+- name: GILES of Corinth
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

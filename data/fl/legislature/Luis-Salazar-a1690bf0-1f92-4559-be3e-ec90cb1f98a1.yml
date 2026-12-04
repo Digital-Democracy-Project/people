@@ -1,0 +1,17 @@
+id: ocd-person/a1690bf0-1f92-4559-be3e-ec90cb1f98a1
+name: Luis Salazar
+given_name: Luis
+family_name: Salazar
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '64'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

@@ -1,0 +1,19 @@
+id: ocd-person/201ff8c3-4be5-476c-97a5-439e935e9945
+name: Duane Poitra
+given_name: Duane
+family_name: Poitra
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '9'
+links:
+- url: https://ndlegis.gov/biography/duane-poitra
+sources:
+- url: https://ndlegis.gov/biography/duane-poitra
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

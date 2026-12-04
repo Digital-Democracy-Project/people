@@ -1,0 +1,19 @@
+id: ocd-person/827a0b18-869d-4739-ab1e-68350c8f4b4f
+name: Laura Dronen
+given_name: Laura
+family_name: Dronen
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '21'
+links:
+- url: https://ndlegis.gov/biography/laura-dronen
+sources:
+- url: https://ndlegis.gov/biography/laura-dronen
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

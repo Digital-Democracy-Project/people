@@ -1,0 +1,15 @@
+id: ocd-person/4258fbdc-ef68-4c2f-b23a-536078e3a294
+name: Shawn Dixon
+given_name: Shawn
+family_name: Dixon
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '67'
+other_names:
+- name: DIXON of Benton
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

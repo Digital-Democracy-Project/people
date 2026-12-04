@@ -1,0 +1,14 @@
+id: ocd-person/bec725f4-be14-462d-bfbb-652ebce48f3c
+name: Jasmyne Crimiel
+given_name: Jasmyne
+family_name: Crimiel
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:al/government
+  district: '74'
+sources:
+- url: https://www.alreporter.com/election-results/176573
+  note: Alabama Secretary of State results for 2026-11-03 general election, via Alabama Political Reporter
