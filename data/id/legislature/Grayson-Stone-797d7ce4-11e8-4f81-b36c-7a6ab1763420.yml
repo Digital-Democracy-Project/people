@@ -2,7 +2,13 @@ id: ocd-person/797d7ce4-11e8-4f81-b36c-7a6ab1763420
 name: Grayson Stone
 given_name: Grayson
 family_name: Stone
+party:
+- name: Republican
 roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:id/government
+  district: 25A
 - start_date: 2026-01-26
   end_date: 2026-01-26
   type: lower
