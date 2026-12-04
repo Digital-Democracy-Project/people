@@ -47,16 +47,7 @@ la:
     district: '77'
     vacant_until: 2027-03-13
 ma:
-  vacancies:
-  - chamber: lower
-    district: 1st Franklin
-    vacant_until: 2027-01-06
-  - chamber: lower
-    district: 17th Middlesex
-    vacant_until: 2027-01-06
-  - chamber: lower
-    district: 16th Middlesex
-    vacant_until: 2027-02-03
+  vacancies: []
 me:
   vacancies: []
 mn:
