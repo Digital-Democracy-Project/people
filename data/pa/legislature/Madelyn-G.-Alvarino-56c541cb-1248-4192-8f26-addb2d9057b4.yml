@@ -1,0 +1,15 @@
+id: ocd-person/56c541cb-1248-4192-8f26-addb2d9057b4
+name: Madelyn G. Alvarino
+given_name: Madelyn
+family_name: Alvarino
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '13'
+links:
+- url: https://www.palegis.us/house/members/bio/2087/rep-alvarino
+sources:
+- url: https://www.palegis.us/house/members

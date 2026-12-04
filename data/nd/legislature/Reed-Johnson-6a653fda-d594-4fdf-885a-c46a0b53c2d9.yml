@@ -1,0 +1,21 @@
+id: ocd-person/6a653fda-d594-4fdf-885a-c46a0b53c2d9
+name: Reed Johnson
+given_name: Reed
+family_name: Johnson
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '17'
+links:
+- url: https://ndlegis.gov/biography/reed-m-johnson
+other_names:
+- name: Reed M. Johnson
+sources:
+- url: https://ndlegis.gov/biography/reed-m-johnson
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

@@ -1,0 +1,17 @@
+id: ocd-person/ff58bf5f-9fe2-4efb-8244-d7acdf45ede3
+name: Jordan Varnadore
+given_name: Jordan
+family_name: Varnadore
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '71'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

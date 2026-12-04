@@ -1,0 +1,19 @@
+id: ocd-person/0569d88f-d45f-4bcd-bbed-75ab9aa44416
+name: Blaine DesLauriers
+given_name: Blaine
+family_name: DesLauriers
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '3'
+links:
+- url: https://ndlegis.gov/biography/blaine-deslauriers
+sources:
+- url: https://ndlegis.gov/biography/blaine-deslauriers
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results

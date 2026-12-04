@@ -1,0 +1,15 @@
+id: ocd-person/e3d1b8e0-1d91-4ca6-9b29-990b9434347e
+name: Brad Chambers
+given_name: Brad
+family_name: Chambers
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '41'
+links:
+- url: https://www.palegis.us/house/members/bio/2084/rep-chambers
+sources:
+- url: https://www.palegis.us/house/members
