@@ -1,0 +1,13 @@
+id: ocd-person/46d11b1f-8954-4e65-b774-9e8582541a77
+name: Luc Jasmin III
+given_name: Luc
+family_name: Jasmin III
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '3'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

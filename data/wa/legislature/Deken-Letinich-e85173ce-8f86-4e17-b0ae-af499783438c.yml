@@ -1,0 +1,13 @@
+id: ocd-person/e85173ce-8f86-4e17-b0ae-af499783438c
+name: Deken Letinich
+given_name: Deken
+family_name: Letinich
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '18'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103
