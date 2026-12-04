@@ -1,0 +1,17 @@
+id: ocd-person/7fcece8e-1a6c-4cf6-abca-ff4813440aa0
+name: Jon Maples
+given_name: Jon
+family_name: Maples
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '87'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

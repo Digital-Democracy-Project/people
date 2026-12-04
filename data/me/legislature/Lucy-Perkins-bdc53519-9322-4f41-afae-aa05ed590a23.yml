@@ -1,0 +1,15 @@
+id: ocd-person/bdc53519-9322-4f41-afae-aa05ed590a23
+name: Lucy Perkins
+given_name: Lucy
+family_name: Perkins
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '121'
+other_names:
+- name: PERKINS of South Portland
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district

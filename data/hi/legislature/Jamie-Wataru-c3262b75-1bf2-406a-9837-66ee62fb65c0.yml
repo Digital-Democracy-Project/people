@@ -1,0 +1,13 @@
+id: ocd-person/c3262b75-1bf2-406a-9837-66ee62fb65c0
+name: Jamie Wataru
+given_name: Jamie
+family_name: Wataru
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '18'
+sources:
+- url: https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt

@@ -1,0 +1,28 @@
+id: ocd-person/5178de3f-caae-4043-949b-12ff3c2e2262
+name: Chelsey Branham
+given_name: Chelsey
+family_name: Branham
+email: chelsey.branham@okhouse.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '85'
+- start_date: 2018-11-16
+  end_date: '2020-11-15'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '83'
+offices:
+- classification: capitol
+  address: Room 601, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7392
+links:
+- url: https://www.okhouse.gov/representatives/chelsey-branham
+sources:
+- url: https://www.okhouse.gov/representatives/chelsey-branham
+- url: https://www.okhouse.gov/posts/news-20261116_2
+- url: https://www.okhouse.gov/Members/Default.aspx
+- url: https://www.okhouse.gov/Members/District.aspx?District=83

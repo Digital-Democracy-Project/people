@@ -1,0 +1,20 @@
+id: ocd-person/d425c038-1bb6-4b79-8c8b-482cdf758cf9
+name: Curtis Erwin
+given_name: Curtis
+family_name: Erwin
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-16
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '32'
+offices:
+- classification: capitol
+  address: Room 413, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-521-5567
+links:
+- url: https://oksenate.gov/senators/curtis-erwin
+sources:
+- url: https://oksenate.gov/senators/curtis-erwin
+- url: https://oksenate.gov/senators

@@ -1,0 +1,17 @@
+id: ocd-person/0c744746-21b4-49c2-a096-196db9ed76a5
+name: Ashley Perez-Biliskov
+given_name: Ashley
+family_name: Perez-Biliskov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '116'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

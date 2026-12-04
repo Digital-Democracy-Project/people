@@ -1,0 +1,19 @@
+id: ocd-person/79d55944-74aa-4312-9b00-fa7c3f426985
+name: Shawn Kessel
+given_name: Shawn
+family_name: Kessel
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nd/government
+  district: '27'
+links:
+- url: https://ndlegis.gov/biography/shawn-kessel
+sources:
+- url: https://ndlegis.gov/biography/shawn-kessel
+- url: https://ndlegis.gov/assembly/70-2027/regular/members
+  note: members list page
+- url: https://resultsnd.sos.nd.gov/#election=348
+  note: 2026 general election official results
