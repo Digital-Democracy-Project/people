@@ -1,0 +1,15 @@
+id: ocd-person/75a8e0f2-2da7-4a85-9300-973945b08f16
+name: Dave Nissley
+given_name: Dave
+family_name: Nissley
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:pa/government
+  district: '100'
+links:
+- url: https://www.palegis.us/house/members/bio/2070/rep-nissley
+sources:
+- url: https://www.palegis.us/house/members

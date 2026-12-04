@@ -1,0 +1,17 @@
+id: ocd-person/74030d92-e41c-4503-901f-96c923b289b8
+name: Brian Hawkins
+given_name: Brian
+family_name: Hawkins
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '53'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

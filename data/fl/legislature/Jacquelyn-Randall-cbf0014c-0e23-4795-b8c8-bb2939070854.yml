@@ -1,0 +1,17 @@
+id: ocd-person/cbf0014c-0e23-4795-b8c8-bb2939070854
+name: Jacquelyn Randall
+given_name: Jacquelyn
+family_name: Randall
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:fl/government
+  district: '21'
+offices: []
+sources:
+- url: https://www.flhouse.gov/Sections/Representatives/representatives.aspx
+  note: 2026-2028 roster
+- url: https://floridaelectionwatch.gov/DistrictOffices/StateRepresentative
+  note: official 2026 general election result

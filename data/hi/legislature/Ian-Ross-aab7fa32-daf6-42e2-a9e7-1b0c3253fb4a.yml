@@ -1,0 +1,13 @@
+id: ocd-person/aab7fa32-daf6-42e2-a9e7-1b0c3253fb4a
+name: Ian Ross
+given_name: Ian
+family_name: Ross
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:hi/government
+  district: '26'
+sources:
+- url: https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt
