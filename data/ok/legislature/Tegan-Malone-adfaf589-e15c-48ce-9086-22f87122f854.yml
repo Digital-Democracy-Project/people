@@ -1,0 +1,21 @@
+id: ocd-person/adfaf589-e15c-48ce-9086-22f87122f854
+name: Tegan Malone
+given_name: Tegan
+family_name: Malone
+email: tegan.malone@okhouse.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ok/government
+  district: '95'
+offices:
+- classification: capitol
+  address: Room 602, 2300 N. Lincoln Blvd., Oklahoma City, OK 73105
+  voice: 405-557-7314
+links:
+- url: https://www.okhouse.gov/representatives/tegan-malone
+sources:
+- url: https://www.okhouse.gov/representatives/tegan-malone
+- url: https://www.okhouse.gov/posts/news-20261116_2

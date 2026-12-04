@@ -1,0 +1,15 @@
+id: ocd-person/be2c53eb-043c-4195-9996-68eb1b3bba18
+name: Maureen AuCoin
+given_name: Maureen
+family_name: AuCoin
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:me/government
+  district: '55'
+other_names:
+- name: AUCOIN of Hallowell
+sources:
+- url: https://legislature.maine.gov/house/MemberProfiles/List?sort=district
