@@ -12,7 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ri/government
   district: '12'
-  end_date: 2027-01-05
+  end_date: 2027-01-04
 offices:
 - classification: capitol
   address: 82 Smith St., Providence, RI 02903
