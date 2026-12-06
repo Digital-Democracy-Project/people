@@ -12,7 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '81'
-  end_date: 2027-01-11
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: Room 501-E, Coverdell Legislative Office Building 18 Capitol Square SW,
