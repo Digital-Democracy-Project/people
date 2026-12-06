@@ -13,7 +13,7 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '42'
-  end_date: 2027-01-11
+  end_date: 2027-01-10
 - start_date: 2018-01-16
   end_date: 2025-01-13
   type: upper
