@@ -13,7 +13,7 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:ak/government
   district: O
 - start_date: 2023-01-17
-  end_date: 2025-11-28
+  end_date: 2025-11-29
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ak/government
   district: '29'
