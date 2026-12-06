@@ -10,7 +10,7 @@ party:
 - name: Democratic
 roles:
 - start_date: 1997-01-13
-  end_date: 2027-01-11
+  end_date: 2027-01-10
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '31'

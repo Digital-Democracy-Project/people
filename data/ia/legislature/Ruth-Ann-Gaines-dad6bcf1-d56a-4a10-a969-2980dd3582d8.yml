@@ -12,7 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '33'
-  end_date: 2027-01-11
+  end_date: 2027-01-10
 - end_date: 2023-01-01
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
