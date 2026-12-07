@@ -29,6 +29,10 @@ other_names:
 - name: Burrows, Dustin
 - name: D. Burrows
 - name: D.R. Burrows
+- start_date: 2025-01-14
+  name: Mr Speaker
+- start_date: 2025-01-14
+  name: Mr. Speaker
 other_identifiers:
 - scheme: legacy_openstates
   identifier: TXL000500
