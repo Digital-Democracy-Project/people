@@ -1,0 +1,17 @@
+id: ocd-person/8df9ce02-ea28-4956-8257-a6db9bd1e165
+name: Dom Belza
+given_name: Dom
+family_name: Belza
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '3'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/03
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/03
+- url: https://www.assembly.ca.gov/assemblymembers

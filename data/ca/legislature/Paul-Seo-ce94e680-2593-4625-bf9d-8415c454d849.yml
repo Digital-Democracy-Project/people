@@ -1,0 +1,17 @@
+id: ocd-person/ce94e680-2593-4625-bf9d-8415c454d849
+name: Paul Seo
+given_name: Paul
+family_name: Seo
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '66'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/66
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/66
+- url: https://www.assembly.ca.gov/assemblymembers

@@ -1,0 +1,17 @@
+id: ocd-person/e95bd7f5-fc0d-43b1-ae71-64787ddbc370
+name: Ida Obeso-Martinez
+given_name: Ida
+family_name: Obeso-Martinez
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '36'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/36
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/36
+- url: https://www.assembly.ca.gov/assemblymembers
