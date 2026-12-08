@@ -1,0 +1,17 @@
+id: ocd-person/fbe451dc-e2a2-4f58-941c-e0d1f40ea7f5
+name: Sara Hernandez
+given_name: Sara
+family_name: Hernandez
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '26'
+offices: []
+links:
+- url: https://sd26.senate.ca.gov/
+sources:
+- url: https://sd26.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators

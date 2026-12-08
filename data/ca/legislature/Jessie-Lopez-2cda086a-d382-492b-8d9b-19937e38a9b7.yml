@@ -1,0 +1,17 @@
+id: ocd-person/2cda086a-d382-492b-8d9b-19937e38a9b7
+name: Jessie Lopez
+given_name: Jessie
+family_name: Lopez
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '68'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/68
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/68
+- url: https://www.assembly.ca.gov/assemblymembers

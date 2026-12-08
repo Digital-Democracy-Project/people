@@ -1,0 +1,17 @@
+id: ocd-person/25741071-3102-46db-b4fa-cc51fd0939f5
+name: Paula Swift
+given_name: Paula
+family_name: Swift
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '70'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/70
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/70
+- url: https://www.assembly.ca.gov/assemblymembers

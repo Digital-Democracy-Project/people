@@ -1,0 +1,17 @@
+id: ocd-person/fd871c91-bb0f-41b8-8dc6-d4535c6a1af9
+name: Deborah Klein Lopez
+given_name: Deborah
+family_name: Klein Lopez
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '42'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/42
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/42
+- url: https://www.assembly.ca.gov/assemblymembers

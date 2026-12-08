@@ -12,7 +12,7 @@ ar:
 ca:
   vacancies:
   - chamber: lower
-    district: '3'
+    district: '32'
     vacant_until: 2027-02-03
 co:
   vacancies: []

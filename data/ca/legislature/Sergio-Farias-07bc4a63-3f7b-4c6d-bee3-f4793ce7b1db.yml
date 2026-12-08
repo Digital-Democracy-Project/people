@@ -1,0 +1,17 @@
+id: ocd-person/07bc4a63-3f7b-4c6d-bee3-f4793ce7b1db
+name: Sergio Farias
+given_name: Sergio
+family_name: Farias
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '74'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/74
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/74
+- url: https://www.assembly.ca.gov/assemblymembers

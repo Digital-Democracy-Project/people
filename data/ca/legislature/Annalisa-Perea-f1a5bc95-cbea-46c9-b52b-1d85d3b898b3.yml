@@ -1,0 +1,17 @@
+id: ocd-person/f1a5bc95-cbea-46c9-b52b-1d85d3b898b3
+name: Annalisa Perea
+given_name: Annalisa
+family_name: Perea
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '31'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/31
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/31
+- url: https://www.assembly.ca.gov/assemblymembers
