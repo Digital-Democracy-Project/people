@@ -1,0 +1,13 @@
+id: ocd-person/b2efc9c5-4045-432d-848f-50ac7ccb5ad3
+name: Adam Peters
+given_name: Adam
+family_name: Peters
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '97'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

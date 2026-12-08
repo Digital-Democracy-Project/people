@@ -1,0 +1,13 @@
+id: ocd-person/32a6db27-4008-475c-9a80-cf9fbcfee25a
+name: Jason Sandholdt
+given_name: Jason
+family_name: Sandholdt
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '37'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

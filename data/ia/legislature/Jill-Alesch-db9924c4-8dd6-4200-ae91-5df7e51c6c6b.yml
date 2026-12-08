@@ -1,0 +1,13 @@
+id: ocd-person/db9924c4-8dd6-4200-ae91-5df7e51c6c6b
+name: Jill Alesch
+given_name: Jill
+family_name: Alesch
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '43'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

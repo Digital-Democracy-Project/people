@@ -1,0 +1,13 @@
+id: ocd-person/3e868f86-2924-43d4-b0d9-afc252edbdb8
+name: Sam Wooden
+given_name: Sam
+family_name: Wooden
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '71'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

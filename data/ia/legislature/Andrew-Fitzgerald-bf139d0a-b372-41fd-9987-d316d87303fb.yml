@@ -1,0 +1,13 @@
+id: ocd-person/bf139d0a-b372-41fd-9987-d316d87303fb
+name: Andrew Fitzgerald
+given_name: Andrew
+family_name: Fitzgerald
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '98'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

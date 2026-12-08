@@ -1,0 +1,13 @@
+id: ocd-person/231e4d3e-c9d9-4baa-900c-f84040f2bde6
+name: Matthew Oleson
+given_name: Matthew
+family_name: Oleson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '38'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

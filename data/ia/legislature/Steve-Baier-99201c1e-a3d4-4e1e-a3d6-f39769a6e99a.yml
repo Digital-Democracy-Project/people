@@ -1,0 +1,13 @@
+id: ocd-person/99201c1e-a3d4-4e1e-a3d6-f39769a6e99a
+name: Steve Baier
+given_name: Steve
+family_name: Baier
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '9'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

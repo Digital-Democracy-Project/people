@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ia/government
   district: '76'
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: State Capitol Building 1007 E. Grand Ave., Des Moines, IA 50319

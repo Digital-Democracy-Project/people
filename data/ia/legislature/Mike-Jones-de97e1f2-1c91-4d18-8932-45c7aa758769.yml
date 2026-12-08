@@ -1,0 +1,13 @@
+id: ocd-person/de97e1f2-1c91-4d18-8932-45c7aa758769
+name: Mike Jones
+given_name: Mike
+family_name: Jones
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '32'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary
