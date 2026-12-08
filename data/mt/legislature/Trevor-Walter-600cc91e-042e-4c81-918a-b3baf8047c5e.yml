@@ -1,0 +1,14 @@
+id: ocd-person/600cc91e-042e-4c81-918a-b3baf8047c5e
+name: Trevor Walter
+given_name: Trevor
+family_name: Walter
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '69'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

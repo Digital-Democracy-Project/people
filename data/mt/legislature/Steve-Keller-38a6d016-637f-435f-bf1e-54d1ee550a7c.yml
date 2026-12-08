@@ -1,0 +1,14 @@
+id: ocd-person/38a6d016-637f-435f-bf1e-54d1ee550a7c
+name: Steve Keller
+given_name: Steve
+family_name: Keller
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '20'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

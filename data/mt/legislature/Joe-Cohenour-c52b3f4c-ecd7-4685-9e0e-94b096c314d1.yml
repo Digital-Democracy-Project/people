@@ -1,0 +1,16 @@
+id: ocd-person/c52b3f4c-ecd7-4685-9e0e-94b096c314d1
+name: Joe Cohenour
+given_name: Joe
+family_name: Cohenour
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '83'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04, re-read 2026-12-08)
+- url: https://ehmonitor.com/what-im-focused-on-for-hd-83/
+  note: East Helena Monitor column by the candidate ("HD 83 rep-elect Joe Cohenour"); first name Joe is from press, legal name not seen

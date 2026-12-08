@@ -1,0 +1,14 @@
+id: ocd-person/ab68f00e-8a81-42de-91d5-e05c249582f3
+name: Ty Linger
+given_name: Ty
+family_name: Linger
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '36'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

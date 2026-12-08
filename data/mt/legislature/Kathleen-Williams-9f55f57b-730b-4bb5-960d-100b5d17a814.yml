@@ -6,6 +6,10 @@ image: http://leg.mt.gov/images/legislators_64th/12612.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '31'
 - start_date: '2011-01-01'
   end_date: '2014-12-31'
   type: lower
@@ -26,3 +30,5 @@ other_identifiers:
 sources:
 - url: http://leg.mt.gov/css/Sessions/64th/leg_info.asp?HouseID=0&SessionID=109&LAWSID=12612
 - url: http://leg.mt.gov/content/sessions/64th/2015HouseMembers.txt
+- url: https://www.bozemandailychronicle.com/news/after-five-years-on-sidelines-bozeman-democrat-kathleen-williams-running-for-state-senate/article_11bcdcb9-658e-42d3-a244-deb087afee61.html
+  note: Bozeman Daily Chronicle, same person (former HD 65/61, 2011-2017) running for SD 31 in 2026

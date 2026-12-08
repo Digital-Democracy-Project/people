@@ -1,0 +1,14 @@
+id: ocd-person/ff7ffc64-12af-430b-b000-882bcf02eae1
+name: Chisholm Christensen
+given_name: Chisholm
+family_name: Christensen
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '28'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)
