@@ -180,6 +180,9 @@ tx:
 ut:
   vacancies:
   - chamber: lower
+    district: '10'
+    vacant_until: 2027-01-01
+  - chamber: lower
     district: '16'
     vacant_until: 2027-01-01
 us:
