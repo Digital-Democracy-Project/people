@@ -1,0 +1,14 @@
+id: ocd-person/0547fe02-ade3-495b-b049-91c7f17f9431
+name: Mathewos Samson
+given_name: Mathewos
+family_name: Samson
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '58'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

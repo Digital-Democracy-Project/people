@@ -8,6 +8,10 @@ image: https://www.legis.ga.gov/api/images/default-source/portraits/mughal-faroo
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '105'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
