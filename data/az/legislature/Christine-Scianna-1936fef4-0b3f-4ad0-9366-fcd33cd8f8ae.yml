@@ -1,0 +1,17 @@
+id: ocd-person/1936fef4-0b3f-4ad0-9366-fcd33cd8f8ae
+name: Christine Scianna
+given_name: Christine
+family_name: Scianna
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '29'
+other_names:
+- name: Christine Marie Scianna
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03

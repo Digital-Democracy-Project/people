@@ -1,0 +1,15 @@
+id: ocd-person/41ceeb6e-fa53-492e-901c-9fa72503d9a9
+name: George Khalaf
+given_name: George
+family_name: Khalaf
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '3'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
