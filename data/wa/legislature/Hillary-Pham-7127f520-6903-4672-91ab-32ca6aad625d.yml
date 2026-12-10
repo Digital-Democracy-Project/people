@@ -1,0 +1,13 @@
+id: ocd-person/7127f520-6903-4672-91ab-32ca6aad625d
+name: Hillary Q. Pham
+given_name: Hillary
+family_name: Pham
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '4'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103
