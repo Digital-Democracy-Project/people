@@ -1,0 +1,14 @@
+id: ocd-person/96ba8d4e-9cd6-40a5-a278-d44f47f1bdf5
+name: Timothy Hanigan
+given_name: Timothy
+family_name: Hanigan
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '3'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

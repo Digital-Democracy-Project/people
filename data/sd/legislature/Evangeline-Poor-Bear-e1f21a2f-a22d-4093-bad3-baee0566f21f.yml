@@ -1,0 +1,14 @@
+id: ocd-person/e1f21a2f-a22d-4093-bad3-baee0566f21f
+name: Evangeline Poor Bear
+given_name: Evangeline
+family_name: Poor Bear
+party:
+- name: Independent
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '27'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)
