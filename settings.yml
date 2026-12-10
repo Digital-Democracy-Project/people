@@ -177,11 +177,6 @@ tx:
   - chamber: upper
     district: '22'
     vacant_until: 2027-02-03
-ut:
-  vacancies:
-  - chamber: lower
-    district: '16'
-    vacant_until: 2027-01-01
 us:
   vacancies:
   - chamber: lower
