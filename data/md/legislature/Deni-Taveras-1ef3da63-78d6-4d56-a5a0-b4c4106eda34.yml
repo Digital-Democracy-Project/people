@@ -9,7 +9,12 @@ image: https://global-uploads.webflow.com/5e1b86c619c05c91b9967ad6/620e4aa91638b
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 47B
 - start_date: 2023-01-11
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: 47B

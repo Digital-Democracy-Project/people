@@ -1,0 +1,13 @@
+id: ocd-person/b172aba5-11c2-441b-9d3d-ee8e6b6e3ff5
+name: LaTasha R. Ward
+given_name: LaTasha R.
+family_name: Ward
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '24'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html
