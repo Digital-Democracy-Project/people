@@ -1,0 +1,13 @@
+id: ocd-person/7dddf7b1-acc8-450d-baca-360664a2a49b
+name: Amy Taylor North
+given_name: Amy
+family_name: North
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '74'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

@@ -1,0 +1,13 @@
+id: ocd-person/c5c9dd44-a297-44ff-90a0-c7fdb74d19dc
+name: Elma Hairston
+given_name: Elma
+family_name: Hairston
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '59'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

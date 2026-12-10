@@ -1,0 +1,13 @@
+id: ocd-person/3af783ad-0ed8-42e0-983b-4214b91356f9
+name: Patricia Smith
+given_name: Patricia
+family_name: Smith
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '23'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

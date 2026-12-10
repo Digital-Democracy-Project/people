@@ -1,0 +1,13 @@
+id: ocd-person/6d2088d4-a002-438e-8e82-e73584f25942
+name: Jen Wiles
+given_name: Jen
+family_name: Wiles
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '75'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

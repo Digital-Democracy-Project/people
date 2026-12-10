@@ -1,0 +1,13 @@
+id: ocd-person/5024e8bb-a7fb-4420-bd17-e4b3931f670d
+name: Darren Armstrong
+given_name: Darren
+family_name: Armstrong
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '79'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

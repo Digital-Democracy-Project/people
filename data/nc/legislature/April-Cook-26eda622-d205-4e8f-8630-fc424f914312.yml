@@ -1,0 +1,13 @@
+id: ocd-person/26eda622-d205-4e8f-8630-fc424f914312
+name: April Cook
+given_name: April
+family_name: Cook
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '34'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

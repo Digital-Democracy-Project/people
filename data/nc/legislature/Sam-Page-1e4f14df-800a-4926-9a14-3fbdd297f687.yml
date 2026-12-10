@@ -1,0 +1,13 @@
+id: ocd-person/1e4f14df-800a-4926-9a14-3fbdd297f687
+name: Sam Page
+given_name: Sam
+family_name: Page
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '26'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
