@@ -1,0 +1,15 @@
+id: ocd-person/c1867d07-d28b-44ba-b2a3-1192c2260fca
+name: Lisa Lopez
+given_name: Lisa
+family_name: Lopez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 6th Norfolk
+other_names:
+- name: Lisa R. Lopez
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03
