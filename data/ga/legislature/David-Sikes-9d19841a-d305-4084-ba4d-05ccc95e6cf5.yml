@@ -1,0 +1,14 @@
+id: ocd-person/9d19841a-d305-4084-ba4d-05ccc95e6cf5
+name: David Sikes
+given_name: David
+family_name: Sikes
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '19'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

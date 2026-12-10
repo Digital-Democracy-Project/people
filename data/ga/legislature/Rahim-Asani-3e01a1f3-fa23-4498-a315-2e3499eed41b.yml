@@ -1,0 +1,14 @@
+id: ocd-person/3e01a1f3-fa23-4498-a315-2e3499eed41b
+name: Rahim Asani
+given_name: Rahim
+family_name: Asani
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '108'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results
