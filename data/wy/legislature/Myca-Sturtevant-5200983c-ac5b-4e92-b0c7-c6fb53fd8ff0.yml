@@ -1,0 +1,13 @@
+id: ocd-person/5200983c-ac5b-4e92-b0c7-c6fb53fd8ff0
+name: Myca Sturtevant
+given_name: Myca
+family_name: Sturtevant
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '29'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

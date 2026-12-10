@@ -1,0 +1,13 @@
+id: ocd-person/84aa4b4d-0db3-4825-bf4c-d17ad3bd1297
+name: Erin Edwards
+given_name: Erin
+family_name: Edwards
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '41'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

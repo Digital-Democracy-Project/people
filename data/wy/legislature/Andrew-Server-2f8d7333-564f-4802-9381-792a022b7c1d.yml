@@ -1,0 +1,13 @@
+id: ocd-person/2f8d7333-564f-4802-9381-792a022b7c1d
+name: Andrew Server
+given_name: Andrew
+family_name: Server
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '61'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf
