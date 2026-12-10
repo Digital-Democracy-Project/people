@@ -1,0 +1,13 @@
+id: ocd-person/ac1cabe6-85b7-4f88-9357-c2f40c981bcf
+name: Stephanie Guerrero Saenz
+given_name: Stephanie
+family_name: Saenz
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '34'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

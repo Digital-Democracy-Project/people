@@ -1,0 +1,13 @@
+id: ocd-person/e8134fbc-fe11-45b4-b04b-01761bbb0b43
+name: Sandy Ibanez
+given_name: Sandy
+family_name: Ibanez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '28'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

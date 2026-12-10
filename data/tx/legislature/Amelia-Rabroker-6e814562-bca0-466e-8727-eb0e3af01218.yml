@@ -1,0 +1,13 @@
+id: ocd-person/6e814562-bca0-466e-8727-eb0e3af01218
+name: Amelia Rabroker
+given_name: Amelia
+family_name: Rabroker
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '55'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

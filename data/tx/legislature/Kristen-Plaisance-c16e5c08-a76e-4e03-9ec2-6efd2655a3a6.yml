@@ -1,0 +1,13 @@
+id: ocd-person/c16e5c08-a76e-4e03-9ec2-6efd2655a3a6
+name: Kristen Plaisance
+given_name: Kristen
+family_name: Plaisance
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '3'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

@@ -1,0 +1,13 @@
+id: ocd-person/88d06088-f8c1-4dba-9b61-4c02895579db
+name: Samantha Lopez-Resendez
+given_name: Samantha
+family_name: Lopez-Resendez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '50'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html
