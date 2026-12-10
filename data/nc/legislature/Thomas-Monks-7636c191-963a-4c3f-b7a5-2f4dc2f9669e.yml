@@ -1,0 +1,15 @@
+id: ocd-person/7636c191-963a-4c3f-b7a5-2f4dc2f9669e
+name: Thomas Monks
+given_name: Thomas
+family_name: Monks
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '73'
+other_names:
+- name: Thomas J. Monks
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
