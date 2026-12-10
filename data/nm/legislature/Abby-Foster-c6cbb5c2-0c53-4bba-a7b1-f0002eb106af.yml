@@ -1,0 +1,15 @@
+id: ocd-person/c6cbb5c2-0c53-4bba-a7b1-f0002eb106af
+name: Abby Foster
+given_name: Abby
+family_name: Foster
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '27'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
