@@ -1,0 +1,13 @@
+id: ocd-person/406e4057-2654-4888-a370-f209c366a1c3
+name: Denise Krause
+given_name: Denise
+family_name: Krause
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '3'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY
