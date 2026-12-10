@@ -162,10 +162,7 @@ oh:
     district: '13'
     vacant_until: 2027-02-03
 ri:
-  vacancies:
-  - chamber: lower
-    district: '31'
-    vacant_until: 2027-01-05
+  vacancies: []
 tx:
   vacancies:
   - chamber: lower

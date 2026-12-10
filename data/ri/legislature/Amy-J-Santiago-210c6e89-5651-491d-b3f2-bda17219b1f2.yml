@@ -1,0 +1,14 @@
+id: ocd-person/210c6e89-5651-491d-b3f2-bda17219b1f2
+name: Amy J. Santiago
+given_name: Amy
+family_name: Santiago
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '7'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04

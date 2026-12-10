@@ -1,0 +1,14 @@
+id: ocd-person/8bba80a0-cf10-4ed1-b4aa-1b920058f19b
+name: Zakary J. Pereira
+given_name: Zakary
+family_name: Pereira
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '22'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04

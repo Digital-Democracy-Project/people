@@ -1,0 +1,14 @@
+id: ocd-person/1784d223-a37f-47ba-84a6-b835b7a58837
+name: Edward W. Stravato
+given_name: Edward
+family_name: Stravato
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '42'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04

@@ -1,0 +1,14 @@
+id: ocd-person/9b1f982d-02a4-4559-ac94-dbc93c74447d
+name: Arlette Hidalgo
+given_name: Arlette
+family_name: Hidalgo
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '12'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04
