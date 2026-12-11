@@ -16,6 +16,11 @@ ca:
     vacant_until: 2027-02-03
 co:
   vacancies: []
+dc:
+  vacancies:
+  - chamber: legislature
+    district: At-Large
+    vacant_until: 2026-12-31
 fl:
   vacancies:
   - chamber: upper
