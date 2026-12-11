@@ -1,0 +1,16 @@
+id: ocd-person/3b34962d-f5b3-4b49-a0a4-630df39ea97a
+name: Oziel Ochoa Jr.
+given_name: Oziel
+family_name: Ochoa
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '37'
+other_names:
+- name: Ochoa, Jr.
+sources:
+- url: https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4965
+- url: https://electionresults.sos.state.tx.us/results.html

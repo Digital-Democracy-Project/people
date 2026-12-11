@@ -1,0 +1,13 @@
+id: ocd-person/c9195fdc-6479-4b06-a3a5-73003bf93ef6
+name: Sara McGee
+given_name: Sara
+family_name: McGee
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '132'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

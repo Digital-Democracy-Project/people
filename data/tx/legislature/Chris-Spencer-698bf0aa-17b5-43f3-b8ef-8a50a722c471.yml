@@ -1,0 +1,13 @@
+id: ocd-person/698bf0aa-17b5-43f3-b8ef-8a50a722c471
+name: Chris Spencer
+given_name: Chris
+family_name: Spencer
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '1'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

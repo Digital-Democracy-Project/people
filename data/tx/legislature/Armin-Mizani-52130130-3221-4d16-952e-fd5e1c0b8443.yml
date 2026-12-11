@@ -3,7 +3,13 @@ name: Armin Mizani
 given_name: Armin
 family_name: Mizani
 email: amizani@cityofkeller.com
+party:
+- name: Republican
 roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '98'
 - end_date: '2023-11-07'
   type: mayor
   jurisdiction: ocd-jurisdiction/country:us/state:tx/place:keller/government
@@ -11,3 +17,5 @@ offices:
 - classification: primary
   address: PO Box 770;Keller, TX 76244
   voice: 817-743-4007
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html
