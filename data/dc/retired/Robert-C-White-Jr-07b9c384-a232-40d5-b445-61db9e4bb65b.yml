@@ -29,6 +29,13 @@ other_names:
 - name: Robert C. White, Jr.
 - name: White, R.
 - name: White, Robert C. Jr.
+other_identifiers:
+- scheme: openstates
+  identifier: ocd-person/039d6153-d791-42ff-9fb1-3326c4565c53
+- scheme: legacy_openstates
+  identifier: DCL000055
+- scheme: legacy_openstates
+  identifier: DCL000056
 sources:
 - url: https://ballotpedia.org/Robert_White_(District_of_Columbia)
 - url: https://dccouncil.gov/council/councilmember-robert-c-white-jr
