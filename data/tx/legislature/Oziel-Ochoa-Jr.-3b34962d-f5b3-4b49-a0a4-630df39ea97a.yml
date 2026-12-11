@@ -9,5 +9,8 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:tx/government
   district: '37'
+other_names:
+- name: Ochoa, Jr.
 sources:
+- url: https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4965
 - url: https://electionresults.sos.state.tx.us/results.html
