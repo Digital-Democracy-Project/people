@@ -29,6 +29,7 @@ other_names:
 - name: Bernstein, Beth
 - name: Bernstein, Beth E.
 - name: Beth E. Bernstein
+- name: E. Bernstein
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SCL000184
@@ -40,6 +41,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?code=0141477256
 - url: https://www.linkedin.com/in/beth-bernstein-6475a57
 - url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=0141477256
 extras:
   counties represented: Richland County
