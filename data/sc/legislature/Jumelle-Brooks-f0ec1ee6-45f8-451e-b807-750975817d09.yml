@@ -1,0 +1,16 @@
+id: ocd-person/f0ec1ee6-45f8-451e-b807-750975817d09
+name: Jumelle Brooks
+given_name: Jumelle
+family_name: Brooks
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '12'
+other_names:
+- name: J.T. Brooks
+- name: Jumelle J.T. Brooks
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

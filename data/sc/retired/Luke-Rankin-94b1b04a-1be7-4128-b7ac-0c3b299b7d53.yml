@@ -2,21 +2,19 @@ id: ocd-person/94b1b04a-1be7-4128-b7ac-0c3b299b7d53
 name: Luke Rankin
 given_name: Luke
 family_name: Rankin
-birth_date: 1997-08-16
 gender: Male
 email: lukerankin@schouse.gov
+birth_date: 1997-08-16
 image: https://lirp.cdn-website.com/44a83ceb/dms3rep/multi/opt/P1011798-1920w.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2024-11-11
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '14'
-offices:
-- classification: capitol
-  address: Room 420A, Blatt Building P.O. Box 11867, Columbia, SC 29211
-  voice: 803-212-6713
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://www.scstatehouse.gov/member.php?code=1510227092
 other_names:

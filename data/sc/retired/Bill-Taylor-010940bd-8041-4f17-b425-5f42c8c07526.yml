@@ -2,20 +2,18 @@ id: ocd-person/010940bd-8041-4f17-b425-5f42c8c07526
 name: Bill Taylor
 given_name: Bill
 family_name: Taylor
-birth_date: 1946-07-16
 gender: Male
 email: billtaylor@schouse.gov
+birth_date: 1946-07-16
 image: https://scstatehouse.gov/images/members/1811363419.jpg
 party:
 - name: Republican
 roles:
-- type: lower
+- end_date: '2026-11-08'
+  type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '86'
-offices:
-- classification: capitol
-  address: Room 416B, Blatt Building P.O. Box 11867, Columbia, SC 29201
-  voice: 803-212-6923
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://scstatehouse.gov/member.php?code=1811363419
   note: homepage

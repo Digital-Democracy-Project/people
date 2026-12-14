@@ -2,21 +2,19 @@ id: ocd-person/d09020dc-87bc-49b4-a039-2a2809ab88cc
 name: Brandon Cox
 given_name: Brandon
 family_name: Cox
-birth_date: 1974-12-14
 gender: Male
 email: brandoncox@schouse.gov
+birth_date: 1974-12-14
 image: https://scstatehouse.gov/images/members/0428124949.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2022-11-14
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '92'
-offices:
-- classification: capitol
-  address: Room 310A, Blatt Building P.O. Box 11867, Columbia, SC 29211
-  voice: 803-212-6886
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://scstatehouse.gov/member.php?code=0428124949
   note: homepage

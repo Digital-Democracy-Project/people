@@ -2,21 +2,19 @@ id: ocd-person/a0512457-cf73-4c3a-8190-d381a90af2d8
 name: Spencer Wetmore
 given_name: Spencer
 family_name: Wetmore
-birth_date: 1983-04-22
 gender: Female
 email: spencerwetmore@schouse.gov
+birth_date: 1983-04-22
 image: https://scstatehouse.gov/images/members/1905681590.jpg
 party:
 - name: Democratic
 roles:
 - start_date: 2020-09-15
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '115'
-offices:
-- classification: capitol
-  address: Room 422C, Blatt Building P.O. Box 11867, Columbia, SC 29201
-  voice: 803-212-6872
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://scstatehouse.gov/member.php?code=1905681590
   note: homepage

@@ -2,21 +2,19 @@ id: ocd-person/9d1ecabb-7f76-4f2e-9951-03599223ca4c
 name: Mark Smith
 given_name: Mark
 family_name: Smith
-birth_date: 1970-06-18
 gender: Male
 email: marksmith@schouse.gov
+birth_date: 1970-06-18
 image: https://scstatehouse.gov/images/members/1724999793.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2020-11-09
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '99'
-offices:
-- classification: capitol
-  address: Room 327A, Blatt Building P.O. Box 11867, Columbia, SC 29201
-  voice: 803-212-6719
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://scstatehouse.gov/member.php?code=1724999793
   note: homepage
