@@ -28,6 +28,7 @@ other_names:
 - name: Dillard, C.
 - name: Dillard, Chandra
 - name: Dillard, Chandra E.
+- name: E. Dillard
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SCL000082
@@ -39,6 +40,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?code=0479545397
 - url: https://www.linkedin.com/in/chandra-dillard-a0b2457
 - url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=0479545397
 extras:
   Home Address Home Phone: (864) 233-6549
