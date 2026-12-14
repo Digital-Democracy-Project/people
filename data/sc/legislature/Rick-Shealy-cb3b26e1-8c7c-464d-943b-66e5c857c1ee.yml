@@ -1,0 +1,15 @@
+id: ocd-person/cb3b26e1-8c7c-464d-943b-66e5c857c1ee
+name: Rick Shealy
+given_name: Rick
+family_name: Shealy
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '14'
+other_names:
+- name: 'Richard L. "Rick" Shealy'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

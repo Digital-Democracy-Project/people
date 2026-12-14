@@ -1,0 +1,15 @@
+id: ocd-person/c2e2692a-6939-4b8f-a0ed-913069e8ff18
+name: Clay Counts
+given_name: Clay
+family_name: Counts
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '4'
+other_names:
+- name: Clay C. Counts
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

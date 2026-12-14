@@ -1,0 +1,13 @@
+id: ocd-person/9d7718a5-6f81-4c78-aa61-e1169b4ffc08
+name: Clay Middleton
+given_name: Clay
+family_name: Middleton
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '116'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

@@ -2,17 +2,19 @@ id: ocd-person/4ae40a76-8a57-40b1-b4cd-0218170e3ff8
 name: Jermaine Johnson
 given_name: Jermaine
 family_name: Johnson
-birth_date: 1985-07-04
 gender: Male
 email: jermainejohnson@schouse.gov
+birth_date: 1985-07-04
 image: https://scstatehouse.gov/images/members/0943181705.jpg
 party:
 - name: Democratic
 roles:
 - start_date: 2024-11-11
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '52'
+  end_reason: Seat held by a different member on the official 127th House roster
 - start_date: 2020-11-09
   end_date: 2022-11-13
   type: lower
@@ -23,10 +25,6 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '70'
-offices:
-- classification: capitol
-  address: Room 330B, Blatt Building P.O. Box 11867, Columbia, SC 29201
-  voice: 803-212-6818
 links:
 - url: https://scstatehouse.gov/member.php?code=0943181705
   note: homepage
