@@ -2,21 +2,19 @@ id: ocd-person/066a2879-ab95-4082-803d-9c4dd582f04e
 name: Bill Hager
 given_name: Bill
 family_name: Hager
-birth_date: 1960-02-07
 gender: Male
 email: billhager@schouse.gov
+birth_date: 1960-02-07
 image: https://scstatehouse.gov/images/members/0733948776.jpg
 party:
 - name: Republican
 roles:
 - start_date: 2022-11-14
+  end_date: '2026-11-08'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sc/government
   district: '122'
-offices:
-- classification: capitol
-  address: Room 432D, Blatt Building P.O. Box 11867, Columbia, SC 29201
-  voice: 803-212-6974
+  end_reason: Seat held by a different member on the official 127th House roster
 links:
 - url: https://scstatehouse.gov/member.php?code=0733948776
   note: homepage
