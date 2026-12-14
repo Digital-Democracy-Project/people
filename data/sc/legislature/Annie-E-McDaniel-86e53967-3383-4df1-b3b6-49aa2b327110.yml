@@ -26,6 +26,7 @@ other_names:
 - name: A. McDaniel
 - name: A.E. McDaniel
 - name: Annie E. McDaniel
+- name: E. McDaniel
 - name: McDaniel, A.
 - name: McDaniel, Annie
 - name: McDaniel, Annie E.
@@ -37,6 +38,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?code=1221590763
 - url: https://www.linkedin.com/in/annie-mcdaniel-429a55
 - url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=1221590763
 extras:
   Home Address Home Phone: (803) 635-6894
