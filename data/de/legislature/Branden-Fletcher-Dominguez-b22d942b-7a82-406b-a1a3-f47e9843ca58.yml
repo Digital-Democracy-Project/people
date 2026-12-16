@@ -1,0 +1,16 @@
+id: ocd-person/b22d942b-7a82-406b-a1a3-f47e9843ca58
+name: Branden Fletcher-Dominguez
+given_name: Branden
+family_name: Fletcher-Dominguez
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '3'
+links:
+- url: https://housedems.delaware.gov/members/house-district-3
+sources:
+- url: https://housedems.delaware.gov/members/house-district-3
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

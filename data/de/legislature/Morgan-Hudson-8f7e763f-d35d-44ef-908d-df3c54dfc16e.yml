@@ -1,0 +1,16 @@
+id: ocd-person/8f7e763f-d35d-44ef-908d-df3c54dfc16e
+name: Morgan Hudson
+given_name: Morgan
+family_name: Hudson
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '33'
+links:
+- url: https://housegop.delaware.gov/members/house-district-33
+sources:
+- url: https://housegop.delaware.gov/members/house-district-33
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

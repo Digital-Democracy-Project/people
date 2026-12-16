@@ -10,6 +10,7 @@ party:
 - name: Republican
 roles:
 - start_date: 2014-11-05
+  end_date: '2026-11-03'
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:de/government
   district: '34'

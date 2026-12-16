@@ -1,0 +1,16 @@
+id: ocd-person/e47bd051-3d2c-4b7f-bb84-22d9b4b96049
+name: Carlie Carey
+given_name: Carlie
+family_name: Carey
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '38'
+links:
+- url: https://housegop.delaware.gov/members/house-district-38
+sources:
+- url: https://housegop.delaware.gov/members/house-district-38
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers
