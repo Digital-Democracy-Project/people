@@ -1,0 +1,18 @@
+id: ocd-person/01807e7a-944f-4da4-b6a1-3a7b4650bf2c
+name: Greg Erskine
+given_name: Greg
+family_name: Erskine
+email: greg.erskine@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 22
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11684
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11684
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

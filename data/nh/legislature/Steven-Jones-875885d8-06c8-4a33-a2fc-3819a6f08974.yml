@@ -1,0 +1,18 @@
+id: ocd-person/875885d8-06c8-4a33-a2fc-3819a6f08974
+name: Steven Jones
+given_name: Steven
+family_name: Jones
+email: steven.jones@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 11
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11722
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11722
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

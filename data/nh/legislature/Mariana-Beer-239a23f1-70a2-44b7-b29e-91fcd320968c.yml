@@ -1,0 +1,18 @@
+id: ocd-person/239a23f1-70a2-44b7-b29e-91fcd320968c
+name: Mariana Beer
+given_name: Mariana
+family_name: Beer
+email: mariana.beer@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 12
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11708
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11708
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

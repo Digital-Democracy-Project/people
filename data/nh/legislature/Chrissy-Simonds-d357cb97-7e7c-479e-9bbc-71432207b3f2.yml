@@ -1,0 +1,18 @@
+id: ocd-person/d357cb97-7e7c-479e-9bbc-71432207b3f2
+name: Chrissy Simonds
+given_name: Chrissy
+family_name: Simonds
+email: chrissy.simonds@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 19
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11682
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11682
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

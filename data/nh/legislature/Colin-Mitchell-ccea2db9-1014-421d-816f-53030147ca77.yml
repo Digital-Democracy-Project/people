@@ -1,0 +1,18 @@
+id: ocd-person/ccea2db9-1014-421d-816f-53030147ca77
+name: Colin Mitchell
+given_name: Colin
+family_name: Mitchell
+email: colin.mitchell@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 8
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11878
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11878
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

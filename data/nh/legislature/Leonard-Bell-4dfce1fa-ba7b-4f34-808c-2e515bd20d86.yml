@@ -1,0 +1,18 @@
+id: ocd-person/4dfce1fa-ba7b-4f34-808c-2e515bd20d86
+name: Leonard Bell
+given_name: Leonard
+family_name: Bell
+email: leonard.bell@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '18'
+links:
+- url: https://gc.nh.gov/senate/members/webpages/district18.aspx
+sources:
+- url: https://gc.nh.gov/senate/members/webpages/district18.aspx
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/senate/members/senate_roster.aspx
