@@ -1,0 +1,18 @@
+id: ocd-person/78511cb3-05bc-44fb-a997-6a77e8397862
+name: Mark Evans
+given_name: Mark
+family_name: Evans
+email: mark.evans@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Coos 5
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10045
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10045
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

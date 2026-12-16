@@ -1,0 +1,18 @@
+id: ocd-person/e5c8dbee-2912-41f3-a46f-9cef304b9d18
+name: Matthew Brown
+given_name: Matthew
+family_name: Brown
+email: matthew.brown@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 12
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11673
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11673
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

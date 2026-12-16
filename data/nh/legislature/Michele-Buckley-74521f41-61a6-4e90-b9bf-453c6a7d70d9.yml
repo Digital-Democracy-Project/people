@@ -1,0 +1,18 @@
+id: ocd-person/74521f41-61a6-4e90-b9bf-453c6a7d70d9
+name: Michele Buckley
+given_name: Michele
+family_name: Buckley
+email: michele.buckley@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11666
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11666
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

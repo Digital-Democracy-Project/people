@@ -1,0 +1,18 @@
+id: ocd-person/132d8667-8f09-43f5-96a9-c9509ba009ab
+name: Greg Mathieson
+given_name: Greg
+family_name: Mathieson
+email: greg.mathieson@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Grafton 5
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11327
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11327
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

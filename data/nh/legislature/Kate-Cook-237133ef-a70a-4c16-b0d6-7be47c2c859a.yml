@@ -1,0 +1,18 @@
+id: ocd-person/237133ef-a70a-4c16-b0d6-7be47c2c859a
+name: Kate Cook
+given_name: Kate
+family_name: Cook
+email: kate.cook@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 37
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11752
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11752
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

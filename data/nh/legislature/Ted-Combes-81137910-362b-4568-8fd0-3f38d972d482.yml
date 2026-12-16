@@ -1,0 +1,18 @@
+id: ocd-person/81137910-362b-4568-8fd0-3f38d972d482
+name: Ted Combes
+given_name: Ted
+family_name: Combes
+email: ted.combes@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 16
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8589
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8589
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

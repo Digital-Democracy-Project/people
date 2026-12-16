@@ -1,0 +1,18 @@
+id: ocd-person/4a708f9e-961b-49dc-8976-2164b20050bd
+name: Amy Norris
+given_name: Amy
+family_name: Norris
+email: amy.norris@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Coos 1
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11798
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11798
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

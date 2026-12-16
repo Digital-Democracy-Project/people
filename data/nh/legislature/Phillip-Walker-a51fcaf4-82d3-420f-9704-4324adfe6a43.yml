@@ -1,0 +1,18 @@
+id: ocd-person/a51fcaf4-82d3-420f-9704-4324adfe6a43
+name: Phillip Walker
+given_name: Phillip
+family_name: Walker
+email: phillip.walker@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 27
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11237
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11237
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

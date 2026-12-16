@@ -1,0 +1,18 @@
+id: ocd-person/9d146b75-796f-4e5a-88f9-708361183e0b
+name: Rich Green
+given_name: Rich
+family_name: Green
+email: rich.green@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 9
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11670
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11670
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

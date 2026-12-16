@@ -1,0 +1,18 @@
+id: ocd-person/bc0f25a3-3068-4be3-a914-b42c20c98ff6
+name: Chris Cogswell
+given_name: Chris
+family_name: Cogswell
+email: chris.cogswell@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Sullivan 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11773
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11773
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

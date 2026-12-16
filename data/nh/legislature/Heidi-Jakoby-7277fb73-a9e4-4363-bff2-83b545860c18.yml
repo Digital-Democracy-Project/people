@@ -1,0 +1,18 @@
+id: ocd-person/7277fb73-a9e4-4363-bff2-83b545860c18
+name: Heidi Jakoby
+given_name: Heidi
+family_name: Jakoby
+email: heidi.jakoby@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 38
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11886
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11886
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

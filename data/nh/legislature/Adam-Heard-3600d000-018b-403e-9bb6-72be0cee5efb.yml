@@ -1,0 +1,18 @@
+id: ocd-person/3600d000-018b-403e-9bb6-72be0cee5efb
+name: Adam Heard
+given_name: Adam
+family_name: Heard
+email: adam.heard@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11633
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11633
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx
