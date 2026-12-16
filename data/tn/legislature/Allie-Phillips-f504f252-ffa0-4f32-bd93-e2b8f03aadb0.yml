@@ -1,0 +1,20 @@
+id: ocd-person/f504f252-ffa0-4f32-bd93-e2b8f03aadb0
+name: Allie Phillips
+given_name: Allie
+family_name: Phillips
+email: rep.allie.phillips@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '75'
+offices:
+- classification: capitol
+  voice: 615-741-6804
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H75&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H75&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H
