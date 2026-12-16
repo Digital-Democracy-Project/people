@@ -1,0 +1,16 @@
+id: ocd-person/6f26c0e3-7fe8-4eda-bf3c-5e8eb450b318
+name: Dave Redlawsk
+given_name: Dave
+family_name: Redlawsk
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '23'
+links:
+- url: https://housedems.delaware.gov/members/house-district-23
+sources:
+- url: https://housedems.delaware.gov/members/house-district-23
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

@@ -10,6 +10,7 @@ party:
 - name: Democratic
 roles:
 - start_date: 1991-01-08
+  end_date: '2026-11-03'
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:de/government
   district: '8'

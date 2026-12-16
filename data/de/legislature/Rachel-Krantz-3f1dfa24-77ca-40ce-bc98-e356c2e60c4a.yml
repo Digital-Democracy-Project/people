@@ -1,0 +1,16 @@
+id: ocd-person/3f1dfa24-77ca-40ce-bc98-e356c2e60c4a
+name: Rachel Krantz
+given_name: Rachel
+family_name: Krantz
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '6'
+links:
+- url: https://housedems.delaware.gov/members/house-district-6
+sources:
+- url: https://housedems.delaware.gov/members/house-district-6
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

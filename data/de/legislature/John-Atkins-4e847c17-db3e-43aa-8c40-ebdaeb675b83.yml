@@ -1,0 +1,16 @@
+id: ocd-person/4e847c17-db3e-43aa-8c40-ebdaeb675b83
+name: John Atkins
+given_name: John
+family_name: Atkins
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '41'
+links:
+- url: https://housegop.delaware.gov/members/house-district-41
+sources:
+- url: https://housegop.delaware.gov/members/house-district-41
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers
