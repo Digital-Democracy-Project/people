@@ -1,0 +1,18 @@
+id: ocd-person/f6e9959f-8683-48ce-80d9-1e810cd91b54
+name: Michael Pellerito
+given_name: Michael
+family_name: Pellerito
+email: michael.pellerito@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 36
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11446
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11446
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

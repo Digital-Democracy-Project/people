@@ -1,0 +1,18 @@
+id: ocd-person/0de3db62-36cd-4604-b2bc-9d6988011a78
+name: Nevin Dexter
+given_name: Nevin
+family_name: Dexter
+email: nevin.dexter@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 9
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10895
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10895
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

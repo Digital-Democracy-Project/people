@@ -1,0 +1,18 @@
+id: ocd-person/a6336ca9-f793-4d8c-a562-a35d43c05ea2
+name: Chris Conroy
+given_name: Chris
+family_name: Conroy
+email: chris.conroy@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 44
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11700
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11700
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/7b8352cb-5777-4caa-b356-d98a06187294
+name: Geoffrey Wellington
+given_name: Geoffrey
+family_name: Wellington
+email: geoffrey.wellington@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11661
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11661
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

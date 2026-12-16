@@ -1,0 +1,18 @@
+id: ocd-person/79eedd4e-e20b-4496-847e-f296aa47a47d
+name: Lisa Brown
+given_name: Lisa
+family_name: Brown
+email: lisa.brown@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 28
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=3259
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=3259
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

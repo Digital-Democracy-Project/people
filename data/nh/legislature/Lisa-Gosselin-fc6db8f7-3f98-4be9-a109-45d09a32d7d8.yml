@@ -1,0 +1,18 @@
+id: ocd-person/fc6db8f7-3f98-4be9-a109-45d09a32d7d8
+name: Lisa Gosselin
+given_name: Lisa
+family_name: Gosselin
+email: lisa.gosselin@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Sullivan 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11774
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11774
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

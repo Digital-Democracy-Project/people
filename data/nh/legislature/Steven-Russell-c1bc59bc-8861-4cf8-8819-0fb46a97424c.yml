@@ -1,0 +1,18 @@
+id: ocd-person/c1bc59bc-8861-4cf8-8819-0fb46a97424c
+name: Steven Russell
+given_name: Steven
+family_name: Russell
+email: steve.russell@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7735
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7735
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

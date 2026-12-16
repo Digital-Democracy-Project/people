@@ -1,0 +1,18 @@
+id: ocd-person/d0a67f6f-a4f0-4469-98cd-539aaeb21c74
+name: James Caron
+given_name: James
+family_name: Caron
+email: james.caron@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7903
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7903
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

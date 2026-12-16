@@ -1,0 +1,18 @@
+id: ocd-person/989cfc4d-f000-4b62-8a12-51edd1a916ce
+name: Charlene Bangs Pedersen
+given_name: Charlene
+family_name: Bangs Pedersen
+email: charlene.pedersen@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 7
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11668
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11668
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/546684b2-31b3-4afd-b043-516e220038fc
+name: Justin McIsaac
+given_name: Justin
+family_name: McIsaac
+email: justin.mcisaac@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 19
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11766
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11766
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/b4e91457-264d-416d-9658-4d4bc2b9a574
+name: Kurt Webber
+given_name: Kurt
+family_name: Webber
+email: kurt.webber@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '2'
+links:
+- url: https://gc.nh.gov/senate/members/webpages/district2.aspx
+sources:
+- url: https://gc.nh.gov/senate/members/webpages/district2.aspx
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/senate/members/senate_roster.aspx

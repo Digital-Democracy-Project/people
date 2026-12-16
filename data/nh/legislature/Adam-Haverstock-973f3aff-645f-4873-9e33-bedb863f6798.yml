@@ -1,0 +1,18 @@
+id: ocd-person/973f3aff-645f-4873-9e33-bedb863f6798
+name: Adam Haverstock
+given_name: Adam
+family_name: Haverstock
+email: adam.haverstock@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 38
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11828
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11828
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

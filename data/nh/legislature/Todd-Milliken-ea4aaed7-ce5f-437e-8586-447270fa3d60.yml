@@ -1,0 +1,18 @@
+id: ocd-person/ea4aaed7-ce5f-437e-8586-447270fa3d60
+name: Todd Milliken
+given_name: Todd
+family_name: Milliken
+email: todd.milliken@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 3
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11634
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11634
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

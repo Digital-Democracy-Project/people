@@ -1,0 +1,18 @@
+id: ocd-person/6727b808-91d5-4c98-b8fa-6aeea8247427
+name: Tom Stewart
+given_name: Tom
+family_name: Stewart
+email: tom.stewart@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 41
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11694
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11694
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

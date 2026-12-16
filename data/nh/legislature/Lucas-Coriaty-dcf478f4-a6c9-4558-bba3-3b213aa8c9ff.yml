@@ -1,0 +1,18 @@
+id: ocd-person/dcf478f4-a6c9-4558-bba3-3b213aa8c9ff
+name: Lucas Coriaty
+given_name: Lucas
+family_name: Coriaty
+email: lucas.coriaty@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11706
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11706
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

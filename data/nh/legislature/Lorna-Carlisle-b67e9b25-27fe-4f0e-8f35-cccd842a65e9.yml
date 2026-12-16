@@ -1,0 +1,18 @@
+id: ocd-person/b67e9b25-27fe-4f0e-8f35-cccd842a65e9
+name: Lorna Carlisle
+given_name: Lorna
+family_name: Carlisle
+email: lorna.carlisle@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 5
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10831
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10831
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

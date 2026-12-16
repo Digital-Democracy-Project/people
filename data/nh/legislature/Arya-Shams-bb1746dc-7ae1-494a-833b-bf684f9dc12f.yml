@@ -1,0 +1,18 @@
+id: ocd-person/bb1746dc-7ae1-494a-833b-bf684f9dc12f
+name: Arya Shams
+given_name: Arya
+family_name: Shams
+email: arya.shams@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 11
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11672
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11672
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

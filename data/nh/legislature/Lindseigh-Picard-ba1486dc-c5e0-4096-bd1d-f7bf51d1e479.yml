@@ -1,0 +1,18 @@
+id: ocd-person/ba1486dc-c5e0-4096-bd1d-f7bf51d1e479
+name: Lindseigh Picard
+given_name: Lindseigh
+family_name: Picard
+email: lindseigh.picard@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 11
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11642
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11642
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

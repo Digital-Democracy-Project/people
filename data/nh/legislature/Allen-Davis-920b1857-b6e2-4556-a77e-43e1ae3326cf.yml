@@ -1,0 +1,18 @@
+id: ocd-person/920b1857-b6e2-4556-a77e-43e1ae3326cf
+name: Allen Davis
+given_name: Allen
+family_name: Davis
+email: allen.davis@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 18
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11644
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11644
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

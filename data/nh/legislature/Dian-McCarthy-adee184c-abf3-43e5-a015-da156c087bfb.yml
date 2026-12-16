@@ -1,0 +1,18 @@
+id: ocd-person/adee184c-abf3-43e5-a015-da156c087bfb
+name: Dian McCarthy
+given_name: Dian
+family_name: McCarthy
+email: dian.mccarthy@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '16'
+links:
+- url: https://gc.nh.gov/senate/members/webpages/district16.aspx
+sources:
+- url: https://gc.nh.gov/senate/members/webpages/district16.aspx
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/senate/members/senate_roster.aspx

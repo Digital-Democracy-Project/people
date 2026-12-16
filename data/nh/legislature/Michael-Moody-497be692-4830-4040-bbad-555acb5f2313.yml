@@ -1,0 +1,18 @@
+id: ocd-person/497be692-4830-4040-bbad-555acb5f2313
+name: Michael Moody
+given_name: Michael
+family_name: Moody
+email: michael.moody@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 24
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11741
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11741
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

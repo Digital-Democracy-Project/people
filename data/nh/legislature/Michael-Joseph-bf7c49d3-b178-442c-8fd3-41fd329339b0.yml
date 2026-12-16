@@ -1,0 +1,18 @@
+id: ocd-person/bf7c49d3-b178-442c-8fd3-41fd329339b0
+name: Michael Joseph
+given_name: Michael
+family_name: Joseph
+email: michael.joseph@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 3
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11885
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11885
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

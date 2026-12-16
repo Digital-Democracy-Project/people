@@ -1,0 +1,18 @@
+id: ocd-person/993da493-4d13-40c1-a495-61cb30962317
+name: Siena Schaier
+given_name: Siena
+family_name: Schaier
+email: siena.schaier@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11761
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11761
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

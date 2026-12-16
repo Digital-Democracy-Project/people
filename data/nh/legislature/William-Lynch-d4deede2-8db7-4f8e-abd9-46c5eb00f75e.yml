@@ -1,0 +1,18 @@
+id: ocd-person/d4deede2-8db7-4f8e-abd9-46c5eb00f75e
+name: William Lynch
+given_name: William
+family_name: Lynch
+email: william.lynch@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11233
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11233
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

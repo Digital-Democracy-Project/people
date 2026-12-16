@@ -1,0 +1,18 @@
+id: ocd-person/4b085b4f-885a-4584-a2b8-cda9b524ad5d
+name: Rebecca Boutin
+given_name: Rebecca
+family_name: Boutin
+email: rebecca.boutin@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 12
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11195
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11195
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

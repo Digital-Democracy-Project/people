@@ -1,0 +1,18 @@
+id: ocd-person/64a5ff0a-dca7-4c7c-a02e-a41841e5aa60
+name: Paul Goundrey
+given_name: Paul
+family_name: Goundrey
+email: paul.goundrey@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Grafton 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11650
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11650
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

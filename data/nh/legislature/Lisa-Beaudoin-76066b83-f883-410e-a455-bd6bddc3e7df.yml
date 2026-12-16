@@ -1,0 +1,18 @@
+id: ocd-person/76066b83-f883-410e-a455-bd6bddc3e7df
+name: Lisa Beaudoin
+given_name: Lisa
+family_name: Beaudoin
+email: lisa.beaudoin@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 18
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8531
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8531
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/f3bf0bea-6482-44ce-a8ec-92111a48a0a8
+name: Kenneth Nivison
+given_name: Kenneth
+family_name: Nivison
+email: kenneth.nivison@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 12
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11709
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11709
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

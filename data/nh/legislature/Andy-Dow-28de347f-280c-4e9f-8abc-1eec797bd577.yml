@@ -1,0 +1,18 @@
+id: ocd-person/28de347f-280c-4e9f-8abc-1eec797bd577
+name: Andy Dow
+given_name: Andy
+family_name: Dow
+email: andy.dow@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 1
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11891
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11891
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

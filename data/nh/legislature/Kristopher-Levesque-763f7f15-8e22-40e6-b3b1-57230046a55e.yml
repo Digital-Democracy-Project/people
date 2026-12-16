@@ -1,0 +1,18 @@
+id: ocd-person/763f7f15-8e22-40e6-b3b1-57230046a55e
+name: Kristopher Levesque
+given_name: Kristopher
+family_name: Levesque
+email: kristopher.levesque@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 23
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11713
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11713
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/1244bbc4-8550-4160-8dde-fcbd880d04ea
+name: Marc Bourassa
+given_name: Marc
+family_name: Bourassa
+email: marc.bourassa@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Grafton 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11652
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11652
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

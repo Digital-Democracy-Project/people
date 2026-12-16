@@ -1,0 +1,18 @@
+id: ocd-person/841cfd19-5410-4ded-a586-e5805528708d
+name: Haley Carreau
+given_name: Haley
+family_name: Carreau
+email: haley.carreau@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11724
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11724
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

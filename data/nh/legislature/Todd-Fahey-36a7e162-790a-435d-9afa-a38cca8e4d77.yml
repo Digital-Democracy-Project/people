@@ -1,0 +1,18 @@
+id: ocd-person/36a7e162-790a-435d-9afa-a38cca8e4d77
+name: Todd Fahey
+given_name: Todd
+family_name: Fahey
+email: todd.fahey@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11658
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11658
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

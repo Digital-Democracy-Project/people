@@ -1,0 +1,18 @@
+id: ocd-person/e6f7b1e0-f2f4-46c9-b50c-1a3148d4bf5b
+name: Alison Murphy
+given_name: Alison
+family_name: Murphy
+email: alison.murphy@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 22
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11712
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11712
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

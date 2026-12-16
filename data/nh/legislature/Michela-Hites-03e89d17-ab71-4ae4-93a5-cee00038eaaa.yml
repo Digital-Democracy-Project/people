@@ -1,0 +1,18 @@
+id: ocd-person/03e89d17-ab71-4ae4-93a5-cee00038eaaa
+name: Michela Hites
+given_name: Michela
+family_name: Hites
+email: michela.hites@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 16
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10866
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10866
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

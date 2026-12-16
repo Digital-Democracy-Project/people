@@ -1,0 +1,18 @@
+id: ocd-person/7f1d05fa-f186-4961-a496-58e08e9c2b25
+name: Paula Mahon d'Entremont
+given_name: Paula
+family_name: Mahon d'Entremont
+email: paula.mahondentremont@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11725
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11725
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

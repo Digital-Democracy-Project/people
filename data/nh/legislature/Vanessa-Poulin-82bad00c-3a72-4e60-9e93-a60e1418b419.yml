@@ -1,0 +1,18 @@
+id: ocd-person/82bad00c-3a72-4e60-9e93-a60e1418b419
+name: Vanessa Poulin
+given_name: Vanessa
+family_name: Poulin
+email: vanessa.poulin@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 27
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11842
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11842
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

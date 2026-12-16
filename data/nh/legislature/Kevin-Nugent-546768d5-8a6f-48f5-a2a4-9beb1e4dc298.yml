@@ -1,0 +1,18 @@
+id: ocd-person/546768d5-8a6f-48f5-a2a4-9beb1e4dc298
+name: Kevin Nugent
+given_name: Kevin
+family_name: Nugent
+email: kevin.nugent@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Belknap 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11778
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11778
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

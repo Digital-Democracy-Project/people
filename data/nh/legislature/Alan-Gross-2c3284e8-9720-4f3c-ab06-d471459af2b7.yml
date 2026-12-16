@@ -1,0 +1,18 @@
+id: ocd-person/2c3284e8-9720-4f3c-ab06-d471459af2b7
+name: Alan Gross
+given_name: Alan
+family_name: Gross
+email: alan.gross@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 10
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11168
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11168
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/211e9ea2-ca2e-474d-abdb-123c29368b1a
+name: Rick Faulconer
+given_name: Rick
+family_name: Faulconer
+email: rick.faulconer@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 20
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11738
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11738
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/afebb2f0-234d-49c3-b61d-3941402bc208
+name: Kristine Trow
+given_name: Kristine
+family_name: Trow
+email: kristine.trow@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11730
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11730
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

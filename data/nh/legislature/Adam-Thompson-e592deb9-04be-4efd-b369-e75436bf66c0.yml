@@ -1,0 +1,18 @@
+id: ocd-person/e592deb9-04be-4efd-b369-e75436bf66c0
+name: Adam Thompson
+given_name: Adam
+family_name: Thompson
+email: adam.thompson@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11667
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11667
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

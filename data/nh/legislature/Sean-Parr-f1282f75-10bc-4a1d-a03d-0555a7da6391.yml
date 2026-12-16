@@ -1,0 +1,18 @@
+id: ocd-person/f1282f75-10bc-4a1d-a03d-0555a7da6391
+name: Sean Parr
+given_name: Sean
+family_name: Parr
+email: sean.parr@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 17
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11680
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11680
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

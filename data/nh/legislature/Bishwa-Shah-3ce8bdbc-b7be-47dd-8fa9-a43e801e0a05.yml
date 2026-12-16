@@ -1,0 +1,18 @@
+id: ocd-person/3ce8bdbc-b7be-47dd-8fa9-a43e801e0a05
+name: Bishwa Shah
+given_name: Bishwa
+family_name: Shah
+email: bishwa.shah@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 41
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11693
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11693
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/8f2fc4d8-8654-49e8-b4ec-5434d26d2f63
+name: Seth Wheeler
+given_name: Seth
+family_name: Wheeler
+email: seth.wheeler@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Belknap 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11620
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11620
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

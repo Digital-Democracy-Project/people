@@ -1,0 +1,18 @@
+id: ocd-person/6acd2390-acd8-4577-b105-10b176986057
+name: Ward Galanis
+given_name: Ward
+family_name: Galanis
+email: ward.galanis@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 29
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11744
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11744
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx
