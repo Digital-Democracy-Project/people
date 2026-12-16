@@ -116,44 +116,101 @@ nd:
 nh:
   vacancies:
   - chamber: lower
-    district: Belknap 2
-    vacant_until: 2027-02-03
-  - chamber: lower
     district: Cheshire 1
-    vacant_until: 2027-02-03
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Rockingham 5
-    vacant_until: 2027-02-03
+    district: Cheshire 17
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Hillsborough 24
-    vacant_until: 2027-02-03
+    district: Coos 7
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Grafton 1
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Grafton 1
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Grafton 1
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 16
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 16
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Merrimack 1
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Merrimack 11
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Strafford 6
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 15
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 18
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 19
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 21
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 26
+    vacant_until: 2027-01-06
   - chamber: lower
     district: Hillsborough 29
-    vacant_until: 2027-02-03
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Hillsborough 6
-    vacant_until: 2027-02-03
+    district: Hillsborough 30
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 35
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Hillsborough 36
+    vacant_until: 2027-01-06
   - chamber: lower
     district: Hillsborough 39
-    vacant_until: 2027-02-03
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Rockingham 11
-    vacant_until: 2027-02-03
+    district: Hillsborough 43
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Rockingham 24
-    vacant_until: 2027-02-03
+    district: Hillsborough 8
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Rockingham 25
-    vacant_until: 2027-02-03
+    district: Merrimack 27
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Grafton 9
-    vacant_until: 2027-02-27
+    district: Merrimack 3
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Rockingham 22
-    vacant_until: 2027-02-27
+    district: Rockingham 1
+    vacant_until: 2027-01-06
   - chamber: lower
-    district: Hillsborough 41
-    vacant_until: 2027-02-27
+    district: Rockingham 10
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Rockingham 13
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Rockingham 30
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Strafford 1
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Strafford 2
+    vacant_until: 2027-01-06
+  - chamber: lower
+    district: Strafford 4
+    vacant_until: 2027-01-06
 nm:
   vacancies: []
 oh:
