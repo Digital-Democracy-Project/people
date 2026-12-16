@@ -11,8 +11,8 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: '2'
 links:
-- url: https://gc.nh.gov/senate/members/webpages/district2.aspx
+- url: https://gc.nh.gov/senate/members/webpages/district02.aspx
 sources:
-- url: https://gc.nh.gov/senate/members/webpages/district2.aspx
+- url: https://gc.nh.gov/senate/members/webpages/district02.aspx
 - url: https://gc.nh.gov/downloads/members.txt
 - url: https://gc.nh.gov/senate/members/senate_roster.aspx
