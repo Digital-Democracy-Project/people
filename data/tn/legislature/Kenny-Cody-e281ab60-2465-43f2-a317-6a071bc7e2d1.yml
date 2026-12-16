@@ -1,0 +1,20 @@
+id: ocd-person/e281ab60-2465-43f2-a317-6a071bc7e2d1
+name: Kenny Cody
+given_name: Kenny
+family_name: Cody
+email: rep.kenny.cody@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '11'
+offices:
+- classification: capitol
+  voice: 615-741-6871
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H11&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H11&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

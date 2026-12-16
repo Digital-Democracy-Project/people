@@ -1,0 +1,20 @@
+id: ocd-person/4d3ad171-b3da-4056-b62d-b433458370ff
+name: Jack L Stockton
+given_name: Jack L
+family_name: Stockton
+email: rep.jack.stockton@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '32'
+offices:
+- classification: capitol
+  voice: 615-741-7658
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H32&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H32&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

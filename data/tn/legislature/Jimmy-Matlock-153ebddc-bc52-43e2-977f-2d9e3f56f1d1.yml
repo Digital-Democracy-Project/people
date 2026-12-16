@@ -10,6 +10,10 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:tn/government
   district: '21'
+- start_date: 2026-11-03
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '5'
 links:
 - url: http://www.capitol.tn.gov/house/members/h21.html
 other_identifiers:

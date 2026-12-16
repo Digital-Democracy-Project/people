@@ -10,6 +10,7 @@ party:
 - name: Republican
 roles:
 - start_date: 1987-01-13
+  end_date: '2026-11-02'
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:tn/government
   district: '5'

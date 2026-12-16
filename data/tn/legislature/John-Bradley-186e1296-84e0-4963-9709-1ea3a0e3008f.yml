@@ -1,0 +1,20 @@
+id: ocd-person/186e1296-84e0-4963-9709-1ea3a0e3008f
+name: John Bradley
+given_name: John
+family_name: Bradley
+email: rep.john.bradley@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '93'
+offices:
+- classification: capitol
+  voice: 615-741-5625
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H93&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H93&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H
