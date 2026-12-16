@@ -21,6 +21,11 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: Hillsborough 43
+- start_date: 2011-01-01
+  end_date: 2012-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 13
 offices: []
 links:
 - url: https://www.gencourt.state.nh.us/downloads/Members.txt
@@ -32,13 +37,19 @@ other_names:
 - name: B. Baroody
 - name: B.C. Baroody
 - name: Baroody, B.
+- name: Benjamin C Baroody
 - name: Benjamin C. Baroody
 other_identifiers:
 - scheme: legacy_openstates
   identifier: NHL001127
+- scheme: legacy_openstates
+  identifier: NHL000039
+- scheme: openstates
+  identifier: ocd-person/7e50ab19-481f-4813-a748-27a4ab6de306
 sources:
 - url: https://ballotpedia.org/Benjamin_Baroody
 - url: https://en.wikipedia.org/wiki/Benjamin_Baroody
+- url: http://gencourt.state.nh.us/downloads/Members(Asterisk%20Delimited).txt
 - url: https://gencourt.state.nh.us/downloads/Members.txt
 - url: https://gencourt.state.nh.us/downloads/members.txt
 - url: https://justfacts.votesmart.org/candidate/biography/4935/benjamin-baroody

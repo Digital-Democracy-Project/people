@@ -11,8 +11,8 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:nh/government
   district: '9'
 links:
-- url: https://gc.nh.gov/senate/members/webpages/district9.aspx
+- url: https://gc.nh.gov/senate/members/webpages/district09.aspx
 sources:
-- url: https://gc.nh.gov/senate/members/webpages/district9.aspx
+- url: https://gc.nh.gov/senate/members/webpages/district09.aspx
 - url: https://gc.nh.gov/downloads/members.txt
 - url: https://gc.nh.gov/senate/members/senate_roster.aspx
