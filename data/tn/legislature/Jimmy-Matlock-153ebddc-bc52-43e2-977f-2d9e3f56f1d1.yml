@@ -3,6 +3,7 @@ name: Jimmy Matlock
 given_name: Jimmy
 family_name: Matlock
 image: http://www.capitol.tn.gov/house/members/images/h21.jpg
+email: sen.jimmy.matlock@capitol.tn.gov
 party:
 - name: Republican
 roles:
@@ -14,7 +15,11 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:tn/government
   district: '5'
+offices:
+- classification: capitol
+  voice: 615-741-6806
 links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5&ga=115
 - url: http://www.capitol.tn.gov/house/members/h21.html
 other_identifiers:
 - scheme: legacy_openstates
@@ -28,3 +33,6 @@ other_identifiers:
 sources:
 - url: http://www.capitol.tn.gov/house/members/
 - url: http://www.capitol.tn.gov/house/members/h21.html
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=S5&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=S
+- url: https://ballotpedia.org/Jimmy_Matlock
