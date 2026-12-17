@@ -10,7 +10,7 @@ party:
 - name: Democratic
 roles:
 - start_date: 2025-01-03
-  end_date: 2027-01-03
+  end_date: 2026-12-03
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/government
   district: CA-34
@@ -81,6 +81,7 @@ other_identifiers:
   identifier: Q6200205
 sources:
 - url: https://ballotpedia.org/Jimmy_Gomez
+- url: https://clerk.house.gov/Members/ViewVacancies
 - url: https://chci.org/staff-and-leadership/rep-jimmy-gomez-5
 - url: https://en.wikipedia.org/wiki/Jimmy_Gomez
 - url: https://gomez.house.gov

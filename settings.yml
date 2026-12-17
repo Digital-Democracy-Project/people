@@ -151,5 +151,8 @@ us:
   - chamber: lower
     district: TX-23
     vacant_until: 2027-01-03
+  - chamber: lower
+    district: CA-34
+    vacant_until: 2027-01-03
 va:
   vacancies: []
