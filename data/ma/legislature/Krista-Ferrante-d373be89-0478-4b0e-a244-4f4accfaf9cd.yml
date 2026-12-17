@@ -1,0 +1,15 @@
+id: ocd-person/d373be89-0478-4b0e-a244-4f4accfaf9cd
+name: Krista Ferrante
+given_name: Krista
+family_name: Ferrante
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Worcester
+other_names:
+- name: Krista Suzanne Ferrante
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

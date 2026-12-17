@@ -1,0 +1,13 @@
+id: ocd-person/797c069a-3c9c-4918-a3c4-1fc2a9e122fc
+name: Will Mbah
+given_name: Will
+family_name: Mbah
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 34th Middlesex
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

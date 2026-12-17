@@ -1,0 +1,15 @@
+id: ocd-person/0e380c00-d025-4de6-84d1-90ce2bb6a9a8
+name: Persis Yu
+given_name: Persis
+family_name: Yu
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: Norfolk and Suffolk
+other_names:
+- name: Persis S. Yu
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

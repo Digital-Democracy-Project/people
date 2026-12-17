@@ -1,0 +1,13 @@
+id: ocd-person/2998ebaa-d843-498d-aeab-152aa95f4392
+name: Ravi Simon
+given_name: Ravi
+family_name: Simon
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 13th Middlesex
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03
