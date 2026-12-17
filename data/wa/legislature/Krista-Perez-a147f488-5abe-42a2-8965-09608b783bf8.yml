@@ -1,0 +1,13 @@
+id: ocd-person/a147f488-5abe-42a2-8965-09608b783bf8
+name: Krista Perez
+given_name: Krista
+family_name: Perez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '29'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

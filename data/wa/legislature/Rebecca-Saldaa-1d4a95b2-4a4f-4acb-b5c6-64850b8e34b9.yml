@@ -13,6 +13,7 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:wa/government
   district: '37'
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: Room 219, John A. Cherberg Building P.O. Box 40437, Olympia, WA 98504

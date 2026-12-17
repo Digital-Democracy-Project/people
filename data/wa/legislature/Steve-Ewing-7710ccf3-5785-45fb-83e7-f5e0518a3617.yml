@@ -1,0 +1,13 @@
+id: ocd-person/7710ccf3-5785-45fb-83e7-f5e0518a3617
+name: Steve Ewing
+given_name: Steve
+family_name: Ewing
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '39'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
