@@ -1,0 +1,13 @@
+id: ocd-person/483fde9d-60bb-4bd6-96ae-b62dec43ab29
+name: Kenya Wade
+given_name: Kenya
+family_name: Wade
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '44'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

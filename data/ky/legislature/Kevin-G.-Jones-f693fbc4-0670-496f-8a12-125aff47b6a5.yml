@@ -1,0 +1,13 @@
+id: ocd-person/f693fbc4-0670-496f-8a12-125aff47b6a5
+name: Kevin G. Jones
+given_name: Kevin G.
+family_name: Jones
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '52'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx
