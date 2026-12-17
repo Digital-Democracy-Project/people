@@ -1,0 +1,14 @@
+id: ocd-person/087a0136-b775-4c66-87f2-f67afb8d944a
+name: Cally Ideus
+given_name: Cally
+family_name: Ideus
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '30'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 30

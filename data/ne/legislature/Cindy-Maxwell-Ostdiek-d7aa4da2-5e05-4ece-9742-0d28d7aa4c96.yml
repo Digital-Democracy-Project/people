@@ -1,0 +1,14 @@
+id: ocd-person/d7aa4da2-5e05-4ece-9742-0d28d7aa4c96
+name: Cindy Maxwell-Ostdiek
+given_name: Cindy
+family_name: Maxwell-Ostdiek
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '4'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 4
