@@ -1,0 +1,15 @@
+id: ocd-person/d176e7bf-ca7c-49b4-97d9-75e854ac8cef
+name: Kyle Clayton
+given_name: Kyle
+family_name: Clayton
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '27'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03

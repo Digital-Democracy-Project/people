@@ -1,0 +1,31 @@
+id: ocd-person/4b29d125-27ee-46c7-a6ac-ed870c1f10a7
+name: Seth Blattman
+given_name: Seth
+family_name: Blattman
+gender: Male
+email: sblattman@azleg.gov
+image: https://azleg.gov/alisImages/MemberPhotos/57leg/House/BLATTMAN.jpg
+party:
+- name: Democratic
+roles:
+- start_date: 2023-01-09
+  end_date: '2027-01-10'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '9'
+links:
+- url: https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2148
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2295
+- url: https://www.azleg.gov/House/House-member/?legislature=56&session=127&legislator=2148
+- url: https://www.azleg.gov/House/House-member/?legislature=56&session=128&legislator=2148
+other_names:
+- name: Blattman, S.
+- name: S. Blattman
+sources:
+- url: https://ballotpedia.org/Seth_Blattman
+- url: https://en.wikipedia.org/wiki/Seth_Blattman
+- url: https://justfacts.votesmart.org/candidate/biography/192511/seth-blattman
+- url: https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2148
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2295
+- url: https://www.azleg.gov/memberroster/?body=H
+- url: https://www.linkedin.com/in/sethblattman

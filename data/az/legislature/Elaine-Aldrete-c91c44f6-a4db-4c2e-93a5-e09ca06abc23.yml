@@ -1,0 +1,15 @@
+id: ocd-person/c91c44f6-a4db-4c2e-93a5-e09ca06abc23
+name: Elaine Aldrete
+given_name: Elaine
+family_name: Aldrete
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '16'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
