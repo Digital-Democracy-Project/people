@@ -1,0 +1,21 @@
+id: ocd-person/fa96fc16-9a0f-4215-86f9-075ce06af46a
+name: Brian Armas
+given_name: Brian
+family_name: Armas
+email: Rep-Elect-Brian.Armas@arkansashouse.org
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '8'
+links:
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=B.+Armas&ddBienniumSession=2027%2F2027R
+other_names:
+- name: Brian D. Armas
+sources:
+- url: https://arkleg.state.ar.us/Legislators/List
+  note: Arkansas Legislature member list, Representative-Elect, district 8
+- url: https://www.arkansasonline.com/news/2026/nov/17/pea-ridge-republican-kara-armas-sworn-in-as/
+  note: Unopposed in the 2026-11-03 general election; sworn in when the 2027 session starts on 2027-01-11
