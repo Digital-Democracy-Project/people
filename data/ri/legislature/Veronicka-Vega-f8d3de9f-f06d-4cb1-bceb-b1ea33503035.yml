@@ -1,0 +1,14 @@
+id: ocd-person/f8d3de9f-f06d-4cb1-bceb-b1ea33503035
+name: Veronicka Vega
+given_name: Veronicka
+family_name: Vega
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '49'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04

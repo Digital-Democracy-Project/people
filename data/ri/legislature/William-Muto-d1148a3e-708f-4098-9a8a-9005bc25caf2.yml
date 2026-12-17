@@ -1,0 +1,14 @@
+id: ocd-person/d1148a3e-708f-4098-9a8a-9005bc25caf2
+name: William Muto
+given_name: William
+family_name: Muto
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '23'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04
