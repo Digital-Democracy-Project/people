@@ -1,0 +1,13 @@
+id: ocd-person/c7c5099b-e9ad-4c12-b3cc-07cf1c21ce17
+name: Britney Tennant
+given_name: Britney
+family_name: Tennant
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '11'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

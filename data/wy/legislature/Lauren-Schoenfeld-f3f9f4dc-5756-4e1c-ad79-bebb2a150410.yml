@@ -1,0 +1,13 @@
+id: ocd-person/f3f9f4dc-5756-4e1c-ad79-bebb2a150410
+name: Lauren Schoenfeld
+given_name: Lauren
+family_name: Schoenfeld
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '5'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf

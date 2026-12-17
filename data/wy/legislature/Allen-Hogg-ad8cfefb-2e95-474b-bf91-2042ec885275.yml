@@ -1,0 +1,13 @@
+id: ocd-person/ad8cfefb-2e95-474b-bf91-2042ec885275
+name: Allen Hogg
+given_name: Allen
+family_name: Hogg
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '28'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

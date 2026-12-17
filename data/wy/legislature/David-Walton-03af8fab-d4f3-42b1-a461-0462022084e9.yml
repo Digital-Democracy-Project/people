@@ -1,0 +1,13 @@
+id: ocd-person/03af8fab-d4f3-42b1-a461-0462022084e9
+name: David Walton
+given_name: David
+family_name: Walton
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '49'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

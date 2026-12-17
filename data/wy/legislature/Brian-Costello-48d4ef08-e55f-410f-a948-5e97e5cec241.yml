@@ -1,0 +1,13 @@
+id: ocd-person/48d4ef08-e55f-410f-a948-5e97e5cec241
+name: Brian Costello
+given_name: Brian
+family_name: Costello
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '37'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf
