@@ -9,6 +9,10 @@ image: https://sdlegislature.gov/inc/img/Legislators/DEUTSCH_FRED_2015.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '4'
 - start_date: 2019-01-08
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government
