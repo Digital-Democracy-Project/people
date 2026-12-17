@@ -1,0 +1,13 @@
+id: ocd-person/ec56505e-c9b2-438b-ab40-b5ebdba920fe
+name: Shelly Headen
+given_name: Shelly
+family_name: Headen
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '62'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
