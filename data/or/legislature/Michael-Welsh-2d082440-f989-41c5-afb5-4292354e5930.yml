@@ -1,0 +1,13 @@
+id: ocd-person/2d082440-f989-41c5-afb5-4292354e5930
+name: Michael Welsh
+given_name: Michael
+family_name: Welsh
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '21'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY
