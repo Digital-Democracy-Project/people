@@ -1,7 +1,7 @@
 id: ocd-person/185957ba-199b-40ce-a19c-cfffbd790d17
-name: Natalie ONeal
+name: Natalie Weeks O'Neal
 given_name: Natalie
-family_name: ONeal
+family_name: Weeks O'Neal
 party:
 - name: Democratic
 roles:
@@ -9,6 +9,11 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '31'
+other_names:
+- name: Natalie ONeal
+- name: Natalie O'Neal
 sources:
 - url: https://electionresults.mt.gov/ResultsExport.aspx
   note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)
+- url: https://api.legmt.gov/legislators/v1/legislators
+  note: Montana Legislature data service (legislator list, read 2026-12-18); gives the name as Natalie / Weeks O'Neal, House District 31, Democratic
