@@ -1,0 +1,18 @@
+id: ocd-person/fcf00797-2083-41b0-830d-1af86a864252
+name: Ofa Matagi
+given_name: Ofa
+family_name: Matagi
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '43'
+other_names:
+- name: Matagi, O.
+- name: Matagi, Ofa
+- name: O. Matagi
+sources:
+- url: https://le.utah.gov/~2027/bills/static/HB0096.html
+- url: https://www.multistate.us/elections/results/utah-2026

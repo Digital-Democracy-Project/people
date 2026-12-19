@@ -1,0 +1,20 @@
+id: ocd-person/5d760ae6-2cb6-4b38-9e7f-3472ba159266
+name: Tamara Tran
+given_name: Tamara
+family_name: Tran
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '6'
+other_names:
+- name: T. Tran
+- name: Tami Tran
+- name: Tran, T.
+- name: Tran, Tamara
+- name: Tran, Tami
+sources:
+- url: https://le.utah.gov/~2027/bills/static/SB0018.html
+- url: https://www.multistate.us/elections/results/utah-2026

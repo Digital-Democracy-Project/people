@@ -1,0 +1,21 @@
+id: ocd-person/51738cb0-a7e2-4bd0-a636-5cfb6b423798
+name: Lili Bitner
+given_name: Lili
+family_name: Bitner
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '17'
+other_names:
+- name: Bitner, L.
+- name: Bitner, Lili
+- name: Bitner, Lilian R.
+- name: L. Bitner
+- name: Lilian Bitner
+- name: Lilian R. Bitner
+sources:
+- url: https://le.utah.gov/~2027/bills/static/HB0133.html
+- url: https://www.multistate.us/elections/results/utah-2026

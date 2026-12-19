@@ -13,6 +13,10 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '10'
   end_date: 2025-01-02
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '10'
 offices: []
 links:
 - url: https://house.utah.gov/rep/LESSER
@@ -36,6 +40,8 @@ other_names:
 - name: R.T. Lesser
 - name: Rosemary T. Lesser
 sources:
+- url: https://le.utah.gov/~2027/bills/static/HB0130.html
+- url: https://www.multistate.us/elections/results/utah-2026
 - url: https://house.utleg.gov/rep/LESSER/
 - url: https://house.utah.gov/rep/LESSER/
 - url: https://house.utah.gov/rep/LESSER/
