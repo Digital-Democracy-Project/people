@@ -13,6 +13,7 @@ roles:
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ms/government
   district: '33'
+  end_date: 2026-11-13
 offices:
 - classification: capitol
   address: State Capitol Room 405, 400 High St., Jackson, MS 39201
@@ -32,6 +33,8 @@ sources:
 - url: https://billstatus.ls.state.ms.us/members/senate/tate.xml
 - url: https://billstatus.ls.state.ms.us/members/ss_membs.xml
 - url: https://en.wikipedia.org/wiki/Jeff_Tate_(politician)
+- url: https://www.lauderdalecounty.org/special-election-set-for-senate-district-33/
+- url: https://www.scottyrayreport.com/news/4z6v54tjmlhsjvilirrl2aaj19w1u7
 extras:
   occupation: Self-Employeed
   counties represented:

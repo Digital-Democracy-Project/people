@@ -93,6 +93,9 @@ ms:
     district: '77'
     vacant_until: 2027-01-05
   - chamber: upper
+    district: '33'
+    vacant_until: 2027-04-06
+  - chamber: upper
     district: '34'
     vacant_until: 2027-03-10
 nv:
