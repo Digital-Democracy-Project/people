@@ -1,0 +1,18 @@
+id: ocd-person/7e6ba947-a608-4d1b-8ea2-1e9bac9dd7f7
+name: Harrell Wilson
+given_name: Harrell
+family_name: Wilson
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-16
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '1'
+links:
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=Wilson&ddBienniumSession=2027%2F2027R
+sources:
+- url: https://arkleg.state.ar.us/Legislators/List
+  note: Arkansas Legislature member list, Senator, district 1
+- url: https://katv.com/news/local/harrell-wilson-sworn-into-arkansas-senate-filling-ben-gilmores-vacant-district-1-seat
+  note: Sworn in Monday 2026-11-16 after winning the 2026-11-03 special election
