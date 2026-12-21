@@ -1,0 +1,13 @@
+id: ocd-person/2eec5f4f-ece3-43b9-bb22-4b3e4b1ad9e3
+name: Mike Jacobs
+given_name: Mike
+family_name: Jacobs
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '31'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html
