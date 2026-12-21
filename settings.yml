@@ -113,7 +113,10 @@ nd:
 nh:
   vacancies: []
 nm:
-  vacancies: []
+  vacancies:
+  - chamber: lower
+    district: '64'
+    vacant_until: 2027-01-01
 oh:
   vacancies:
   - chamber: upper
