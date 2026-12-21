@@ -31,6 +31,7 @@ other_names:
 - name: J. Govan
 - name: J.N. Govan
 - name: Jerry N. Govan, Jr.
+- name: N. Govan
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SCL000090
@@ -39,6 +40,7 @@ sources:
 - url: https://en.wikipedia.org/wiki/Jerry_Govan_Jr.
 - url: https://justfacts.votesmart.org/candidate/biography/8501/jerry-govan-jr
 - url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=0702272643
 extras:
   Home Address Home Phone: (803) 531-1158

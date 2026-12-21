@@ -1,0 +1,18 @@
+id: ocd-person/439bfd14-bf2c-4b3c-89a7-ccf472f6c427
+name: Deirdre McEachern
+given_name: Deirdre
+family_name: McEachern
+email: deirdre.mceachern@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 6
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11638
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11638
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

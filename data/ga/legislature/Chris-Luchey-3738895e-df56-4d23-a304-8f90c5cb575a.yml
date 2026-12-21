@@ -1,0 +1,14 @@
+id: ocd-person/3738895e-df56-4d23-a304-8f90c5cb575a
+name: Chris Luchey
+given_name: Chris
+family_name: Luchey
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '103'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

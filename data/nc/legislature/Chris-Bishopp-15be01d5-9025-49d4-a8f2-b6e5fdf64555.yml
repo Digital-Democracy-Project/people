@@ -1,0 +1,13 @@
+id: ocd-person/15be01d5-9025-49d4-a8f2-b6e5fdf64555
+name: Chris Bishopp
+given_name: Chris
+family_name: Bishopp
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '82'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

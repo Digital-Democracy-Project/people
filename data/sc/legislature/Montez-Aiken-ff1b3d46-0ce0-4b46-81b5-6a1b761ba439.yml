@@ -1,0 +1,15 @@
+id: ocd-person/ff1b3d46-0ce0-4b46-81b5-6a1b761ba439
+name: Montez Aiken
+given_name: Montez
+family_name: Aiken
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '102'
+other_names:
+- name: 'Sidney M. "Montez" Aiken'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

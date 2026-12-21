@@ -1,0 +1,13 @@
+id: ocd-person/57c44aeb-e2f1-4332-bc3a-bf5f6a3c3392
+name: Nick Uricchio
+given_name: Nick
+family_name: Uricchio
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '115'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

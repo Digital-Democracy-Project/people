@@ -1,0 +1,18 @@
+id: ocd-person/61cfca21-4083-4456-a555-59c2123ed83e
+name: Matthew Brooks
+given_name: Matthew
+family_name: Brooks
+email: matthew.brooks@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 9
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11846
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11846
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

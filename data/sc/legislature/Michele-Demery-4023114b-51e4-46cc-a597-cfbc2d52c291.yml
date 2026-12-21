@@ -1,0 +1,13 @@
+id: ocd-person/4023114b-51e4-46cc-a597-cfbc2d52c291
+name: Michele Demery
+given_name: Michele
+family_name: Demery
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '64'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

@@ -8,10 +8,15 @@ image: https://www.legis.ga.gov/api/images/default-source/portraits/reese-tremai
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '15'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '140'
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: Room 404-E, Coverdell Legislative Office Building 18 Capitol Square SW,

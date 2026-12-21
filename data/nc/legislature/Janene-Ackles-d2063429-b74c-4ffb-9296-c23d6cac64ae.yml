@@ -1,0 +1,13 @@
+id: ocd-person/d2063429-b74c-4ffb-9296-c23d6cac64ae
+name: Janene Ackles
+given_name: Janene
+family_name: Ackles
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '43'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

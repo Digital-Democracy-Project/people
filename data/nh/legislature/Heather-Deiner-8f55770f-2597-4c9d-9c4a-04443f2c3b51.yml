@@ -1,0 +1,18 @@
+id: ocd-person/8f55770f-2597-4c9d-9c4a-04443f2c3b51
+name: Heather Deiner
+given_name: Heather
+family_name: Deiner
+email: heather.deiner@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 25
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11687
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11687
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,13 @@
+id: ocd-person/c50f8b0f-a5f6-4d3f-9ff9-4d6036e6a720
+name: Robert Driesen
+given_name: Robert
+family_name: Driesen
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '3'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

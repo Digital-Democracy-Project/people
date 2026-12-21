@@ -1,0 +1,17 @@
+id: ocd-person/4b816aa6-39ee-4ea3-91bb-6ae9f22e8d79
+name: Brian Pacheco
+given_name: Brian
+family_name: Pacheco
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '27'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/27
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/27
+- url: https://www.assembly.ca.gov/assemblymembers

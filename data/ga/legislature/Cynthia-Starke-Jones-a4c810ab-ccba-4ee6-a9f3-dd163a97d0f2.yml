@@ -1,0 +1,14 @@
+id: ocd-person/a4c810ab-ccba-4ee6-a9f3-dd163a97d0f2
+name: Cynthia Starke-Jones
+given_name: Cynthia
+family_name: Starke-Jones
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '19'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

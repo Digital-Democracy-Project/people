@@ -1,0 +1,18 @@
+id: ocd-person/462b9126-06f2-42f5-a75c-3eb902668359
+name: Barbara Ward
+given_name: Barbara
+family_name: Ward
+email: barbara.ward@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 39
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11753
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11753
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,14 @@
+id: ocd-person/cccd7aeb-80a9-4987-b9a5-fffe03472a30
+name: Larry Johnson
+given_name: Larry
+family_name: Johnson
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '10'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

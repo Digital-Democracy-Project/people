@@ -13,6 +13,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ga/government
   district: '162'
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: Room 512-G, Coverdell Legislative Office Building 18 Capitol Square SW,

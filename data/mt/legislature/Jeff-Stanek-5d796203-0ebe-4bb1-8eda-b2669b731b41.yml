@@ -1,0 +1,14 @@
+id: ocd-person/5d796203-0ebe-4bb1-8eda-b2669b731b41
+name: Jeff Stanek
+given_name: Jeff
+family_name: Stanek
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '90'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

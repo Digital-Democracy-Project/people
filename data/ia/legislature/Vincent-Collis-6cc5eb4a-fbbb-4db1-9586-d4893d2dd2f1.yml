@@ -1,0 +1,13 @@
+id: ocd-person/6cc5eb4a-fbbb-4db1-9586-d4893d2dd2f1
+name: Vincent Collis
+given_name: Vincent
+family_name: Collis
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '61'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

@@ -1,0 +1,14 @@
+id: ocd-person/90c1cba0-630e-4a4a-9731-b724fb08d641
+name: Bentley Hudgins
+given_name: Bentley
+family_name: Hudgins
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '90'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

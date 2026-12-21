@@ -1,0 +1,18 @@
+id: ocd-person/3e1194ca-84c1-4381-8776-222a8724c997
+name: George Randell
+given_name: George
+family_name: Randell
+email: george.randell@gc.nh.gov
+party:
+- name: Independent
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 8
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11867
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11867
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

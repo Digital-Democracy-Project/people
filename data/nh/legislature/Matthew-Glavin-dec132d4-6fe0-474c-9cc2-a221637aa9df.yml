@@ -1,0 +1,18 @@
+id: ocd-person/dec132d4-6fe0-474c-9cc2-a221637aa9df
+name: Matthew Glavin
+given_name: Matthew
+family_name: Glavin
+email: matthew.glavin@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11726
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11726
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,19 @@
+id: ocd-person/2bf60ef7-cafb-43cf-b299-858d3097caa4
+name: Cynthia Ford
+given_name: Cynthia
+family_name: Ford
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '57'
+links:
+- url: https://www.scstatehouse.gov/member.php?code=0590340838
+  note: homepage
+other_names:
+- name: Cynthia O. Ford
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
+- url: https://www.scstatehouse.gov/member.php?code=0590340838

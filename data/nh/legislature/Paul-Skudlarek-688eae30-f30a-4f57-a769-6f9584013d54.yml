@@ -1,0 +1,18 @@
+id: ocd-person/688eae30-f30a-4f57-a769-6f9584013d54
+name: Paul Skudlarek
+given_name: Paul
+family_name: Skudlarek
+email: paul.skudlarek@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 16
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7033
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=7033
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

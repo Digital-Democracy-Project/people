@@ -1,0 +1,20 @@
+id: ocd-person/37d7e10f-1560-40fa-8b5c-ba09f81b12c2
+name: Telisa Franklin
+given_name: Telisa
+family_name: Franklin
+email: rep.telisa.franklin@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '96'
+offices:
+- classification: capitol
+  voice: 615-741-1920
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H96&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H96&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

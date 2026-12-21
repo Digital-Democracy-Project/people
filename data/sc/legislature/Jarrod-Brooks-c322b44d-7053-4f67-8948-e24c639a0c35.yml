@@ -1,0 +1,16 @@
+id: ocd-person/c322b44d-7053-4f67-8948-e24c639a0c35
+name: Jarrod Brooks
+given_name: Jarrod
+family_name: Brooks
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '99'
+other_names:
+- name: J.K. Brooks
+- name: Jarrod J.K. Brooks
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

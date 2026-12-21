@@ -1,0 +1,13 @@
+id: ocd-person/90b81d8e-2076-42d9-a323-80eacea243ac
+name: Ian Baltutis
+given_name: Ian
+family_name: Baltutis
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '63'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

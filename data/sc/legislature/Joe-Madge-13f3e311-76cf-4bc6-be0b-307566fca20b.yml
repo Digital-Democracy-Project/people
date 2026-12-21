@@ -1,0 +1,15 @@
+id: ocd-person/13f3e311-76cf-4bc6-be0b-307566fca20b
+name: Joe Madge
+given_name: Joe
+family_name: Madge
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '89'
+other_names:
+- name: 'Joseph "Joe" Madge'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

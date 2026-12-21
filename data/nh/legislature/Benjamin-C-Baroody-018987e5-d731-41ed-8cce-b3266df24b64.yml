@@ -1,0 +1,63 @@
+id: ocd-person/018987e5-d731-41ed-8cce-b3266df24b64
+name: Benjamin Baroody
+given_name: Benjamin
+family_name: Baroody
+birth_date: '1946-08-16'
+gender: Male
+email: ben.baroody@leg.state.nh.us
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 16
+- start_date: 2022-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 39
+  end_date: 2024-12-11
+- end_date: 2022-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 43
+- start_date: 2011-01-01
+  end_date: 2012-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 13
+offices: []
+links:
+- url: https://www.gencourt.state.nh.us/downloads/Members.txt
+- url: https://gencourt.state.nh.us/downloads/Members.txt
+- url: https://www.gencourt.state.nh.us/house/members/member.aspx?pid=977
+  note: member detail page
+- url: https://www.gencourt.state.nh.us/house/members/member.aspx?member=374801
+other_names:
+- name: B. Baroody
+- name: B.C. Baroody
+- name: Baroody, B.
+- name: Benjamin C Baroody
+- name: Benjamin C. Baroody
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: NHL001127
+- scheme: legacy_openstates
+  identifier: NHL000039
+- scheme: openstates
+  identifier: ocd-person/7e50ab19-481f-4813-a748-27a4ab6de306
+sources:
+- url: https://ballotpedia.org/Benjamin_Baroody
+- url: https://en.wikipedia.org/wiki/Benjamin_Baroody
+- url: http://gencourt.state.nh.us/downloads/Members(Asterisk%20Delimited).txt
+- url: https://gencourt.state.nh.us/downloads/Members.txt
+- url: https://gencourt.state.nh.us/downloads/members.txt
+- url: https://justfacts.votesmart.org/candidate/biography/4935/benjamin-baroody
+- url: https://www.gencourt.state.nh.us/downloads/Members.txt
+- url: https://www.gencourt.state.nh.us/house/members/member.aspx?member=374801
+- url: https://www.gencourt.state.nh.us/house/members/member.aspx?pid=977
+- url: https://www.linkedin.com/in/baroody-benjamin-75178856
+extras:
+  county: Hillsborough
+  elected status: Incumbent
+  gender code: M

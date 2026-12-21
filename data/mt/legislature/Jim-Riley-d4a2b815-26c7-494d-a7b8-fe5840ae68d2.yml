@@ -1,0 +1,14 @@
+id: ocd-person/d4a2b815-26c7-494d-a7b8-fe5840ae68d2
+name: Jim Riley
+given_name: Jim
+family_name: Riley
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '6'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

@@ -1,0 +1,18 @@
+id: ocd-person/6f5653a3-86e0-4d91-b574-5a5f04c5e923
+name: Paul Paone
+given_name: Paul
+family_name: Paone
+email: paul.paone@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 14
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11731
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11731
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

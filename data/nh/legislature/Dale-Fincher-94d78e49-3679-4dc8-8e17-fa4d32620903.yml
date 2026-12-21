@@ -1,0 +1,18 @@
+id: ocd-person/94d78e49-3679-4dc8-8e17-fa4d32620903
+name: Dale Fincher
+given_name: Dale
+family_name: Fincher
+email: dale.fincher@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Carroll 7
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11792
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11792
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

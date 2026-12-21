@@ -1,0 +1,16 @@
+id: ocd-person/bc3387ec-0ca0-45df-be57-b3eb16596ec5
+name: Ayanna Khan-Flowers
+given_name: Ayanna
+family_name: Khan-Flowers
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '9'
+links:
+- url: https://housedems.delaware.gov/members/house-district-9
+sources:
+- url: https://housedems.delaware.gov/members/house-district-9
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

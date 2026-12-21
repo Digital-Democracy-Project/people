@@ -4,8 +4,6 @@ given_name: Damon
 family_name: Connolly
 birth_date: 1963-06-19
 gender: Male
-email: assemblymember.connolly@assembly.ca.gov
-image: https://webapi.assembly.ca.gov/district-media/assets/members/assembly_member_12.jpg
 party:
 - name: Democratic
 roles:
@@ -13,26 +11,22 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ca/government
   district: '12'
-offices:
-- classification: capitol
-  address: Room 5240, 1021 O St. P.O. Box 942849, Sacramento, CA 94249
-  voice: 916-319-2012
-- classification: district
-  address: 11 English St., Petaluma, CA 94952
-  voice: 707-576-2631
-- classification: district
-  address: 50 D St. Suite 301, Santa Rosa, CA 95404
-  voice: 707-576-2631
-- classification: district
-  address: Room 412, 3501 Civic Center Drive, San Rafael, CA 94903
-  voice: 415-479-4920
+  end_date: 2026-12-06
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '2'
+offices: []
 links:
+- url: https://sd02.senate.ca.gov/
 - url: https://a12.asmdc.org/
 other_names:
 - name: Connolly, D.
 - name: D. Connolly
 - name: D.M. Connolly
 sources:
+- url: https://sd02.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators
 - url: https://a12.asmdc.org
 - url: https://a12.asmdc.org/biography
 - url: https://ballotpedia.org/Damon_Connolly

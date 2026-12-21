@@ -1,0 +1,15 @@
+id: ocd-person/dcfa88a8-9571-4e02-8be8-1417650a6938
+name: David Mooney
+given_name: David
+family_name: Mooney
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '38'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

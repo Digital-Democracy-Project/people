@@ -1,0 +1,17 @@
+id: ocd-person/d1a52dbf-b337-4ebd-bb7b-cef342f04132
+name: Alexandra Duarte
+given_name: Alexandra
+family_name: Duarte
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '4'
+offices: []
+links:
+- url: https://sr04.senate.ca.gov/
+sources:
+- url: https://sr04.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators

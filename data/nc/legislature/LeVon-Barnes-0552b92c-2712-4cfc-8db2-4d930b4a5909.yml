@@ -1,0 +1,13 @@
+id: ocd-person/0552b92c-2712-4cfc-8db2-4d930b4a5909
+name: LeVon Barnes
+given_name: LeVon
+family_name: Barnes
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '64'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

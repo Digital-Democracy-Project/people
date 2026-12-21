@@ -1,0 +1,15 @@
+id: ocd-person/5902fed2-1f32-411d-98c7-a5d9940dc085
+name: Sam Davis
+given_name: Sam
+family_name: Davis
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '5'
+other_names:
+- name: Sam Davis III
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

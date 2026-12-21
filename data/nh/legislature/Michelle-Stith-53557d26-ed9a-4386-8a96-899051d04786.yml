@@ -1,0 +1,18 @@
+id: ocd-person/53557d26-ed9a-4386-8a96-899051d04786
+name: Michelle Stith
+given_name: Michelle
+family_name: Stith
+email: michelle.stith@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 35
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11447
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11447
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

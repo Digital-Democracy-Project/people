@@ -1,0 +1,18 @@
+id: ocd-person/74cd0e65-3040-496e-adb9-41f05baa320c
+name: Bob Cote
+given_name: Bob
+family_name: Cote
+email: bob.cote@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 16
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11733
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11733
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

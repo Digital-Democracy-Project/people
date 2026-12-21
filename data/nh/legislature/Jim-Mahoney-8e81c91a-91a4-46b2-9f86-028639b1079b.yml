@@ -1,0 +1,18 @@
+id: ocd-person/8e81c91a-91a4-46b2-9f86-028639b1079b
+name: Jim Mahoney
+given_name: Jim
+family_name: Mahoney
+email: jim.mahoney@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 7
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11669
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11669
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

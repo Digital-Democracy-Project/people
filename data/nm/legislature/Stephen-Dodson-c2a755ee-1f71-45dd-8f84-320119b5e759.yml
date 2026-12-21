@@ -1,0 +1,15 @@
+id: ocd-person/c2a755ee-1f71-45dd-8f84-320119b5e759
+name: Stephen Dodson
+given_name: Stephen
+family_name: Dodson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '59'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

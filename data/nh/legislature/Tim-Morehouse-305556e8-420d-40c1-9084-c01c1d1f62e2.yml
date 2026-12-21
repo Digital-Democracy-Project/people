@@ -1,0 +1,18 @@
+id: ocd-person/305556e8-420d-40c1-9084-c01c1d1f62e2
+name: Tim Morehouse
+given_name: Tim
+family_name: Morehouse
+email: tim.morehouse@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 30
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11825
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11825
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx
