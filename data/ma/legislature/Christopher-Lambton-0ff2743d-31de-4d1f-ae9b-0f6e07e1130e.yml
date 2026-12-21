@@ -1,0 +1,13 @@
+id: ocd-person/0ff2743d-31de-4d1f-ae9b-0f6e07e1130e
+name: Christopher Lambton
+given_name: Christopher
+family_name: Lambton
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Barnstable
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

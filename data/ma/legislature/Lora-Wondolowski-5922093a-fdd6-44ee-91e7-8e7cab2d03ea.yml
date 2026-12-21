@@ -1,0 +1,15 @@
+id: ocd-person/5922093a-fdd6-44ee-91e7-8e7cab2d03ea
+name: Lora Wondolowski
+given_name: Lora
+family_name: Wondolowski
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 1st Franklin
+other_names:
+- name: Lora L. Wondolowski
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

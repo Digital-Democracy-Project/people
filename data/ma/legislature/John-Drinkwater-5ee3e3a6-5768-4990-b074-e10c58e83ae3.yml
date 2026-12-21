@@ -1,0 +1,13 @@
+id: ocd-person/5ee3e3a6-5768-4990-b074-e10c58e83ae3
+name: John Drinkwater
+given_name: John
+family_name: Drinkwater
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 17th Middlesex
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03
