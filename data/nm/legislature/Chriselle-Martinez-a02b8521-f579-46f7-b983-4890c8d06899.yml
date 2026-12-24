@@ -1,0 +1,15 @@
+id: ocd-person/a02b8521-f579-46f7-b983-4890c8d06899
+name: Chriselle Martinez
+given_name: Chriselle
+family_name: Martinez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '57'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

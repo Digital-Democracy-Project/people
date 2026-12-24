@@ -1,0 +1,19 @@
+id: ocd-person/d82da1d7-a3a0-4a36-a623-186cf2b7696f
+name: Kara Armas
+given_name: Kara
+family_name: Armas
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-17
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '8'
+  end_date: 2027-01-11
+links:
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=K.+Armas&ddBienniumSession=2027%2F2027R
+sources:
+- url: https://arkleg.state.ar.us/Legislators/List
+  note: Arkansas Legislature member list, Representative, district 8
+- url: https://www.arkansasonline.com/news/2026/nov/17/pea-ridge-republican-kara-armas-sworn-in-as/
+  note: Sworn in Tuesday 2026-11-17 after winning the 2026-11-03 special election; serves until the 2027 session starts on 2027-01-11

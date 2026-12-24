@@ -1,0 +1,13 @@
+id: ocd-person/0d9d3d79-29f6-48a4-a5fb-84b181ed86fe
+name: Jennifer Kirkman
+given_name: Jennifer
+family_name: Kirkman
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '99'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

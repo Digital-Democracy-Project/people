@@ -1,0 +1,18 @@
+id: ocd-person/2e3ae071-41fc-41ba-b71c-25d98aa22ff0
+name: Ella Barrett
+given_name: Ella
+family_name: Barrett
+email: ella.barrett@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Grafton 9
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11651
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11651
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

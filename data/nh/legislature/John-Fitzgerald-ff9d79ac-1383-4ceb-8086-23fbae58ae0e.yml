@@ -1,0 +1,18 @@
+id: ocd-person/ff9d79ac-1383-4ceb-8086-23fbae58ae0e
+name: John Fitzgerald
+given_name: John
+family_name: Fitzgerald
+email: john.fitzgerald@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10772
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10772
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

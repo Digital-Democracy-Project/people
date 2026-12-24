@@ -1,0 +1,15 @@
+id: ocd-person/ce5a90cb-f21c-4710-9886-7c516db3bfa0
+name: Jack Richardson
+given_name: Jack
+family_name: Richardson
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 3rd Barnstable
+other_names:
+- name: Jack Peter Richardson
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

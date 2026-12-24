@@ -1,0 +1,18 @@
+id: ocd-person/8b6d25f1-3db4-408c-a45c-b73d1a9d8411
+name: Jim Marshall
+given_name: Jim
+family_name: Marshall
+email: jim.marshall@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11728
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11728
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

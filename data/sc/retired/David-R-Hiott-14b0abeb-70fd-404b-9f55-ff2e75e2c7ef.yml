@@ -1,0 +1,42 @@
+id: ocd-person/14b0abeb-70fd-404b-9f55-ff2e75e2c7ef
+name: Davey Hiott
+given_name: Davey
+family_name: Hiott
+gender: Male
+email: daveyhiott@schouse.gov
+birth_date: 1960-10-20
+image: https://scstatehouse.gov/images/members/0848863535.jpg
+party:
+- name: Republican
+roles:
+- end_date: '2026-11-08'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '4'
+  end_reason: Seat held by a different member on the official 127th House roster
+links:
+- url: https://scstatehouse.gov/member.php?code=0848863535
+  note: homepage
+- url: https://www.scstatehouse.gov/member.php?code=0848863535
+  note: homepage
+other_names:
+- name: D. Hiott
+- name: D.R. Hiott
+- name: David R. Hiott
+- name: Hiott, D.
+- name: Hiott, Davey
+- name: Hiott, David R.
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: SCL000100
+sources:
+- url: https://ballotpedia.org/Davey_Hiott
+- url: https://en.wikipedia.org/wiki/Davey_Hiott
+- url: https://justfacts.votesmart.org/candidate/biography/47851/davey-hiott
+- url: https://scstatehouse.gov/member.php?chamber=H
+- url: https://scstatehouse.gov/member.php?code=0848863535
+- url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?code=0848863535
+extras:
+  title: Majority Leader
+  counties represented: Pickens County

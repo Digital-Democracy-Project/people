@@ -1,0 +1,17 @@
+id: ocd-person/b26119fb-9288-4e08-9077-8cad78231640
+name: Hipolito Cerros
+given_name: Hipolito
+family_name: Cerros
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '33'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/33
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/33
+- url: https://www.assembly.ca.gov/assemblymembers

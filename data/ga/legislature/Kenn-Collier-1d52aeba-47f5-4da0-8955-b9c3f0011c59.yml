@@ -1,0 +1,14 @@
+id: ocd-person/1d52aeba-47f5-4da0-8955-b9c3f0011c59
+name: Kenn Collier
+given_name: Kenn
+family_name: Collier
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '62'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

@@ -1,0 +1,13 @@
+id: ocd-person/23991dfb-8181-4d3b-b497-28b1e027716b
+name: Ben Ewen-Campen
+given_name: Ben
+family_name: Ewen-Campen
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 27th Middlesex
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

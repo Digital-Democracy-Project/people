@@ -1,0 +1,18 @@
+id: ocd-person/a03d74ca-18e9-40c7-a481-35fffc0505bf
+name: Camille Pattison
+given_name: Camille
+family_name: Pattison
+email: camille.pattison@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11665
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11665
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

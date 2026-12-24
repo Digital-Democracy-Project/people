@@ -1,0 +1,14 @@
+id: ocd-person/12399caa-8eda-4658-a4ab-6a5056805a5d
+name: Kevin Abel
+given_name: Kevin
+family_name: Abel
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '14'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

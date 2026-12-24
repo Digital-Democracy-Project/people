@@ -1,0 +1,14 @@
+id: ocd-person/0b8b608b-b3c0-4375-b38c-3b7a2c2fb7bc
+name: Dutch Guest
+given_name: Dutch
+family_name: Guest
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '121'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

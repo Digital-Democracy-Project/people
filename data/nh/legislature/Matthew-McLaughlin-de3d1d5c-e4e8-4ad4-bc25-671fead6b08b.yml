@@ -1,0 +1,18 @@
+id: ocd-person/de3d1d5c-e4e8-4ad4-bc25-671fead6b08b
+name: Matthew McLaughlin
+given_name: Matthew
+family_name: McLaughlin
+email: matthew.mclaughlin@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '9'
+links:
+- url: https://gc.nh.gov/senate/members/webpages/district09.aspx
+sources:
+- url: https://gc.nh.gov/senate/members/webpages/district09.aspx
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/senate/members/senate_roster.aspx

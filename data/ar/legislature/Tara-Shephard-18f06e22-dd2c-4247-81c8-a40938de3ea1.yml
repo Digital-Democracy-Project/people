@@ -8,10 +8,15 @@ image: https://www.arkleg.state.ar.us/Content/photos/2023/House/624_sm.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '15'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ar/government
   district: '79'
+  end_date: 2027-01-11
 offices:
 - classification: capitol
   address: State Capitol Arkansas  500 Woodlane St., Suite 350, Little Rock, AR 72201
@@ -24,6 +29,8 @@ other_names:
 - name: Shephard, T.
 - name: T. Shephard
 sources:
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=Shephard&ddBienniumSession=2027%2F2027R
+  note: Arkansas Legislature member page, Senator-Elect, district 15
 - url: https://arkleg.state.ar.us/Legislators/Detail?member=T.+Shephard
 - url: https://ballotpedia.org/Tara_Shephard
 - url: https://en.wikipedia.org/wiki/Tara_Shephard

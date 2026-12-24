@@ -1,0 +1,13 @@
+id: ocd-person/54695e9d-55ba-4c98-9335-e5571f34e5fd
+name: Nikhil Wagle
+given_name: Nikhil
+family_name: Wagle
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '47'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

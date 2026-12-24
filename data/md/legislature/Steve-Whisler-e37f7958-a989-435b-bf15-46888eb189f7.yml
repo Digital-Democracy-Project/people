@@ -1,0 +1,13 @@
+id: ocd-person/e37f7958-a989-435b-bf15-46888eb189f7
+name: Steve Whisler
+given_name: Steve
+family_name: Whisler
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '5'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

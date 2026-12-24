@@ -1,0 +1,20 @@
+id: ocd-person/ae3737d5-63c6-4a91-9b73-94c7a4ba22fd
+name: Andrea Bond Johnson
+given_name: Andrea
+family_name: Bond Johnson
+email: rep.andrea.bond.johnson@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '80'
+offices:
+- classification: capitol
+  voice: 615-741-4538
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H80&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H80&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

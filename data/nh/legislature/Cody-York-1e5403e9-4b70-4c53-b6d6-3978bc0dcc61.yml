@@ -1,0 +1,18 @@
+id: ocd-person/1e5403e9-4b70-4c53-b6d6-3978bc0dcc61
+name: Cody York
+given_name: Cody
+family_name: York
+email: cody.york@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11704
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11704
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

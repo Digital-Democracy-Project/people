@@ -27,6 +27,7 @@ other_names:
 - name: Morgan, A.
 - name: Morgan, Alan
 - name: Morgan, T. Alan
+- name: Morgan, T. Alan, Jr.
 - name: T. Alan Morgan
 - name: T.A. Morgan
 sources:
@@ -38,5 +39,6 @@ sources:
 - url: https://www.linkedin.com/in/alan-morgan
 - url: https://www.scstatehouse.gov/member.php?chamber=H
 - url: https://www.scstatehouse.gov/member.php?code=1374999835
+- url: https://www.scstatehouse.gov/votehistory.php?KEY=27657
 extras:
   counties represented: Greenville County

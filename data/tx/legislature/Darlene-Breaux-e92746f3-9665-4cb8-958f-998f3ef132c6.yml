@@ -1,0 +1,13 @@
+id: ocd-person/e92746f3-9665-4cb8-958f-998f3ef132c6
+name: Darlene Breaux
+given_name: Darlene
+family_name: Breaux
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '149'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

@@ -1,0 +1,18 @@
+id: ocd-person/50488f6b-9251-4af3-a099-51479515fd96
+name: Ginna Schonwald
+given_name: Ginna
+family_name: Schonwald
+email: ginna.schonwald@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11757
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11757
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,17 @@
+id: ocd-person/bb42f5f2-f44b-4801-95e0-272da2430ecc
+name: Chris Kluwe
+given_name: Chris
+family_name: Kluwe
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '72'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/72
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/72
+- url: https://www.assembly.ca.gov/assemblymembers

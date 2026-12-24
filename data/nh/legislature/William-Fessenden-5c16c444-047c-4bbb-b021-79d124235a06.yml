@@ -1,0 +1,18 @@
+id: ocd-person/5c16c444-047c-4bbb-b021-79d124235a06
+name: William Fessenden
+given_name: William
+family_name: Fessenden
+email: william.fessenden@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 5
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11876
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11876
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

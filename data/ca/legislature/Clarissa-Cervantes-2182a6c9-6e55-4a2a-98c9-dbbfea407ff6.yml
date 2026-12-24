@@ -1,0 +1,17 @@
+id: ocd-person/2182a6c9-6e55-4a2a-98c9-dbbfea407ff6
+name: Clarissa Cervantes
+given_name: Clarissa
+family_name: Cervantes
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '58'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/58
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/58
+- url: https://www.assembly.ca.gov/assemblymembers

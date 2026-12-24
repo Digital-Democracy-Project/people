@@ -1,0 +1,21 @@
+id: ocd-person/aad49085-8775-42d1-8e16-2ca6d9ace5a2
+name: Jamal Holtz
+given_name: Jamal
+family_name: Holtz
+gender: Male
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/district:dc/government
+  district: At-Large
+other_names:
+- name: Holtz, Jamal
+links:
+- url: https://dccouncil.gov/council/at-large-councilmember-jamal-holt/
+  note: homepage
+- url: https://dccouncil.gov/jamal-holtz-to-be-sworn-in-as-at-large-councilmember/
+sources:
+- url: https://dccouncil.gov/council/at-large-councilmember-jamal-holt/
+- url: https://dccouncil.gov/jamal-holtz-to-be-sworn-in-as-at-large-councilmember/

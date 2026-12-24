@@ -1,0 +1,14 @@
+id: ocd-person/faff76ee-040d-49d1-958d-7702ee6c66ed
+name: Beth Fuller
+given_name: Beth
+family_name: Fuller
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '53'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

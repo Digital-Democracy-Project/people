@@ -1,0 +1,14 @@
+id: ocd-person/3dde56e2-fc50-43e9-b341-bdb507d5be34
+name: Jack Miller
+given_name: Jack
+family_name: Miller
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '47'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

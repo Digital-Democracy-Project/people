@@ -1,0 +1,13 @@
+id: ocd-person/30f84652-37d4-42a6-8260-c3fc785ed425
+name: Joe Stutting
+given_name: Joe
+family_name: Stutting
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '35'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

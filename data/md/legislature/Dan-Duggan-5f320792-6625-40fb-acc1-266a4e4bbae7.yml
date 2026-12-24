@@ -1,0 +1,13 @@
+id: ocd-person/5f320792-6625-40fb-acc1-266a4e4bbae7
+name: Dan Duggan
+given_name: Dan
+family_name: Duggan
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 1A
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

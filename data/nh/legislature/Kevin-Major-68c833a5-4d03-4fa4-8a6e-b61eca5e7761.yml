@@ -1,0 +1,18 @@
+id: ocd-person/68c833a5-4d03-4fa4-8a6e-b61eca5e7761
+name: Kevin Major
+given_name: Kevin
+family_name: Major
+email: kevin.major@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 9
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11847
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11847
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

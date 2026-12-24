@@ -1,0 +1,15 @@
+id: ocd-person/0b6fac4e-b386-43f0-86a5-8dc5d48a1494
+name: Michael Nicholson
+given_name: Michael
+family_name: Nicholson
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 2nd Worcester
+other_names:
+- name: Michael Joseph Nicholson
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

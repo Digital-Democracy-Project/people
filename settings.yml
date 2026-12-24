@@ -1,22 +1,13 @@
 ar:
   vacancies:
-  - chamber: lower
-    district: '8'
-    vacant_until: 2027-02-03
-  - chamber: upper
-    district: '1'
-    vacant_until: 2027-02-03
   - chamber: upper
     district: '18'
     vacant_until: 2027-01-05
 ca:
   vacancies:
   - chamber: lower
-    district: '3'
+    district: '32'
     vacant_until: 2027-02-03
-  - chamber: upper
-    district: '10'
-    vacant_until: 2026-12-07
 co:
   vacancies: []
 fl:
@@ -102,6 +93,9 @@ ms:
     district: '77'
     vacant_until: 2027-01-05
   - chamber: upper
+    district: '33'
+    vacant_until: 2027-04-06
+  - chamber: upper
     district: '34'
     vacant_until: 2027-03-10
 nv:
@@ -117,62 +111,12 @@ nc:
 nd:
   vacancies: []
 nh:
-  vacancies:
-  - chamber: lower
-    district: Belknap 2
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Cheshire 1
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Rockingham 5
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 24
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 29
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 6
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Hillsborough 39
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Rockingham 11
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Rockingham 24
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Rockingham 25
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: Grafton 9
-    vacant_until: 2027-02-27
-  - chamber: lower
-    district: Rockingham 22
-    vacant_until: 2027-02-27
-  - chamber: lower
-    district: Hillsborough 41
-    vacant_until: 2027-02-27
-ny:
-  vacancies:
-  - chamber: upper
-    district: '12'
-    vacant_until: 2027-01-01
+  vacancies: []
 nm:
   vacancies:
   - chamber: lower
-    district: '37'
-    vacant_until: 2027-02-03
-  - chamber: lower
-    district: '41'
-    vacant_until: 2027-02-03
-  - chamber: lower
     district: '64'
-    vacant_until: 2027-02-03
+    vacant_until: 2027-01-01
 oh:
   vacancies:
   - chamber: upper
@@ -191,9 +135,9 @@ tx:
   - chamber: lower
     district: '93'
     vacant_until: 2027-02-03
-  - chamber: upper
-    district: '22'
-    vacant_until: 2027-02-03
+  - chamber: lower
+    district: '96'
+    vacant_until: 2027-01-12
 ut:
   vacancies:
   - chamber: lower
@@ -206,6 +150,9 @@ us:
     vacant_until: 2027-01-03
   - chamber: lower
     district: TX-23
+    vacant_until: 2027-01-03
+  - chamber: lower
+    district: CA-34
     vacant_until: 2027-01-03
 va:
   vacancies: []

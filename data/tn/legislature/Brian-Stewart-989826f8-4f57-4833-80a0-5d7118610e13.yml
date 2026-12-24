@@ -1,0 +1,20 @@
+id: ocd-person/989826f8-4f57-4833-80a0-5d7118610e13
+name: Brian Stewart
+given_name: Brian
+family_name: Stewart
+email: rep.brian.stewart@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '45'
+offices:
+- classification: capitol
+  voice: 615-741-3893
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H45&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H45&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

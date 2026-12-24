@@ -1,0 +1,18 @@
+id: ocd-person/49162903-0ffc-4161-8af4-0538c84c52a1
+name: George Kassas
+given_name: George
+family_name: Kassas
+email: george.kassas@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 25
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8413
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=8413
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

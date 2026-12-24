@@ -1,0 +1,19 @@
+id: ocd-person/fbac1cc9-3407-4999-8898-b02a81114df1
+name: Aber Kawas
+given_name: Aber
+family_name: Kawas
+email: kawas@nysenate.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ny/government
+  district: '12'
+links:
+- url: https://www.nysenate.gov/senators/aber-kawas
+- url: https://www.nysenate.gov/senators/aber-kawas/contact
+sources:
+- url: https://www.nysenate.gov/senators-committees
+- url: https://www.nysenate.gov/senators/aber-kawas
+- url: https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00401700012Queens%20State%20Senator%2012th%20Senatorial%20District%20Recap.pdf

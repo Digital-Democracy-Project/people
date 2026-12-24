@@ -1,0 +1,18 @@
+id: ocd-person/6293f0b1-b9b3-43c5-913a-5f49e00d408a
+name: Tom Trost
+given_name: Tom
+family_name: Trost
+email: tom.trost@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11815
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11815
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

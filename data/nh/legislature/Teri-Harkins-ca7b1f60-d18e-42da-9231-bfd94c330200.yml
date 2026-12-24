@@ -1,0 +1,18 @@
+id: ocd-person/ca7b1f60-d18e-42da-9231-bfd94c330200
+name: Teri Harkins
+given_name: Teri
+family_name: Harkins
+email: teri.harkins@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 42
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11695
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11695
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

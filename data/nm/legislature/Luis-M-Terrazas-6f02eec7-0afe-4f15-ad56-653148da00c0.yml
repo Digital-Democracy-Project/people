@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:nm/government
   district: '39'
+  end_date: 2026-12-31
 offices:
 - classification: capitol
   address: Room 203DN, New Mexico Capitol Annex 325 Don Gaspar Ave., Santa Fe, NM

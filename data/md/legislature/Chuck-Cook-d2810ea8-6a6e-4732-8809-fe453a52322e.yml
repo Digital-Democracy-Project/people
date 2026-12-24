@@ -1,0 +1,13 @@
+id: ocd-person/d2810ea8-6a6e-4732-8809-fe453a52322e
+name: Chuck Cook
+given_name: Chuck
+family_name: Cook
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 33B
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

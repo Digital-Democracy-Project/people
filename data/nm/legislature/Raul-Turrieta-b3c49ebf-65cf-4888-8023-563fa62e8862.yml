@@ -1,0 +1,15 @@
+id: ocd-person/b3c49ebf-65cf-4888-8023-563fa62e8862
+name: Raul Turrieta
+given_name: Raul
+family_name: Turrieta
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '39'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

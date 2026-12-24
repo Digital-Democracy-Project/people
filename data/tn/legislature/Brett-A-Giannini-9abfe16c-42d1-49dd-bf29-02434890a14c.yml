@@ -1,0 +1,20 @@
+id: ocd-person/9abfe16c-42d1-49dd-bf29-02434890a14c
+name: Brett A Giannini
+given_name: Brett A
+family_name: Giannini
+email: rep.brett.giannini@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '81'
+offices:
+- classification: capitol
+  voice: 615-741-3774
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H81&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H81&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

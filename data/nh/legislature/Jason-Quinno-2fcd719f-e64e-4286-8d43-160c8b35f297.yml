@@ -1,0 +1,18 @@
+id: ocd-person/2fcd719f-e64e-4286-8d43-160c8b35f297
+name: Jason Quinno
+given_name: Jason
+family_name: Quinno
+email: jason.quinno@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 30
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11716
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11716
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx
