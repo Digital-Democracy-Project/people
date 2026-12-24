@@ -1,0 +1,13 @@
+id: ocd-person/e1b7830a-740a-4974-836c-5037cdbea6df
+name: Spencer F. Dixon
+given_name: Spencer F.
+family_name: Dixon
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '32'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

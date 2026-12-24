@@ -1,0 +1,18 @@
+id: ocd-person/1685f05f-da04-4ec1-8a08-66c3b13855d3
+name: Ellen Boudreau
+given_name: Ellen
+family_name: Boudreau
+email: ellen.boudreau@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 39
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11692
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11692
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

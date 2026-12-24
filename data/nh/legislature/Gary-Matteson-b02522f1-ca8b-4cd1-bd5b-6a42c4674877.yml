@@ -1,0 +1,18 @@
+id: ocd-person/b02522f1-ca8b-4cd1-bd5b-6a42c4674877
+name: Gary Matteson
+given_name: Gary
+family_name: Matteson
+email: gary.matteson@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 14
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11838
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11838
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

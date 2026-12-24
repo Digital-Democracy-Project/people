@@ -1,0 +1,13 @@
+id: ocd-person/8cc4310b-2881-49c9-be9b-e7393dae3149
+name: Heather Sievers
+given_name: Heather
+family_name: Sievers
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '40'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

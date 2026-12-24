@@ -1,0 +1,18 @@
+id: ocd-person/7fe9d32f-3fb2-4565-82ca-25f266117225
+name: Samuel Hoehn
+given_name: Samuel
+family_name: Hoehn
+email: sam.hoehn@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Coos 1
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10210
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10210
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

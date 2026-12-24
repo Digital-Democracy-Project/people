@@ -1,0 +1,14 @@
+id: ocd-person/99fcd6c6-488e-4508-8a6d-f7ee77581606
+name: Erin Farris-Olsen
+given_name: Erin
+family_name: Farris-Olsen
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '41'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

@@ -1,0 +1,17 @@
+id: ocd-person/110db7ed-bd7a-4020-96cb-43ac826d35d1
+name: Ayanna Davis
+given_name: Ayanna
+family_name: Davis
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '65'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/65
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/65
+- url: https://www.assembly.ca.gov/assemblymembers

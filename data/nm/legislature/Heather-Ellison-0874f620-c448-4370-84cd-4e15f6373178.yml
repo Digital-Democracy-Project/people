@@ -1,0 +1,15 @@
+id: ocd-person/0874f620-c448-4370-84cd-4e15f6373178
+name: Heather Ellison
+given_name: Heather
+family_name: Ellison
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nm/government
+  district: '4'
+links:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY
+sources:
+- url: https://electionresults.sos.nm.gov/resultsSW.aspx?type=LGX&map=CTY

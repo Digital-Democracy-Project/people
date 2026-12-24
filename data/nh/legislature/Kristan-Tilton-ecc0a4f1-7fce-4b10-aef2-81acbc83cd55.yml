@@ -1,0 +1,18 @@
+id: ocd-person/ecc0a4f1-7fce-4b10-aef2-81acbc83cd55
+name: Kristan Tilton
+given_name: Kristan
+family_name: Tilton
+email: kristan.tilton@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Cheshire 12
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11172
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11172
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

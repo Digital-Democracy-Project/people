@@ -1,0 +1,15 @@
+id: ocd-person/266e58d8-f133-4267-920c-91035d36d209
+name: Lorenza Wilkins
+given_name: Lorenza
+family_name: Wilkins
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '25'
+other_names:
+- name: Lorenza M. Wilkins
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

@@ -1,0 +1,17 @@
+id: ocd-person/257b5a60-9504-4d9d-9ecd-e4f64b61a1e3
+name: Leila Namvar
+given_name: Leila
+family_name: Namvar
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '47'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/47
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/47
+- url: https://www.assembly.ca.gov/assemblymembers

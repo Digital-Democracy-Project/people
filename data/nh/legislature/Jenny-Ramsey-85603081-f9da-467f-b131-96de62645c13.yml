@@ -1,0 +1,18 @@
+id: ocd-person/85603081-f9da-467f-b131-96de62645c13
+name: Jenny Ramsey
+given_name: Jenny
+family_name: Ramsey
+email: jenny.ramsey@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Sullivan 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11449
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11449
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

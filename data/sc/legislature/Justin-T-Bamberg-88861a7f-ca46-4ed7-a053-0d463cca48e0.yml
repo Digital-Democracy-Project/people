@@ -29,6 +29,7 @@ other_names:
 - name: J. Bamberg
 - name: J.T. Bamberg
 - name: Justin T. Bamberg
+- name: T. Bamberg
 other_identifiers:
 - scheme: legacy_openstates
   identifier: SCL000225
@@ -42,6 +43,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?code=0102840897
 - url: https://www.linkedin.com/in/justinbamberg
 - url: https://www.scstatehouse.gov/member.php?chamber=H
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=0102840897
 extras:
   counties represented: Bamberg & Orangeburg Counties

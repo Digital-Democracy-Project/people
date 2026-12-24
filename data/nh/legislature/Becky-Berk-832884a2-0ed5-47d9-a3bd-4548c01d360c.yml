@@ -1,0 +1,18 @@
+id: ocd-person/832884a2-0ed5-47d9-a3bd-4548c01d360c
+name: Becky Berk
+given_name: Becky
+family_name: Berk
+email: becky.berk@gc.nh.gov
+party:
+- name: Independent
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Merrimack 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11874
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11874
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,13 @@
+id: ocd-person/8b3e601a-6446-46a0-9033-2d3a5bf106ee
+name: Sonja Ogletree-Satani
+given_name: Sonja
+family_name: Ogletree-Satani
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '98'
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

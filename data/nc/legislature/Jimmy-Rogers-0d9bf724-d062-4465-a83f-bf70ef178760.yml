@@ -1,0 +1,15 @@
+id: ocd-person/0d9bf724-d062-4465-a83f-bf70ef178760
+name: Jimmy Rogers
+given_name: Jimmy
+family_name: Rogers
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '118'
+other_names:
+- name: James M. (Jimmy) Rogers
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

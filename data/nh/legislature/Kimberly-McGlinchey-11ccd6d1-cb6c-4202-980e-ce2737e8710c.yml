@@ -1,0 +1,18 @@
+id: ocd-person/11ccd6d1-cb6c-4202-980e-ce2737e8710c
+name: Kimberly McGlinchey
+given_name: Kimberly
+family_name: McGlinchey
+email: kimberly.mcglinchey@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11287
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11287
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

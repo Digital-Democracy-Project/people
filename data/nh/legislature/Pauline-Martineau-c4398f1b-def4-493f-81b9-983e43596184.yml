@@ -1,0 +1,18 @@
+id: ocd-person/c4398f1b-def4-493f-81b9-983e43596184
+name: Pauline Martineau
+given_name: Pauline
+family_name: Martineau
+email: pauline.martineau@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 20
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11683
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11683
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

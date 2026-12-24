@@ -1,0 +1,14 @@
+id: ocd-person/f6eef7ac-87d9-4f3a-8d4c-a0e57488f375
+name: Jason Lorang
+given_name: Jason
+family_name: Lorang
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '22'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

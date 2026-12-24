@@ -1,0 +1,13 @@
+id: ocd-person/6528f393-2003-42fa-a7b5-d56dd341f7ce
+name: Tom Walton
+given_name: Tom
+family_name: Walton
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '28'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

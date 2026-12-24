@@ -1,0 +1,13 @@
+id: ocd-person/44587bef-4863-4b29-8e43-ecd39c1a5bbc
+name: Austin Stubbs
+given_name: Austin
+family_name: Stubbs
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '45'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

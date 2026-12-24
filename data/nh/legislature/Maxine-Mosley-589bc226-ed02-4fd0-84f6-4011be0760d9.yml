@@ -1,0 +1,18 @@
+id: ocd-person/589bc226-ed02-4fd0-84f6-4011be0760d9
+name: Maxine Mosley
+given_name: Maxine
+family_name: Mosley
+email: maxine.mosley@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 16
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10796
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10796
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

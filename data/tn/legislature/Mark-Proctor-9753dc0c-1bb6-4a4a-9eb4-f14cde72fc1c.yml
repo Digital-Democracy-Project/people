@@ -1,0 +1,20 @@
+id: ocd-person/9753dc0c-1bb6-4a4a-9eb4-f14cde72fc1c
+name: Mark Proctor
+given_name: Mark
+family_name: Proctor
+email: rep.mark.proctor@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '59'
+offices:
+- classification: capitol
+  voice: 615-741-2035
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H59&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H59&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

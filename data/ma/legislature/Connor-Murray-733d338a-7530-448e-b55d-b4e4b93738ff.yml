@@ -1,0 +1,15 @@
+id: ocd-person/733d338a-7530-448e-b55d-b4e4b93738ff
+name: Connor Murray
+given_name: Connor
+family_name: Murray
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 18th Essex
+other_names:
+- name: Connor A. Murray
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

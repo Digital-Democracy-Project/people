@@ -1,0 +1,17 @@
+id: ocd-person/25f282bd-2acd-4244-9364-43835d140848
+name: Chris Duncan
+given_name: Chris
+family_name: Duncan
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '36'
+offices: []
+links:
+- url: https://sd36.senate.ca.gov/
+sources:
+- url: https://sd36.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators

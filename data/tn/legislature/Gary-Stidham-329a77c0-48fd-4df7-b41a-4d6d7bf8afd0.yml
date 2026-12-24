@@ -1,0 +1,20 @@
+id: ocd-person/329a77c0-48fd-4df7-b41a-4d6d7bf8afd0
+name: Gary Stidham
+given_name: Gary
+family_name: Stidham
+email: rep.gary.stidham@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '2'
+offices:
+- classification: capitol
+  voice: 615-741-2886
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H2&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H2&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

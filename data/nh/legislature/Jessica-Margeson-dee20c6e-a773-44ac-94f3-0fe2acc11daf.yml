@@ -1,0 +1,18 @@
+id: ocd-person/dee20c6e-a773-44ac-94f3-0fe2acc11daf
+name: Jessica Margeson
+given_name: Jessica
+family_name: Margeson
+email: jessica.margeson@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 24
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11884
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11884
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

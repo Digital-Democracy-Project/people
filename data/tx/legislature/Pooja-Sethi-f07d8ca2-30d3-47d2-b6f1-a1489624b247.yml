@@ -1,0 +1,13 @@
+id: ocd-person/f07d8ca2-30d3-47d2-b6f1-a1489624b247
+name: Pooja Sethi
+given_name: Pooja
+family_name: Sethi
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '47'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

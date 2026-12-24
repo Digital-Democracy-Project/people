@@ -1,0 +1,18 @@
+id: ocd-person/b6ec15da-6b18-4739-839c-adf6074e3e3c
+name: Marko Kloos
+given_name: Marko
+family_name: Kloos
+email: marko.kloos@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Grafton 18
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11656
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11656
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

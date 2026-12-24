@@ -1,0 +1,18 @@
+id: ocd-person/ddf94e88-ac83-403e-b01d-14637813250a
+name: Jeff Kerr
+given_name: Jeff
+family_name: Kerr
+email: jeff.kerr@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10774
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=10774
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

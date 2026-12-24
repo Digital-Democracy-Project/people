@@ -1,0 +1,17 @@
+id: ocd-person/3e4663df-c7a4-4478-bed4-96cc11502352
+name: Mark Pulido
+given_name: Mark
+family_name: Pulido
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '67'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/67
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/67
+- url: https://www.assembly.ca.gov/assemblymembers

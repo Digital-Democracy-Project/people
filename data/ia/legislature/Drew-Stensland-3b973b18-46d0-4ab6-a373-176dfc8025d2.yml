@@ -1,0 +1,13 @@
+id: ocd-person/3b973b18-46d0-4ab6-a373-176dfc8025d2
+name: Drew Stensland
+given_name: Drew
+family_name: Stensland
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '75'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary
