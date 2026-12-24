@@ -1,0 +1,17 @@
+id: ocd-person/07f23b6c-f762-4614-b32f-ee019dc2255c
+name: Charles Hughes
+given_name: Charles
+family_name: Hughes
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '34'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/34
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/34
+- url: https://www.assembly.ca.gov/assemblymembers

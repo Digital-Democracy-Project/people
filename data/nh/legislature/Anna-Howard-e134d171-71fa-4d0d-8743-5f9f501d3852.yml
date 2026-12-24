@@ -1,0 +1,18 @@
+id: ocd-person/e134d171-71fa-4d0d-8743-5f9f501d3852
+name: Anna Howard
+given_name: Anna
+family_name: Howard
+email: anna.howard@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 21
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11739
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11739
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,15 @@
+id: ocd-person/ca08dd05-7fbd-4268-8c39-80e274050240
+name: Hunter Hackett
+given_name: Hunter
+family_name: Hackett
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '96'
+other_names:
+- name: Hunter N. Hackett
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127

@@ -1,0 +1,17 @@
+id: ocd-person/7b960b7e-2eb2-4179-a14c-2ff9e5f47f59
+name: Mara Elliott
+given_name: Mara
+family_name: Elliott
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '40'
+offices: []
+links:
+- url: https://sd40.senate.ca.gov/
+sources:
+- url: https://sd40.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators

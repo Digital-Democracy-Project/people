@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:mt/government
   district: '83'
+  end_date: 2027-01-03
 - start_date: 2015-01-05
   end_date: 2023-01-01
   type: lower

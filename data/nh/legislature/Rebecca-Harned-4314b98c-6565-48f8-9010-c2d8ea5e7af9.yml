@@ -1,0 +1,18 @@
+id: ocd-person/4314b98c-6565-48f8-9010-c2d8ea5e7af9
+name: Rebecca Harned
+given_name: Rebecca
+family_name: Harned
+email: rebecca.harned@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: '7'
+links:
+- url: https://gc.nh.gov/senate/members/webpages/district07.aspx
+sources:
+- url: https://gc.nh.gov/senate/members/webpages/district07.aspx
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/senate/members/senate_roster.aspx

@@ -1,0 +1,16 @@
+id: ocd-person/cc73bca6-20f5-402b-8c0e-a6f315c3e102
+name: Michelle H. Booker
+given_name: Michelle H.
+family_name: Booker
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '2'
+links:
+- url: https://housedems.delaware.gov/members/house-district-2
+sources:
+- url: https://housedems.delaware.gov/members/house-district-2
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

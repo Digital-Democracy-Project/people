@@ -1,0 +1,13 @@
+id: ocd-person/59d3b55b-7cbc-49df-9e26-e43b2593650f
+name: Wellie Jackson
+given_name: Wellie
+family_name: Jackson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '22'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

@@ -1,0 +1,13 @@
+id: ocd-person/dab0e68f-2b11-4c5a-930e-1549684aba1a
+name: Molly McKee-Seabrook
+given_name: Molly
+family_name: McKee-Seabrook
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '22'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

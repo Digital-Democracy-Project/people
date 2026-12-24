@@ -1,0 +1,13 @@
+id: ocd-person/5f2ddf0d-fa70-45f3-ae2f-629849318f5e
+name: Wes Enos
+given_name: Wes
+family_name: Enos
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '23'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

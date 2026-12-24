@@ -1,0 +1,13 @@
+id: ocd-person/87874286-f321-435d-8b32-b43bf9d770bc
+name: L'Bertrice Solomon
+given_name: L'Bertrice
+family_name: Solomon
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nc/government
+  district: '26'
+sources:
+- url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip

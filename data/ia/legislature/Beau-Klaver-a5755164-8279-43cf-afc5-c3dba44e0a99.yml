@@ -1,0 +1,13 @@
+id: ocd-person/a5755164-8279-43cf-afc5-c3dba44e0a99
+name: Beau Klaver
+given_name: Beau
+family_name: Klaver
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '55'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

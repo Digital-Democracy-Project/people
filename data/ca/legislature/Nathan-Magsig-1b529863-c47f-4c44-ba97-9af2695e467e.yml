@@ -1,0 +1,17 @@
+id: ocd-person/1b529863-c47f-4c44-ba97-9af2695e467e
+name: Nathan Magsig
+given_name: Nathan
+family_name: Magsig
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-07
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '12'
+offices: []
+links:
+- url: https://sr12.senate.ca.gov/
+sources:
+- url: https://sr12.senate.ca.gov/
+- url: https://www.senate.ca.gov/senators

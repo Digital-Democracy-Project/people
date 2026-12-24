@@ -1,0 +1,16 @@
+id: ocd-person/910f7c84-0e00-4d27-8e73-3025ea614863
+name: Emily A. Thompson
+given_name: Emily A.
+family_name: Thompson
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '15'
+links:
+- url: https://senategop.delaware.gov/members/senate-district-15
+sources:
+- url: https://senategop.delaware.gov/members/senate-district-15
+- url: https://legis.delaware.gov/Chambers/Senate/AssemblyMembers

@@ -1,0 +1,18 @@
+id: ocd-person/c489b5cb-3b3c-4c56-b521-f26987429493
+name: Janet McEwen
+given_name: Janet
+family_name: McEwen
+email: janet.mcewen@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 30
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11691
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11691
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

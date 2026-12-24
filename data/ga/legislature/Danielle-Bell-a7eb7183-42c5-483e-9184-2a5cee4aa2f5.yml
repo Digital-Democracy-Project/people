@@ -1,0 +1,14 @@
+id: ocd-person/a7eb7183-42c5-483e-9184-2a5cee4aa2f5
+name: Danielle Bell
+given_name: Danielle
+family_name: Bell
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '44'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

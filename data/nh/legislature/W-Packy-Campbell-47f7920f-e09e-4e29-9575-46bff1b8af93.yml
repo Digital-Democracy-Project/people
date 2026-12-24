@@ -1,0 +1,18 @@
+id: ocd-person/47f7920f-e09e-4e29-9575-46bff1b8af93
+name: W Packy Campbell
+given_name: W Packy
+family_name: Campbell
+email: packy.campbell@gc.nh.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 1
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=4437
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=4437
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,16 @@
+id: ocd-person/c1d19fe5-32b1-408b-97a1-612507be7d9d
+name: Pamela Salaam
+given_name: Pamela
+family_name: Salaam
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '16'
+links:
+- url: https://housedems.delaware.gov/members/house-district-16
+sources:
+- url: https://housedems.delaware.gov/members/house-district-16
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

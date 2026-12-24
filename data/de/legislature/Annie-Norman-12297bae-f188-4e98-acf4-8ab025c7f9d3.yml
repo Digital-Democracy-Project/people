@@ -1,0 +1,16 @@
+id: ocd-person/12297bae-f188-4e98-acf4-8ab025c7f9d3
+name: Annie Norman
+given_name: Annie
+family_name: Norman
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '34'
+links:
+- url: https://housedems.delaware.gov/members/house-district-34
+sources:
+- url: https://housedems.delaware.gov/members/house-district-34
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

@@ -25,6 +25,7 @@ other_names:
 - name: Jones, W.
 - name: Jones, Wendell
 - name: Jones, Wendell K.
+- name: K. Jones
 - name: W. Jones
 - name: W.K. Jones
 - name: Wendell K. Jones
@@ -35,6 +36,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?chamber=H
 - url: https://scstatehouse.gov/member.php?code=0953408977
 - url: https://www.linkedin.com/in/wendell-jones-b9407713
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
 - url: https://www.scstatehouse.gov/member.php?code=0953408977
 extras:
   Home Address Home Phone: (864) 704-3306

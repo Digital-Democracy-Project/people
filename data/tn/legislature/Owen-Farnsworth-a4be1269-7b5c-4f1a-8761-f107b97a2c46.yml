@@ -1,0 +1,20 @@
+id: ocd-person/a4be1269-7b5c-4f1a-8761-f107b97a2c46
+name: Owen Farnsworth
+given_name: Owen
+family_name: Farnsworth
+email: rep.owen.farnsworth@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '34'
+offices:
+- classification: capitol
+  voice: 615-741-2804
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H34&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H34&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

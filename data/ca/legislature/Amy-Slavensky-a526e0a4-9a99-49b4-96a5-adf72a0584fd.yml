@@ -1,0 +1,17 @@
+id: ocd-person/a526e0a4-9a99-49b4-96a5-adf72a0584fd
+name: Amy Slavensky
+given_name: Amy
+family_name: Slavensky
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-07
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ca/government
+  district: '7'
+offices: []
+links:
+- url: https://www.assembly.ca.gov/assemblymembers/07
+sources:
+- url: https://www.assembly.ca.gov/assemblymembers/07
+- url: https://www.assembly.ca.gov/assemblymembers

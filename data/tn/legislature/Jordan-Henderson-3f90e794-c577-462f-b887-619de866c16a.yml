@@ -1,0 +1,20 @@
+id: ocd-person/3f90e794-c577-462f-b887-619de866c16a
+name: Jordan Henderson
+given_name: Jordan
+family_name: Henderson
+email: rep.jordan.henderson@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '8'
+offices:
+- classification: capitol
+  voice: 615-741-5481
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H8&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H8&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

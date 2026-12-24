@@ -1,0 +1,18 @@
+id: ocd-person/2f57dc12-7b72-41bd-90cb-142b68fad99d
+name: Donna Loranger
+given_name: Donna
+family_name: Loranger
+email: donna.loranger@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 25
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=9983
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=9983
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

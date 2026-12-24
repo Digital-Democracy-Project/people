@@ -26,6 +26,7 @@ other_names:
 - name: Brittain
 - name: Brittain, C.
 - name: Brittain, Case
+- name: Brittain, T. Case, Jr.
 - name: Brittain, Thomas C., Jr.
 - name: C. Brittain
 - name: T.C. Brittain
@@ -38,6 +39,7 @@ sources:
 - url: https://scstatehouse.gov/member.php?code=0202272703
 - url: https://www.scstatehouse.gov/member.php?chamber=H
 - url: https://www.scstatehouse.gov/member.php?code=0202272703
+- url: https://www.scstatehouse.gov/votehistory.php?KEY=27657
 extras:
   Home Address Home Phone: (843) 907-3191
   counties represented: Horry County

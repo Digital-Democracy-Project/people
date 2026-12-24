@@ -1,0 +1,20 @@
+id: ocd-person/4d786f29-ff1b-4d04-be1b-c77c832c0cbe
+name: Noah Smith
+given_name: Noah
+family_name: Smith
+email: rep.noah.smith@capitol.tn.gov
+party:
+- name: Republican
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '36'
+offices:
+- classification: capitol
+  voice: 615-741-3335
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H36&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H36&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

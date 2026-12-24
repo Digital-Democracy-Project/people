@@ -1,0 +1,14 @@
+id: ocd-person/03640bf1-e4e5-47b0-bfa2-b6f4a33cb718
+name: Charlie Loveridge
+given_name: Charlie
+family_name: Loveridge
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:mt/government
+  district: '49'
+sources:
+- url: https://electionresults.mt.gov/ResultsExport.aspx
+  note: Montana Secretary of State 2026 general election Legislative Export (labelled unofficial, read 2026-12-04)

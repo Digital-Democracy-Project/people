@@ -1,0 +1,18 @@
+id: ocd-person/b3b03270-a722-477f-bc5e-fa3a46d0f844
+name: Rebecca Audet
+given_name: Rebecca
+family_name: Audet
+email: rebecca.audet@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 22
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11740
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11740
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,13 @@
+id: ocd-person/40585847-ab97-4eb3-b571-38b3c35c6ab2
+name: Randy Meier
+given_name: Randy
+family_name: Meier
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '69'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

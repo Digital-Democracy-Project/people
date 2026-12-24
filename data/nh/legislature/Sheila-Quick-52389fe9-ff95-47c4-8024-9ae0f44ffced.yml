@@ -1,0 +1,18 @@
+id: ocd-person/52389fe9-ff95-47c4-8024-9ae0f44ffced
+name: Sheila Quick
+given_name: Sheila
+family_name: Quick
+email: sheila.quick@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 2
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11660
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11660
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

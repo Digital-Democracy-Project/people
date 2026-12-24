@@ -1,0 +1,13 @@
+id: ocd-person/e89e29c1-52fe-49e9-95f2-213a6cad3145
+name: Jason Sherer
+given_name: Jason
+family_name: Sherer
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ia/government
+  district: '15'
+sources:
+- url: https://electionresults.iowa.gov/IA/127077/387428/web.345435/#/summary

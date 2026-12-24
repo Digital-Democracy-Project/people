@@ -1,0 +1,16 @@
+id: ocd-person/de446f11-998d-4cf3-9f7d-32a52259c6e0
+name: Gregg Lindner
+given_name: Gregg
+family_name: Lindner
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '4'
+links:
+- url: https://housedems.delaware.gov/members/house-district-4
+sources:
+- url: https://housedems.delaware.gov/members/house-district-4
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

@@ -1,0 +1,13 @@
+id: ocd-person/76809b30-1c27-462f-a0db-73ea95e9ed97
+name: Jake Taylor
+given_name: Jake
+family_name: Taylor
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 34B
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

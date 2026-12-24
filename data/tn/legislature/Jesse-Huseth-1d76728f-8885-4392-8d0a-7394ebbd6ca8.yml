@@ -1,0 +1,20 @@
+id: ocd-person/1d76728f-8885-4392-8d0a-7394ebbd6ca8
+name: Jesse Huseth
+given_name: Jesse
+family_name: Huseth
+email: rep.jesse.huseth@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '97'
+offices:
+- classification: capitol
+  voice: 615-741-8201
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H97&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H97&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H

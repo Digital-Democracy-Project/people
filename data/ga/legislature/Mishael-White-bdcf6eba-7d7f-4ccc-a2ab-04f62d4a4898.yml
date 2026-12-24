@@ -1,0 +1,14 @@
+id: ocd-person/bdcf6eba-7d7f-4ccc-a2ab-04f62d4a4898
+name: Mishael White
+given_name: Mishael
+family_name: White
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '81'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

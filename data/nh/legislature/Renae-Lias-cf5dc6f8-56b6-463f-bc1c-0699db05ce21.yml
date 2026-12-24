@@ -1,0 +1,18 @@
+id: ocd-person/cf5dc6f8-56b6-463f-bc1c-0699db05ce21
+name: Renae Lias
+given_name: Renae
+family_name: Lias
+email: renae.lias@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 4
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11664
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11664
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

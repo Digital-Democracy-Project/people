@@ -1,0 +1,34 @@
+id: ocd-person/fd827c3d-df23-4497-b39e-7c7ab43138fd
+name: Daniel Gibson
+given_name: Daniel
+family_name: Gibson
+gender: Male
+email: danielgibson@schouse.gov
+image: https://scstatehouse.gov/images/members/0667045375.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2022-11-14
+  end_date: '2026-11-08'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '12'
+  end_reason: Seat held by a different member on the official 127th House roster
+links:
+- url: https://scstatehouse.gov/member.php?code=0667045375
+  note: homepage
+- url: https://www.scstatehouse.gov/member.php?code=0667045375
+other_names:
+- name: D. Gibson
+- name: Gibson, D.
+- name: Gibson, Daniel
+sources:
+- url: https://ballotpedia.org/Daniel_Gibson
+- url: https://en.wikipedia.org/wiki/Daniel_Gibson_(politician)
+- url: https://justfacts.votesmart.org/candidate/biography/205401/daniel-gibson
+- url: https://scstatehouse.gov/member.php?chamber=H
+- url: https://scstatehouse.gov/member.php?code=0667045375
+- url: https://www.scstatehouse.gov/member.php?code=0667045375
+extras:
+  Home Address Home Phone: (864) 396-0245
+  counties represented: Greenwood & McCormick Counties

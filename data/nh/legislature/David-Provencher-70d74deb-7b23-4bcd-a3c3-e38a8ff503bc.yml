@@ -1,0 +1,18 @@
+id: ocd-person/70d74deb-7b23-4bcd-a3c3-e38a8ff503bc
+name: David Provencher
+given_name: David
+family_name: Provencher
+email: david.provencher@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Rockingham 13
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11729
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11729
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

@@ -1,0 +1,18 @@
+id: ocd-person/8dd56135-13aa-4203-bc9e-6de360f62f2e
+name: Lee Nyquist
+given_name: Lee
+family_name: Nyquist
+email: lee.nyquist@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Hillsborough 42
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11696
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11696
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

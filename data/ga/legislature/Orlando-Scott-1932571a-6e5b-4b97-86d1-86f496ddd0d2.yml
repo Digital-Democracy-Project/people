@@ -1,0 +1,14 @@
+id: ocd-person/1932571a-6e5b-4b97-86d1-86f496ddd0d2
+name: Orlando Scott
+given_name: Orlando
+family_name: Scott
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '162'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

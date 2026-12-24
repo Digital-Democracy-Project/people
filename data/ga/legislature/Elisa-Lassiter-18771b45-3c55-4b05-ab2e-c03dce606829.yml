@@ -1,0 +1,14 @@
+id: ocd-person/18771b45-3c55-4b05-ab2e-c03dce606829
+name: Elisa Lassiter
+given_name: Elisa
+family_name: Lassiter
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '40'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

@@ -1,0 +1,16 @@
+id: ocd-person/16da8b18-f415-400e-a460-bea91e1afa9c
+name: Tyeisha Grier
+given_name: Tyeisha
+family_name: Grier
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:de/government
+  district: '28'
+links:
+- url: https://housedems.delaware.gov/members/house-district-28
+sources:
+- url: https://housedems.delaware.gov/members/house-district-28
+- url: https://legis.delaware.gov/Chambers/House/AssemblyMembers

@@ -30,6 +30,7 @@ other_names:
 - name: B. Singleton
 - name: B.D. Singleton
 - name: Bobby D. Singleton
+- name: Singleton (B)
 - name: Singleton, B.
 other_identifiers:
 - scheme: legacy_openstates

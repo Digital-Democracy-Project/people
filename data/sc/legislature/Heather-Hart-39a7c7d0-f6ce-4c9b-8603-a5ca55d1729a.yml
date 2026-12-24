@@ -1,0 +1,20 @@
+id: ocd-person/39a7c7d0-f6ce-4c9b-8603-a5ca55d1729a
+name: Heather Hart
+given_name: Heather
+family_name: Hart
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '66'
+links:
+- url: https://www.scstatehouse.gov/member.php?code=0772727181
+  note: homepage
+other_names:
+- name: H. Hart
+- name: Heather H. Hart
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
+- url: https://www.scstatehouse.gov/member.php?code=0772727181

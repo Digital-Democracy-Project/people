@@ -1,0 +1,18 @@
+id: ocd-person/75d15001-7c2f-48f9-84be-4e1bc9850a36
+name: Nick Paul
+given_name: Nick
+family_name: Paul
+email: nick.paul@gc.nh.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-12-02
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:nh/government
+  district: Strafford 19
+links:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11767
+sources:
+- url: https://gc.nh.gov/house/members/member.aspx?pid=11767
+- url: https://gc.nh.gov/downloads/members.txt
+- url: https://gc.nh.gov/house/members/default.aspx

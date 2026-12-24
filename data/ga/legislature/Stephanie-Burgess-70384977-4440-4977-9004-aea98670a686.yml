@@ -1,0 +1,14 @@
+id: ocd-person/70384977-4440-4977-9004-aea98670a686
+name: Stephanie Burgess
+given_name: Stephanie
+family_name: Burgess
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ga/government
+  district: '164'
+sources:
+- url: https://results.sos.ga.gov/results/public/Georgia/11032026GeneralAndSpecialElection
+  note: Georgia Secretary of State, certified 2026 general election results

@@ -1,0 +1,17 @@
+id: ocd-person/1ae27273-61c1-4d58-a3e5-a5fbc0085b3d
+name: Malcolm Taylor
+given_name: Malcolm
+family_name: Taylor
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-09
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sc/government
+  district: '52'
+links:
+- url: https://www.scstatehouse.gov/member.php?code=1811647510
+  note: homepage
+sources:
+- url: https://www.scstatehouse.gov/member.php?chamber=H&session=127
+- url: https://www.scstatehouse.gov/member.php?code=1811647510

@@ -1,0 +1,20 @@
+id: ocd-person/54b48999-f3fb-4ca2-97f0-91a6470c99e8
+name: Connie Casha
+given_name: Connie
+family_name: Casha
+email: rep.connie.casha@capitol.tn.gov
+party:
+- name: Democratic
+roles:
+- start_date: 2026-11-03
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tn/government
+  district: '49'
+offices:
+- classification: capitol
+  voice: 615-741-6829
+links:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H49&ga=115
+sources:
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Member?district=H49&ga=115
+- url: https://wapp.capitol.tn.gov/apps/LegislatorInfo/Directory?chamber=H
