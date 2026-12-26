@@ -1,0 +1,13 @@
+id: ocd-person/8614655f-46d4-4740-a221-0517c022b35b
+name: Michael Sugar
+given_name: Michael
+family_name: Sugar
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '40'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY
