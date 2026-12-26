@@ -1,0 +1,20 @@
+id: ocd-person/a01ccb51-1f5e-4d79-b040-ad9b916b9380
+name: Michael Finch
+given_name: Michael
+family_name: Finch
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '26'
+other_names:
+- name: Finch, M.
+- name: Finch, Michael
+- name: Finch, Michael E.
+- name: M. Finch
+- name: Michael E. Finch
+sources:
+- url: https://le.utah.gov/~2027/bills/static/HB0129.html
+- url: https://www.multistate.us/elections/results/utah-2026

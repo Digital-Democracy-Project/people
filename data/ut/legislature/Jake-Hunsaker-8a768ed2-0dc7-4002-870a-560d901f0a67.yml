@@ -1,0 +1,18 @@
+id: ocd-person/8a768ed2-0dc7-4002-870a-560d901f0a67
+name: Jake Hunsaker
+given_name: Jake
+family_name: Hunsaker
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '48'
+other_names:
+- name: Hunsaker, J.
+- name: Hunsaker, Jake
+- name: J. Hunsaker
+sources:
+- url: https://le.utah.gov/~2027/bills/static/SB0028.html
+- url: https://www.multistate.us/elections/results/utah-2026
