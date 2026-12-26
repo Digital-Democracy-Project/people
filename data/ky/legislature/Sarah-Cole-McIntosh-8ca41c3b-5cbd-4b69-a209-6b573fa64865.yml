@@ -1,0 +1,13 @@
+id: ocd-person/8ca41c3b-5cbd-4b69-a209-6b573fa64865
+name: Sarah Cole McIntosh
+given_name: Sarah Cole
+family_name: McIntosh
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '36'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

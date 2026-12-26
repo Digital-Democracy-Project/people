@@ -1,0 +1,13 @@
+id: ocd-person/1c5ed7c5-3d15-4f14-81d9-e5220987d69e
+name: Ryan Stanford
+given_name: Ryan
+family_name: Stanford
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '39'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

@@ -1,0 +1,13 @@
+id: ocd-person/85193932-caba-47fa-9fb9-370c606e6f90
+name: Almaria Baker
+given_name: Almaria
+family_name: Baker
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '28'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

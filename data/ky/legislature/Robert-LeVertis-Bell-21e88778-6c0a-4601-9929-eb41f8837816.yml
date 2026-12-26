@@ -1,0 +1,13 @@
+id: ocd-person/21e88778-6c0a-4601-9929-eb41f8837816
+name: Robert LeVertis Bell
+given_name: Robert LeVertis
+family_name: Bell
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '43'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

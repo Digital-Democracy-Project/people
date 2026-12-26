@@ -1,0 +1,13 @@
+id: ocd-person/923857c6-0839-4c6d-886c-46364004f695
+name: Mitra Subedi
+given_name: Mitra
+family_name: Subedi
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '30'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

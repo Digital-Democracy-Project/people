@@ -1,0 +1,13 @@
+id: ocd-person/0ce8a770-b4fe-4e14-aa65-005cf15b8310
+name: Mike Fisher
+given_name: Mike
+family_name: Fisher
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '70'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

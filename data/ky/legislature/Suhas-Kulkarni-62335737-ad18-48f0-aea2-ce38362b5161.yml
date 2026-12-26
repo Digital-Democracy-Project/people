@@ -1,0 +1,13 @@
+id: ocd-person/62335737-ad18-48f0-aea2-ce38362b5161
+name: Suhas Kulkarni
+given_name: Suhas
+family_name: Kulkarni
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '48'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

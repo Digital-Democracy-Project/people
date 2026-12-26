@@ -1,0 +1,13 @@
+id: ocd-person/d06f2505-410e-45ca-a3e8-086b0d1720a2
+name: Jennifer Hardin
+given_name: Jennifer
+family_name: Hardin
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '33'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx
