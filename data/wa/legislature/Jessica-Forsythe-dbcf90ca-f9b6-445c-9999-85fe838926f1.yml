@@ -1,0 +1,13 @@
+id: ocd-person/dbcf90ca-f9b6-445c-9999-85fe838926f1
+name: Jessica Forsythe
+given_name: Jessica
+family_name: Forsythe
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '48'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

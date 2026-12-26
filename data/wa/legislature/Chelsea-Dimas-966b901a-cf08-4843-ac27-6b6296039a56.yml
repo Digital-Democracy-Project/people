@@ -1,0 +1,13 @@
+id: ocd-person/966b901a-cf08-4843-ac27-6b6296039a56
+name: Chelsea Dimas
+given_name: Chelsea
+family_name: Dimas
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '14'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf

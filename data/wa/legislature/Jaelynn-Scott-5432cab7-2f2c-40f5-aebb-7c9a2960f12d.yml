@@ -1,0 +1,13 @@
+id: ocd-person/5432cab7-2f2c-40f5-aebb-7c9a2960f12d
+name: Jaelynn Scott
+given_name: Jaelynn
+family_name: Scott
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '37'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

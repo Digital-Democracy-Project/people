@@ -1,0 +1,13 @@
+id: ocd-person/f2e17694-03f2-4ea5-b493-d8329fdbf88c
+name: Patrick Stickney
+given_name: Patrick
+family_name: Stickney
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '29'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

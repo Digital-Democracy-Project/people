@@ -1,0 +1,13 @@
+id: ocd-person/4da4489a-b94d-41bf-98a9-ef049f44f5c8
+name: Randi L. Knott
+given_name: Randi
+family_name: Knott
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '18'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

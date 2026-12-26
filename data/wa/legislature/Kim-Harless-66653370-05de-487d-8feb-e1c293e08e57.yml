@@ -1,0 +1,13 @@
+id: ocd-person/66653370-05de-487d-8feb-e1c293e08e57
+name: Kim D. Harless
+given_name: Kim
+family_name: Harless
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '49'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

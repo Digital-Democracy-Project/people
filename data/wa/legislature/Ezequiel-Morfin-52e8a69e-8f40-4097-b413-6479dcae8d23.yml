@@ -1,0 +1,13 @@
+id: ocd-person/52e8a69e-8f40-4097-b413-6479dcae8d23
+name: Ezequiel Morfin
+given_name: Ezequiel
+family_name: Morfin
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '14'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
