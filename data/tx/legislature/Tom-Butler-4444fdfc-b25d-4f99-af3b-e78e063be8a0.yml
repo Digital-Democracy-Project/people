@@ -1,0 +1,13 @@
+id: ocd-person/4444fdfc-b25d-4f99-af3b-e78e063be8a0
+name: Tom Butler
+given_name: Tom
+family_name: Butler
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '128'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

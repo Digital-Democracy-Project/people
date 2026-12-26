@@ -1,0 +1,13 @@
+id: ocd-person/6b0087cb-dcea-43a5-9040-5464658e2f80
+name: Ray Callas
+given_name: Ray
+family_name: Callas
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '21'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

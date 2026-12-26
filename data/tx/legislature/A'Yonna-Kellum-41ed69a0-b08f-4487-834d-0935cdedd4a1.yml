@@ -1,0 +1,13 @@
+id: ocd-person/41ed69a0-b08f-4487-834d-0935cdedd4a1
+name: A'Yonna Kellum
+given_name: A'Yonna
+family_name: Kellum
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '150'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

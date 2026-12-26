@@ -1,0 +1,13 @@
+id: ocd-person/449fcd5f-34c3-464d-ad1a-0a37760005fd
+name: Janet Dudding
+given_name: Janet
+family_name: Dudding
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '14'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

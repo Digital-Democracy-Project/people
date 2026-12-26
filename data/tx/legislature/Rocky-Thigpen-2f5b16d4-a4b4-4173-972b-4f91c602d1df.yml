@@ -1,0 +1,13 @@
+id: ocd-person/2f5b16d4-a4b4-4173-972b-4f91c602d1df
+name: Rocky Thigpen
+given_name: Rocky
+family_name: Thigpen
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '9'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

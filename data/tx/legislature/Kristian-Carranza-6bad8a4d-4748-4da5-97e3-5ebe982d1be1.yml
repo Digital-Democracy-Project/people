@@ -1,0 +1,13 @@
+id: ocd-person/6bad8a4d-4748-4da5-97e3-5ebe982d1be1
+name: Kristian Carranza
+given_name: Kristian
+family_name: Carranza
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '118'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

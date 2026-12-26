@@ -1,0 +1,13 @@
+id: ocd-person/7bfbb79c-24f3-4a60-ab6d-4c821031f8ff
+name: Adrian Reyna
+given_name: Adrian
+family_name: Reyna
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '125'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

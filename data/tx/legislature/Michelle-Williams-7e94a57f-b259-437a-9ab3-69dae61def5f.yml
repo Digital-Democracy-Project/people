@@ -1,0 +1,13 @@
+id: ocd-person/7e94a57f-b259-437a-9ab3-69dae61def5f
+name: Michelle Williams
+given_name: Michelle
+family_name: Williams
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '127'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html

@@ -1,0 +1,13 @@
+id: ocd-person/aa7e588b-24b4-4aa5-be72-aaed129b4b44
+name: Zack Dunn
+given_name: Zack
+family_name: Dunn
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:tx/government
+  district: '121'
+sources:
+- url: https://electionresults.sos.state.tx.us/results.html
