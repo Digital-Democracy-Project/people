@@ -1,0 +1,13 @@
+id: ocd-person/f3e8a55e-2732-4158-b396-b1b22ffcc1d2
+name: Brooks Benson
+given_name: Brooks
+family_name: Benson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '11'
+sources:
+- url: https://electionresults.utah.gov/results/public/Utah/elections/General11032026
