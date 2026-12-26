@@ -1,0 +1,15 @@
+id: ocd-person/f367e417-e869-47d5-ac0f-17d78d536155
+name: Miranda Lopez
+given_name: Miranda
+family_name: Lopez
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '21'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
