@@ -9,6 +9,10 @@ image: https://sdlegislature.gov/inc/img/Legislators/CAMMACK_2017.jpg
 party:
 - name: Republican
 roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '29'
 - start_date: 2023-01-10
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:sd/government

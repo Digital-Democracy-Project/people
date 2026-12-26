@@ -1,0 +1,16 @@
+id: ocd-person/0303c20c-4de2-4782-a3ec-dd9d90d30dac
+name: William Meirose
+given_name: William
+family_name: Meirose
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '29'
+other_names:
+- name: William J. Meirose
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)
