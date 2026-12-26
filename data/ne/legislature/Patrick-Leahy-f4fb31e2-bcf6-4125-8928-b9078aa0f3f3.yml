@@ -1,0 +1,14 @@
+id: ocd-person/f4fb31e2-bcf6-4125-8928-b9078aa0f3f3
+name: Patrick Leahy
+given_name: Patrick
+family_name: Leahy
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '6'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 6
