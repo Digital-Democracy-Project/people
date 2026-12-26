@@ -1,0 +1,13 @@
+id: ocd-person/bb77ee81-f871-4a43-9490-010f6581fd30
+name: Chad Stephens
+given_name: Chad
+family_name: Stephens
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '19'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

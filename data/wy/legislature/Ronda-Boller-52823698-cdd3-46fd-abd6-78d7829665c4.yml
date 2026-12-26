@@ -1,0 +1,13 @@
+id: ocd-person/52823698-cdd3-46fd-abd6-78d7829665c4
+name: Ronda Boller
+given_name: Ronda
+family_name: Boller
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '52'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

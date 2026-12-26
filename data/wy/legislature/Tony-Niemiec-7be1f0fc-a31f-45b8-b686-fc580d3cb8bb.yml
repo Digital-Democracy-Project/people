@@ -13,6 +13,10 @@ roles:
   jurisdiction: ocd-jurisdiction/country:us/state:wy/government
   district: '60'
   end_date: 2025-01-07
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '60'
 offices: []
 links:
 - url: https://wyoleg.gov/Legislators/2021/R/2115

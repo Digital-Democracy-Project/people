@@ -1,0 +1,13 @@
+id: ocd-person/21cf75ba-92fb-49d2-8066-683a80a4480d
+name: Joe Speckner
+given_name: Joe
+family_name: Speckner
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '5'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

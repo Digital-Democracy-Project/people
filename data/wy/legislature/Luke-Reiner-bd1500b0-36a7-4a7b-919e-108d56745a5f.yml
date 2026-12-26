@@ -1,0 +1,13 @@
+id: ocd-person/bd1500b0-36a7-4a7b-919e-108d56745a5f
+name: Luke Reiner
+given_name: Luke
+family_name: Reiner
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '8'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf
