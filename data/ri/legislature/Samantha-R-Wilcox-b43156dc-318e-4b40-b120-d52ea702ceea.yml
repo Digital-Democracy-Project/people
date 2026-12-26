@@ -1,0 +1,14 @@
+id: ocd-person/b43156dc-318e-4b40-b120-d52ea702ceea
+name: Samantha R. Wilcox
+given_name: Samantha
+family_name: Wilcox
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '34'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04

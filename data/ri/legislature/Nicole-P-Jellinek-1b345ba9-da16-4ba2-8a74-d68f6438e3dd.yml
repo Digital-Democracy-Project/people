@@ -1,0 +1,14 @@
+id: ocd-person/1b345ba9-da16-4ba2-8a74-d68f6438e3dd
+name: Nicole P. Jellinek
+given_name: Nicole
+family_name: Jellinek
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-05'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '67'
+sources:
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04
