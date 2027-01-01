@@ -1,0 +1,14 @@
+id: ocd-person/0f594de6-caef-4b62-9e20-b889b52cfd09
+name: Daniel Kjos
+given_name: Daniel
+family_name: Kjos
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '1'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

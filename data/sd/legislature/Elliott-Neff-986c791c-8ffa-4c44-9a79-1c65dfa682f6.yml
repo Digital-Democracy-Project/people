@@ -1,0 +1,14 @@
+id: ocd-person/986c791c-8ffa-4c44-9a79-1c65dfa682f6
+name: Elliott Neff
+given_name: Elliott
+family_name: Neff
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '6'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

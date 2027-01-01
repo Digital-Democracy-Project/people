@@ -1,0 +1,49 @@
+id: ocd-person/5d7e12d0-3fe0-41ef-a32e-43767d99b97b
+name: David Johnson
+given_name: David
+family_name: Johnson
+gender: Male
+email: David.Johnson@sdlegislature.gov
+image: https://sdlegislature.gov/inc/img/Legislators/Johnson_2017.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '33'
+- start_date: 2017-01-10
+  end_date: '2020-12-31'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '33'
+- start_date: 2021-01-12
+  end_date: 2025-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '33'
+links:
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1548&Session=2018s
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1438&Session=2019
+- url: https://sdlegislature.gov/Legislators/Profile/1808/Detail
+- url: https://sdlegislature.gov/Legislators/Profile/4378/Detail
+other_names:
+- name: D. Johnson
+- name: D.L. Johnson
+- name: David L. Johnson
+- name: Johnson, D.
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: SDL000298
+- scheme: openstates
+  identifier: ocd-person/19b6f18f-5afe-411f-a791-ed81213eafd0
+sources:
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1548&Session=2018s
+- url: https://sdlegislature.gov/Legislators/Legislators/MemberDetail.aspx?Member=1438&Session=2019
+- url: https://ballotpedia.org/David_Johnson_(South_Dakota)
+- url: https://en.wikipedia.org/wiki/David_Johnson_(South_Dakota_politician)
+- url: https://justfacts.votesmart.org/candidate/biography/151931/david-johnson
+- url: https://sdlegislature.gov/Legislators/Profile/1808/Detail
+- url: https://sdlegislature.gov/Legislators/Profile/4378/Detail
+extras:
+  occupation: Tree Nurseryman, Arborist, Commercial Pilot

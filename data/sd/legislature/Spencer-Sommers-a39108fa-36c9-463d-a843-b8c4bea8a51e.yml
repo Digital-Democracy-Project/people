@@ -1,0 +1,14 @@
+id: ocd-person/a39108fa-36c9-463d-a843-b8c4bea8a51e
+name: Spencer Sommers
+given_name: Spencer
+family_name: Sommers
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '3'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

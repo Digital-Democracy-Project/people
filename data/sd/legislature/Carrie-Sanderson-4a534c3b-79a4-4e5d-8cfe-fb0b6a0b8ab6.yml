@@ -1,0 +1,14 @@
+id: ocd-person/4a534c3b-79a4-4e5d-8cfe-fb0b6a0b8ab6
+name: Carrie Sanderson
+given_name: Carrie
+family_name: Sanderson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '25'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

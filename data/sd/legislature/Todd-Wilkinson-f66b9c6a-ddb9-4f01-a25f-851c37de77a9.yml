@@ -1,0 +1,14 @@
+id: ocd-person/f66b9c6a-ddb9-4f01-a25f-851c37de77a9
+name: Todd Wilkinson
+given_name: Todd
+family_name: Wilkinson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '8'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

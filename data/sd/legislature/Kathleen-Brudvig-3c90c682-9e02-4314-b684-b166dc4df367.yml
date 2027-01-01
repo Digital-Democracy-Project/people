@@ -1,0 +1,14 @@
+id: ocd-person/3c90c682-9e02-4314-b684-b166dc4df367
+name: Kathleen Brudvig
+given_name: Kathleen
+family_name: Brudvig
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '10'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

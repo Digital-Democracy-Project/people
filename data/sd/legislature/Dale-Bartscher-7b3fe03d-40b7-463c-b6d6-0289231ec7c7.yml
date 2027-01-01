@@ -1,0 +1,14 @@
+id: ocd-person/7b3fe03d-40b7-463c-b6d6-0289231ec7c7
+name: Dale Bartscher
+given_name: Dale
+family_name: Bartscher
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '35'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

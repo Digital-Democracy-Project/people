@@ -1,0 +1,14 @@
+id: ocd-person/ab996801-8b64-4572-ab70-367cebd2b44a
+name: Terry Sabers
+given_name: Terry
+family_name: Sabers
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '20'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)

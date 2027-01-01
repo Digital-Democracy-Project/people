@@ -1,0 +1,14 @@
+id: ocd-person/66069a8b-26c1-4803-b1f4-da9ec98262c5
+name: Megan Tschetter
+given_name: Megan
+family_name: Tschetter
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-12
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:sd/government
+  district: '9'
+sources:
+- url: https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST
+  note: South Dakota Secretary of State 2026 general election Legislative Races (labelled unofficial, read 2026-12-04)
