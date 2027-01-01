@@ -1,0 +1,13 @@
+id: ocd-person/b1101f64-c41c-4135-a3a1-6735a7e1a75a
+name: Christopher Dresang
+given_name: Christopher
+family_name: Dresang
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '35'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

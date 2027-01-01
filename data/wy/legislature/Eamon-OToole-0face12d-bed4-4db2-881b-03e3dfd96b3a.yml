@@ -1,0 +1,13 @@
+id: ocd-person/0face12d-bed4-4db2-881b-03e3dfd96b3a
+name: Eamon O.'Toole
+given_name: Eamon
+family_name: O'Toole
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '47'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

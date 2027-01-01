@@ -1,0 +1,13 @@
+id: ocd-person/6673a2f9-998c-44c4-b8f5-558c32ce3190
+name: Elizabeth Bingham
+given_name: Elizabeth
+family_name: Bingham
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '17'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

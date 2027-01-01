@@ -1,0 +1,13 @@
+id: ocd-person/5636742b-1ec3-4838-946b-999419e3f72a
+name: Carl Manning
+given_name: Carl
+family_name: Manning
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '55'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

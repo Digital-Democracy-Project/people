@@ -1,0 +1,13 @@
+id: ocd-person/2837bb2b-286c-4f71-9c69-76b69e06594a
+name: Quin Blair
+given_name: Quin
+family_name: Blair
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '24'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

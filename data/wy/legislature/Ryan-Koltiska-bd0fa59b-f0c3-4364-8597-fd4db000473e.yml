@@ -1,0 +1,13 @@
+id: ocd-person/bd0fa59b-f0c3-4364-8597-fd4db000473e
+name: Ryan Koltiska
+given_name: Ryan
+family_name: Koltiska
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '30'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

@@ -1,0 +1,13 @@
+id: ocd-person/fe84150c-9294-4c85-883b-703f0e73522b
+name: Cam Wright
+given_name: Cam
+family_name: Wright
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '46'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

@@ -1,0 +1,13 @@
+id: ocd-person/dd445355-c918-4a8b-a02d-258fbf499c3f
+name: John Wetzel
+given_name: John
+family_name: Wetzel
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '25'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

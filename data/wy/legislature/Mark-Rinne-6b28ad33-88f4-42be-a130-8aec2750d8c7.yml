@@ -1,0 +1,13 @@
+id: ocd-person/6b28ad33-88f4-42be-a130-8aec2750d8c7
+name: Mark Rinne
+given_name: Mark
+family_name: Rinne
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '7'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf

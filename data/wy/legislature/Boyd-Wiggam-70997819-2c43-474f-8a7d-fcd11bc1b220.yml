@@ -1,0 +1,13 @@
+id: ocd-person/70997819-2c43-474f-8a7d-fcd11bc1b220
+name: Boyd O. Wiggam
+given_name: Boyd
+family_name: Wiggam
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '9'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

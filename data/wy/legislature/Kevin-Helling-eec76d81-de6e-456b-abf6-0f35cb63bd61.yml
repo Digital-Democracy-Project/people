@@ -1,0 +1,13 @@
+id: ocd-person/eec76d81-de6e-456b-abf6-0f35cb63bd61
+name: Kevin Helling
+given_name: Kevin
+family_name: Helling
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '27'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Senate_Candidates_Summary.pdf

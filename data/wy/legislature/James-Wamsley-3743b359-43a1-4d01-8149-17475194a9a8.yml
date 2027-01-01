@@ -1,0 +1,13 @@
+id: ocd-person/3743b359-43a1-4d01-8149-17475194a9a8
+name: James Wamsley
+given_name: James
+family_name: Wamsley
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '48'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf

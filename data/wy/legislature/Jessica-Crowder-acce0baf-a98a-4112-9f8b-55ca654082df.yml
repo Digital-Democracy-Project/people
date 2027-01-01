@@ -1,0 +1,13 @@
+id: ocd-person/acce0baf-a98a-4112-9f8b-55ca654082df
+name: Jessica Crowder
+given_name: Jessica
+family_name: Crowder
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-04
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wy/government
+  district: '43'
+sources:
+- url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_House_Candidates_Summary.pdf
