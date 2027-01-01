@@ -1,0 +1,19 @@
+id: ocd-person/ec8cf964-a2e2-4f81-9aa4-db044d3cfd36
+name: Stephanie Hollist
+given_name: Stephanie
+family_name: Hollist
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '7'
+other_names:
+- name: Hollist, S.
+- name: Hollist, Stephanie
+- name: S. Hollist
+- name: Stephanie Hollist
+sources:
+- url: https://le.utah.gov/~2027/bills/static/SB0035.html
+- url: https://www.multistate.us/elections/results/utah-2026

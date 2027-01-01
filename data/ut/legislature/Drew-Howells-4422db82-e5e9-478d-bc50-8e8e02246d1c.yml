@@ -1,0 +1,18 @@
+id: ocd-person/4422db82-e5e9-478d-bc50-8e8e02246d1c
+name: Drew Howells
+given_name: Drew
+family_name: Howells
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '39'
+other_names:
+- name: D. Howells
+- name: Howells, D.
+- name: Howells, Drew
+sources:
+- url: https://le.utah.gov/~2027/bills/static/HB0108.html
+- url: https://www.multistate.us/elections/results/utah-2026

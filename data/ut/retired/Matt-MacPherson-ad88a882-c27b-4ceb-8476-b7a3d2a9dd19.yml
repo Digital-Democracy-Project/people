@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:ut/government
   district: '26'
+  end_date: 2026-12-31
 offices:
 - classification: capitol
   address: P.O. Box 145030 350 N. State St., Suite 350, Salt Lake City, UT 84114
