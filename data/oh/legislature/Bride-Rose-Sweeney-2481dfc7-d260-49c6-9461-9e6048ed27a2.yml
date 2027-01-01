@@ -10,6 +10,7 @@ party:
 - name: Democratic
 roles:
 - start_date: 2023-01-01
+  end_date: 2026-12-31
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '16'
@@ -18,6 +19,10 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:oh/government
   district: '14'
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '23'
 offices:
 - classification: capitol
   address: 77 S. High St. 10th Floor, Columbus, OH 43215
@@ -42,3 +47,5 @@ sources:
   note: member list page
 - url: https://www.ohiohouse.gov/members/bride-rose-sweeney
 - url: https://www.ohiohouse.gov/members/member-directory
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column AD (upper district 23), as printed: Bride Rose Sweeney (D)'

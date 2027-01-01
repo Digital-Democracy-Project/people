@@ -1,0 +1,47 @@
+id: ocd-person/82dd3548-078a-41a8-8c5b-6c652d88d0d2
+name: Haraz Ghanbari
+given_name: Haraz
+family_name: Ghanbari
+gender: Male
+email: rep75@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/haraz-n-ghanbari/headshots/thumbnails/medium/haraz-n-ghanbari-november-2023-headshot_medium.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2023-01-01
+  end_date: 2026-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '75'
+- start_date: 2019-03-27
+  end_date: 2023-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '3'
+offices:
+- classification: capitol
+  address: 77 S. High St. 13th Floor, Columbus, OH 43215
+  voice: 614-466-8104
+links:
+- url: https://ohiohouse.gov/haraz-n-ghanbari
+- url: https://www.ohiohouse.gov/haraz-n-ghanbari
+- url: https://www.ohiohouse.gov/members/haraz-n-ghanbari
+other_names:
+- name: Ghanbari, H.
+- name: H. Ghanbari
+- name: H.N. Ghanbari
+- name: Haraz Ghanbari
+- name: Haraz N. Ghanbari
+sources:
+- url: https://ballotpedia.org/Haraz_Ghanbari
+- url: https://en.wikipedia.org/wiki/Haraz_Ghanbari
+- url: https://justfacts.votesmart.org/candidate/biography/186374/haraz-ghanbari
+- url: https://ohiohouse.gov/haraz-n-ghanbari
+- url: https://ohiohouse.gov/members/haraz-n-ghanbari
+  note: member details page
+- url: https://www.legislature.ohio.gov/legislators/house-directory
+  note: member list page
+- url: https://www.linkedin.com/in/haraznghanbari
+- url: https://www.ohiohouse.gov/members/haraz-n-ghanbari
+- url: https://www.ohiohouse.gov/members/haraz-n-ghanbari/biography
+- url: https://www.ohiohouse.gov/members/member-directory

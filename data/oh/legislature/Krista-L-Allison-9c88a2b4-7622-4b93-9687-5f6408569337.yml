@@ -1,0 +1,15 @@
+id: ocd-person/9c88a2b4-7622-4b93-9687-5f6408569337
+name: Krista L Allison
+given_name: Krista
+family_name: Allison
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '49'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column EI (lower district 49), as printed: Krista L Allison (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

@@ -1,0 +1,15 @@
+id: ocd-person/dab48e26-cb87-486a-8adf-225d48b0d214
+name: Eugene Miller
+given_name: Eugene
+family_name: Miller
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '20'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column CC (lower district 20), as printed: Eugene Miller (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

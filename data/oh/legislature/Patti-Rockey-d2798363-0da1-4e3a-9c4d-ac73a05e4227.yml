@@ -1,0 +1,15 @@
+id: ocd-person/d2798363-0da1-4e3a-9c4d-ac73a05e4227
+name: Patti Rockey
+given_name: Patti
+family_name: Rockey
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '81'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column GY (lower district 81), as printed: Patti Rockey (R)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

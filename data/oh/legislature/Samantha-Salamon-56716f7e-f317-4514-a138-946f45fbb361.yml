@@ -1,0 +1,15 @@
+id: ocd-person/56716f7e-f317-4514-a138-946f45fbb361
+name: Samantha Salamon
+given_name: Samantha
+family_name: Salamon
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '35'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column DC (lower district 35), as printed: Samantha Salamon (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

@@ -1,0 +1,15 @@
+id: ocd-person/40dee14f-9562-4b3c-aa19-4b7ec23bb5fd
+name: Mike Baker
+given_name: Mike
+family_name: Baker
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '52'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column EO (lower district 52), as printed: Mike Baker (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

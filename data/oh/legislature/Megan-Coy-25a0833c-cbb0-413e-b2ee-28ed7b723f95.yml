@@ -1,0 +1,15 @@
+id: ocd-person/25a0833c-cbb0-413e-b2ee-28ed7b723f95
+name: Megan Coy
+given_name: Megan
+family_name: Coy
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '17'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column BW (lower district 17), as printed: Megan Coy (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

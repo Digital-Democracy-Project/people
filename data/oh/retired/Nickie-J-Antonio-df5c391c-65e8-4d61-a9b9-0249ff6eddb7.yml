@@ -1,0 +1,51 @@
+id: ocd-person/df5c391c-65e8-4d61-a9b9-0249ff6eddb7
+name: Nickie Antonio
+given_name: Nickie
+family_name: Antonio
+birth_date: 1955-06-02
+gender: Female
+email: sd23@ohiosenate.gov
+image: https://www.legislature.ohio.gov/assets/people/nickie-j-antonio/headshots/thumbnails/medium/nickie-j-antonio-may-2023-headshot_medium.jpg
+party:
+- name: Democratic
+roles:
+- start_date: 2019-01-01
+  end_date: 2026-12-31
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '23'
+- end_date: 2018-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '13'
+offices:
+- classification: capitol
+  address: Room SH-303, Statehouse, 1 Capitol Square Third Floor, Columbus, OH 43215
+  voice: 614-466-5123
+links:
+- url: https://www.ohiosenate.gov/members/nickie-j-antonio
+- url: https://www.ohiosenate.gov/senators/antonio
+other_names:
+- name: Antonio, N.
+- name: N. Antonio
+- name: N.J. Antonio
+- name: Nickie Antonio
+- name: Nickie J. Antonio
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: OHL000046
+- scheme: legacy_openstates
+  identifier: OHL000146
+- scheme: legacy_openstates
+  identifier: OHL000182
+sources:
+- url: https://ballotpedia.org/Nickie_Antonio
+- url: https://en.wikipedia.org/wiki/Nickie_Antonio
+- url: https://justfacts.votesmart.org/candidate/76941/nickie-antonio
+- url: https://ohiosenate.gov/members/nickie-j-antonio
+  note: member details page
+- url: https://www.legislature.ohio.gov/legislators/senate-directory
+  note: member list page
+- url: https://www.linkedin.com/in/nickieantonio
+- url: https://www.ohiosenate.gov/members/nickie-j-antonio
+- url: https://www.ohiosenate.gov/senators
