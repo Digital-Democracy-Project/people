@@ -1,0 +1,14 @@
+id: ocd-person/5810e1d9-bb87-4492-b051-d8517d83f07e
+name: Bob Stevenson
+given_name: Bob
+family_name: Stevenson
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '16'
+sources:
+- url: https://electionresults.utah.gov/results/public/Utah/elections/General11032026
+- url: https://www.ksl.com/article/51633548/davis-county-gop-wont-fill-former-rep-trevor-lees-seat-before-the-general-election
