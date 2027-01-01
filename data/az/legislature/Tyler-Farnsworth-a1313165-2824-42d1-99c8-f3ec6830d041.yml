@@ -1,0 +1,17 @@
+id: ocd-person/a1313165-2824-42d1-99c8-f3ec6830d041
+name: Tyler Farnsworth
+given_name: Tyler
+family_name: Farnsworth
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '14'
+other_names:
+- name: Tyler Andrew Farnsworth
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03

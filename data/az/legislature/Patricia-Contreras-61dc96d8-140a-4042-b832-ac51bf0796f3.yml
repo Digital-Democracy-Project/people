@@ -16,7 +16,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:az/government
   district: '12'
-  end_date: 2027-01-11
+  end_date: '2027-01-10'
 offices:
 - classification: capitol
   address: Room 126, 1700 W. Washington St., Phoenix, AZ 85007

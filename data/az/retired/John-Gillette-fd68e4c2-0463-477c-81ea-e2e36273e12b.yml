@@ -1,0 +1,31 @@
+id: ocd-person/fd68e4c2-0463-477c-81ea-e2e36273e12b
+name: John Gillette
+given_name: John
+family_name: Gillette
+gender: Male
+email: jgillette@azleg.gov
+image: https://bloximages.chicago2.vip.townnews.com/havasunews.com/content/tncms/assets/v3/editorial/6/1b/61ba5bf8-e969-11e5-953b-3ba1ad504638/56e5e78dbc277.image.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2023-01-09
+  end_date: '2027-01-10'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '30'
+links:
+- url: https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2161
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2306
+- url: https://www.azleg.gov/House/House-member/?legislature=56&session=127&legislator=2161
+- url: https://www.azleg.gov/House/House-member/?legislature=56&session=128&legislator=2161
+other_names:
+- name: Gillette, J.
+- name: J. Gillette
+sources:
+- url: https://ballotpedia.org/John_Gillette
+- url: https://en.wikipedia.org/wiki/John_Gillette
+- url: https://justfacts.votesmart.org/candidate/biography/205641/john-gillette
+- url: https://www.azleg.gov/house-member/?legislature=56&session=127&legislator=2161
+- url: https://www.azleg.gov/house-member/?legislature=57&session=129&legislator=2306
+- url: https://www.azleg.gov/memberroster/?body=H
+- url: https://www.linkedin.com/in/john-gillette-2b7314237

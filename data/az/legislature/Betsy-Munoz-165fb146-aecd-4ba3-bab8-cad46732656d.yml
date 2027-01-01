@@ -1,0 +1,15 @@
+id: ocd-person/165fb146-aecd-4ba3-bab8-cad46732656d
+name: Betsy Munoz
+given_name: Betsy
+family_name: Munoz
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:az/government
+  district: '22'
+sources:
+- url: https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection
+  note: Arizona Secretary of State, 2026 general election official results (banner
+    OFFICIAL RESULTS, updated 2026-11-23); read by the lead session in a browser 2026-12-03
