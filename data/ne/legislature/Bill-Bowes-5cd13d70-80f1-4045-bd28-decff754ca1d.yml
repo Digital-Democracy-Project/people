@@ -1,0 +1,14 @@
+id: ocd-person/5cd13d70-80f1-4045-bd28-decff754ca1d
+name: Bill Bowes
+given_name: Bill
+family_name: Bowes
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '14'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 14

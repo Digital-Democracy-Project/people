@@ -1,0 +1,14 @@
+id: ocd-person/2f41d252-613f-4659-a21b-44c0e8a2ed5e
+name: Dawson Brunswick
+given_name: Dawson
+family_name: Brunswick
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '22'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 22

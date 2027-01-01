@@ -1,0 +1,14 @@
+id: ocd-person/8ef61d1b-cec0-44dd-840a-0fa6c4b5fc88
+name: Christy Knorr
+given_name: Christy
+family_name: Knorr
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '12'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 12

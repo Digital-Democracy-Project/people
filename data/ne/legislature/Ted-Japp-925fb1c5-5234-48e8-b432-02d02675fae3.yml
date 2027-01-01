@@ -1,0 +1,14 @@
+id: ocd-person/925fb1c5-5234-48e8-b432-02d02675fae3
+name: Ted Japp
+given_name: Ted
+family_name: Japp
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '16'
+sources:
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 16

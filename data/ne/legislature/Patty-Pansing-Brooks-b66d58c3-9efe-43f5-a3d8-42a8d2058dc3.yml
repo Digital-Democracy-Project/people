@@ -7,6 +7,10 @@ image: http://www.nebraskalegislature.gov/media/images/blogs/dist28.jpg
 party:
 - name: Nonpartisan
 roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '28'
 - end_date: '2023-01-04'
   type: legislature
   jurisdiction: ocd-jurisdiction/country:us/state:ne/government
@@ -19,3 +23,5 @@ other_identifiers:
 sources:
 - url: http://news.legislature.ne.gov/dist28
 - url: http://news.legislature.ne.gov/dist28/
+- url: http://electionresults.nebraska.gov/resultsSW.aspx?type=LD&map=DIST
+  note: Nebraska Secretary of State, official results of the 2026-11-03 general election, Legislative District 28
