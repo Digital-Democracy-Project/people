@@ -1,0 +1,21 @@
+id: ocd-person/31fc7ec8-c447-4b19-a4bf-75eb52069ed0
+name: Shawn Stevens
+given_name: Shawn
+family_name: Stevens
+image: https://www.legislature.ohio.gov/Assets/HouseMembers/Headshots/Medium/2969.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2022-03-09
+  end_date: '2023-01-01'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '68'
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '61'
+sources:
+- url: http://ohiohouse.gov/shawn-stevens
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column FJ (lower district 61), as printed: Shawn Stevens (R)'

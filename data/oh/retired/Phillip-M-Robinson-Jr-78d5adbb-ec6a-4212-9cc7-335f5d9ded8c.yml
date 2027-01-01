@@ -1,0 +1,46 @@
+id: ocd-person/78d5adbb-ec6a-4212-9cc7-335f5d9ded8c
+name: Phil Robinson
+given_name: Phil
+family_name: Robinson
+birth_date: 1980-12-28
+gender: Male
+email: rep19@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/phillip-m-robinson-jr/headshots/thumbnails/medium/phillip-m-robinson-jr-january-2019-headshot_medium.jpg
+party:
+- name: Democratic
+roles:
+- start_date: 2023-01-01
+  end_date: 2026-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '19'
+- start_date: 2019-01-01
+  end_date: 2023-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '6'
+offices:
+- classification: capitol
+  address: 77 S. High St. 14th Floor, Columbus, OH 43215
+  voice: 614-644-6041
+links:
+- url: https://ohiohouse.gov/phillip-m-robinson-jr
+- url: https://www.ohiohouse.gov/members/phillip-m-robinson-jr
+- url: https://www.ohiohouse.gov/phillip-m-robinson-jr
+other_names:
+- name: P. Robinson
+- name: P.M. Robinson
+- name: Phillip M. Robinson, Jr.
+- name: Phillip Robinson
+- name: Robinson, P.
+sources:
+- url: https://ballotpedia.org/Phil_Robinson
+- url: https://en.wikipedia.org/wiki/Phil_Robinson_(politician)
+- url: https://ohiohouse.gov/members/phillip-m-robinson-jr
+  note: member details page
+- url: https://ohiohouse.gov/phillip-m-robinson-jr
+- url: https://www.legislature.ohio.gov/legislators/house-directory
+  note: member list page
+- url: https://www.linkedin.com/in/phillip-m-robinson-jr-698b274
+- url: https://www.ohiohouse.gov/members/member-directory
+- url: https://www.ohiohouse.gov/members/phillip-m-robinson-jr

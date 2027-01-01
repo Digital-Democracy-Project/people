@@ -1,0 +1,30 @@
+id: ocd-person/5fcf6544-b529-4441-afc8-ba245faf6fbb
+name: Matt Lundy
+given_name: Matt
+family_name: Lundy
+party:
+- name: Democratic
+roles:
+- start_date: '2013-01-01'
+  end_date: '2014-12-31'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '55'
+- start_date: '2011-01-01'
+  end_date: '2012-12-31'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '57'
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '53'
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: OHL000090
+- scheme: legacy_openstates
+  identifier: OHL000224
+sources:
+- url: http://www.ohiohouse.gov/members/member-directory
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column ER (lower district 53), as printed: Matt Lundy (D)'

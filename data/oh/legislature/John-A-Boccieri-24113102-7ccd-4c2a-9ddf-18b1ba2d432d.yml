@@ -1,0 +1,26 @@
+id: ocd-person/24113102-7ccd-4c2a-9ddf-18b1ba2d432d
+name: John A. Boccieri
+given_name: John A.
+family_name: Boccieri
+biography: |
+  "John Boccieri is a veteran, former U.S. congressman and state senator,\
+  \ who currently represents Ohio\u2019s 59th House district in the state legislature,\
+  \ covering most of Mahoning County."
+party:
+- name: Democratic
+roles:
+- end_date: '2018-12-31'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '59'
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '58'
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: OHL000344
+sources:
+- url: http://www.ohiohouse.gov/members/member-directory
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column FC (lower district 58), as printed: John A Boccieri (D)'

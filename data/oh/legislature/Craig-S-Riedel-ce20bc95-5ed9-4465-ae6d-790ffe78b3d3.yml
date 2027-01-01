@@ -1,0 +1,31 @@
+id: ocd-person/ce20bc95-5ed9-4465-ae6d-790ffe78b3d3
+name: Craig S. Riedel
+given_name: Craig
+family_name: Riedel
+email: rep82@ohiohouse.gov
+biography: |
+  "Representative Craig S. Riedel is currently serving his second term as\
+  \ state representative to the 82nd\_Ohio House District, which includes Defiance,\
+  \ Paulding and Van Wert counties, as well as part of Auglaize County."
+image: https://www.legislature.ohio.gov/Assets/HouseMembers/Headshots/Medium/2859.jpg
+party:
+- name: Republican
+roles:
+- end_date: '2023-01-01'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '82'
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '1'
+other_names:
+- name: Craig Riedel
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: OHL000322
+sources:
+- url: http://www.ohiohouse.gov/members/member-directory
+- url: http://ohiohouse.gov/craig-s-riedel
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column G (upper district 1), as printed: Craig S. Riedel (R)'

@@ -1,0 +1,36 @@
+id: ocd-person/ba95511f-3692-426c-bf85-c41ff737eeec
+name: Jim Thomas
+given_name: Jim
+family_name: Thomas
+birth_date: 1974-09-24
+gender: Male
+email: rep49@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/jim-thomas/headshots/thumbnails/medium/jim-thomas-november-2023-headshot_medium.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2023-01-01
+  end_date: 2026-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '49'
+offices:
+- classification: capitol
+  address: 77 S. High St. 11th Floor, Columbus, OH 43215
+  voice: 614-466-8030
+links:
+- url: https://www.ohiohouse.gov/members/jim-thomas
+other_names:
+- name: J. Thomas
+- name: J.J. Thomas
+- name: Jim Thomas, J.
+- name: Thomas, J.
+sources:
+- url: https://ballotpedia.org/Jim_Thomas
+- url: https://en.wikipedia.org/wiki/Jim_Thomas_(tennis)
+- url: https://justfacts.votesmart.org/candidate/biography/209777/jim-thomas
+- url: https://ohiohouse.gov/members/jim-thomas
+  note: member details page
+- url: https://www.legislature.ohio.gov/legislators/house-directory
+  note: member list page
+- url: https://www.ohiohouse.gov/members/jim-thomas

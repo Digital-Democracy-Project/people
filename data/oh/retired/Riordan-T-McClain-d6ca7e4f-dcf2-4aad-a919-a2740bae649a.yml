@@ -1,0 +1,43 @@
+id: ocd-person/d6ca7e4f-dcf2-4aad-a919-a2740bae649a
+name: Riordan McClain
+given_name: Riordan
+family_name: McClain
+birth_date: 1983-10-19
+gender: Male
+email: rep87@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/riordan-t-mcclain/headshots/thumbnails/medium/riordan-t-mcclain-january-2021-headshot_medium.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2018-01-17
+  end_date: 2026-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '87'
+offices:
+- classification: capitol
+  address: 77 S. High St. 14th Floor, Columbus, OH 43215
+  voice: 614-644-6265
+links:
+- url: https://ohiohouse.gov/members/riordan-t-mcclain
+- url: https://ohiohouse.gov/riordan-t-mcclain
+- url: https://www.ohiohouse.gov/riordan-t-mcclain
+other_names:
+- name: McClain, R.
+- name: R. McClain
+- name: R.T. McClain
+- name: Riordan McClain
+- name: Riordan T. McClain
+other_identifiers:
+- scheme: legacy_openstates
+  identifier: OHL000382
+sources:
+- url: https://ballotpedia.org/Riordan_McClain
+- url: https://en.wikipedia.org/wiki/Riordan_McClain
+- url: https://ohiohouse.gov/members/riordan-t-mcclain
+  note: member details page
+- url: https://ohiohouse.gov/riordan-t-mcclain
+- url: https://www.legislature.ohio.gov/legislators/house-directory
+  note: member list page
+- url: https://www.linkedin.com/in/riordan-mcclain-5a12a163
+- url: https://www.ohiohouse.gov/members/member-directory

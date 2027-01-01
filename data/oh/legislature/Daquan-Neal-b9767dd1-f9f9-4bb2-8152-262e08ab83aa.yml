@@ -1,0 +1,15 @@
+id: ocd-person/b9767dd1-f9f9-4bb2-8152-262e08ab83aa
+name: Daquan Neal
+given_name: Daquan
+family_name: Neal
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '39'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column DL (lower district 39), as printed: Daquan Neal (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

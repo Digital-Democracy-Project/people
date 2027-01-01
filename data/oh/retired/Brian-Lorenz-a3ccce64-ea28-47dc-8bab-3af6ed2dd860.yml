@@ -1,0 +1,34 @@
+id: ocd-person/a3ccce64-ea28-47dc-8bab-3af6ed2dd860
+name: Brian Lorenz
+given_name: Brian
+family_name: Lorenz
+birth_date: 1973-01-26
+gender: Male
+email: rep60@ohiohouse.gov
+image: https://www.legislature.ohio.gov/assets/people/brian-lorenz/headshots/thumbnails/medium/brian-lorenz-november-2023-headshot_medium.jpg
+party:
+- name: Republican
+roles:
+- start_date: 2023-05-10
+  end_date: 2026-12-31
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '60'
+offices:
+- classification: capitol
+  address: 77 S. High St. 11th Floor, Columbus, OH 43215
+  voice: 614-644-6711
+links:
+- url: https://ohiohouse.gov/members/brian-lorenz
+other_names:
+- name: B. Lorenz
+- name: Lorenz, B.
+sources:
+- url: https://ballotpedia.org/Brian_Lorenz
+- url: https://brianlorenzohio.com
+- url: https://en.wikipedia.org/wiki/Brian_Lorenz
+- url: https://ohiohouse.gov/members/brian-lorenz
+  note: member details page
+- url: https://www.legislature.ohio.gov/legislators/house-directory
+  note: member list page
+- url: https://www.linkedin.com/in/brianlorenz79

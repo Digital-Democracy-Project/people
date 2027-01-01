@@ -1,0 +1,15 @@
+id: ocd-person/4529547d-3f0c-4189-a4f2-1ca38cafcc41
+name: Scott DiMauro
+given_name: Scott
+family_name: DiMauro
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '16'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column BU (lower district 16), as printed: Scott DiMauro (D)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/

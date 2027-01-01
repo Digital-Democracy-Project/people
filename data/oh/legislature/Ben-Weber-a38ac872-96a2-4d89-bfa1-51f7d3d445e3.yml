@@ -1,0 +1,15 @@
+id: ocd-person/a38ac872-96a2-4d89-bfa1-51f7d3d445e3
+name: Ben Weber
+given_name: Ben
+family_name: Weber
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:oh/government
+  district: '86'
+sources:
+- url: https://publicfiles.ohiosos.gov/election-results/past-elections/2026/General%20Election%3A%20November%203%2C%202026/group1/statewide-races-summary.xlsx
+  note: 'Ohio Secretary of State, November 3, 2026 General Official Canvass, sheet General Assembly, column HK (lower district 86), as printed: Ben Weber (R)'
+- url: https://www.ohiosos.gov/elections/election-results-and-data/2026-official-elections-results/
