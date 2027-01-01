@@ -1,0 +1,13 @@
+id: ocd-person/16142ff6-49cf-4c75-8f68-09dff2a6b20b
+name: Daniel Konstantopoulos
+given_name: Daniel
+family_name: Konstantopoulos
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '73'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

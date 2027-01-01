@@ -1,0 +1,13 @@
+id: ocd-person/59528a0d-677d-4e15-b0a4-f3beb7adf757
+name: Tim Hall
+given_name: Tim
+family_name: Hall
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '31'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

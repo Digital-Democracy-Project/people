@@ -1,0 +1,13 @@
+id: ocd-person/50d13802-d742-4c65-be65-7b041f32ab6c
+name: Wes Pate
+given_name: Wes
+family_name: Pate
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '14'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

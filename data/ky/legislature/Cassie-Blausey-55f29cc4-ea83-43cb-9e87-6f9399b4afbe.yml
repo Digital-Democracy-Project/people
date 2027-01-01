@@ -1,0 +1,13 @@
+id: ocd-person/55f29cc4-ea83-43cb-9e87-6f9399b4afbe
+name: Cassie Blausey
+given_name: Cassie
+family_name: Blausey
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '29'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

@@ -1,0 +1,13 @@
+id: ocd-person/147a92fd-6fc5-4ddd-8a32-ae3f10053d9f
+name: Darrell Billings
+given_name: Darrell
+family_name: Billings
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '91'
+sources:
+- url: https://vrsws.sos.ky.gov/liveresults/Statewide

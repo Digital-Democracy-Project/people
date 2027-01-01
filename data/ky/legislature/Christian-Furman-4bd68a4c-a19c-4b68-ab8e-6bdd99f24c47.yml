@@ -1,0 +1,13 @@
+id: ocd-person/4bd68a4c-a19c-4b68-ab8e-6bdd99f24c47
+name: Christian Furman
+given_name: Christian
+family_name: Furman
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '6'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

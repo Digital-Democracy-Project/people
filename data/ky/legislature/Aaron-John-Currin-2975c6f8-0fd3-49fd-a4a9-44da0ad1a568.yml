@@ -1,0 +1,13 @@
+id: ocd-person/2975c6f8-0fd3-49fd-a4a9-44da0ad1a568
+name: Aaron John Currin
+given_name: Aaron John
+family_name: Currin
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '65'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx

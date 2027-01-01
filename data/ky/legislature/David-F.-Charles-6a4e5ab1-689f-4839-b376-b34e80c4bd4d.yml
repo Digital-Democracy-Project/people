@@ -1,0 +1,13 @@
+id: ocd-person/6a4e5ab1-689f-4839-b376-b34e80c4bd4d
+name: David F. Charles
+given_name: David F.
+family_name: Charles
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-01
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ky/government
+  district: '74'
+sources:
+- url: https://elect.ky.gov/results/2020-2029/Pages/2026General-Recap-Sheets.aspx
