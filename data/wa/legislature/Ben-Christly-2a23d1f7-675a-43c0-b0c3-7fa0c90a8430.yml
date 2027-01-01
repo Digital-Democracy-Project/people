@@ -1,0 +1,13 @@
+id: ocd-person/2a23d1f7-675a-43c0-b0c3-7fa0c90a8430
+name: Ben Christly
+given_name: Ben
+family_name: Christly
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '17'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf

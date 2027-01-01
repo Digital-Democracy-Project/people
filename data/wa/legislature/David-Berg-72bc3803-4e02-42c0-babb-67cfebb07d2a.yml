@@ -1,0 +1,13 @@
+id: ocd-person/72bc3803-4e02-42c0-babb-67cfebb07d2a
+name: David Berg
+given_name: David
+family_name: Berg
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '25'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103

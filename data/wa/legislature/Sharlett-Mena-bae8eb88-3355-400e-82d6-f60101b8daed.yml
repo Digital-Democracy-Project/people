@@ -8,10 +8,15 @@ image: https://leg.wa.gov/memberphoto/27494.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-11
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '29'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:wa/government
   district: '29'
+  end_date: 2027-01-10
 offices:
 - classification: capitol
   address: Room 319, John L. O'Brien Building P.O. Box 40600, Olympia, WA 98504

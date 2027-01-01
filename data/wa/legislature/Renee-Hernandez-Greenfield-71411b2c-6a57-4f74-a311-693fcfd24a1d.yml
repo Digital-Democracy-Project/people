@@ -1,0 +1,13 @@
+id: ocd-person/71411b2c-6a57-4f74-a311-693fcfd24a1d
+name: Renee Hernandez Greenfield
+given_name: Renee
+family_name: Hernandez Greenfield
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '26'
+sources:
+- url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf

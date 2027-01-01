@@ -1,0 +1,13 @@
+id: ocd-person/628c46a1-dc56-4346-b1f2-a894d0592d00
+name: Jenn Marie Strickling
+given_name: Jenn
+family_name: Strickling
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:wa/government
+  district: '25'
+sources:
+- url: https://results.votewa.gov/results/public/washington/elections/20261103
