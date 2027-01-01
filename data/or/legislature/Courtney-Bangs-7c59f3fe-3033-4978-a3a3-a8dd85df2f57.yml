@@ -1,0 +1,13 @@
+id: ocd-person/7c59f3fe-3033-4978-a3a3-a8dd85df2f57
+name: Courtney Bangs
+given_name: Courtney
+family_name: Bangs
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '16'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY

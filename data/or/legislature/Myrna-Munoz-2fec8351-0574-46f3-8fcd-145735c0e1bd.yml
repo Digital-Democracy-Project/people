@@ -1,0 +1,13 @@
+id: ocd-person/2fec8351-0574-46f3-8fcd-145735c0e1bd
+name: Myrna Munoz
+given_name: Myrna
+family_name: Munoz
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '15'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY

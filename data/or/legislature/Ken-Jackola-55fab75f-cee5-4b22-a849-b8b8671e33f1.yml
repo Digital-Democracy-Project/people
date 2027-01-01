@@ -1,0 +1,13 @@
+id: ocd-person/55fab75f-cee5-4b22-a849-b8b8671e33f1
+name: Ken Jackola
+given_name: Ken
+family_name: Jackola
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '11'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY

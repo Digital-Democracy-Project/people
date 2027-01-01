@@ -8,10 +8,15 @@ image: https://s3.amazonaws.com/ballotpedia-api/storage/uploads/thumbs/200/300/c
 party:
 - name: Republican
 roles:
+- start_date: '2027-01-11'
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '26'
 - start_date: 2023-01-09
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:or/government
   district: '52'
+  end_date: '2027-01-10'
 - start_date: 2017-01-09
   end_date: 2019-01-13
   type: lower
@@ -38,3 +43,4 @@ sources:
 - url: https://en.wikipedia.org/wiki/Jeff_Helfrich
 - url: https://www.linkedin.com/in/jeff-helfrich-0408ab201
 - url: https://www.oregonlegislature.gov/helfrich
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY

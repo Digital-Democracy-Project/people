@@ -12,6 +12,7 @@ roles:
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:or/government
   district: '27'
+  end_date: '2027-01-10'
 - start_date: 2015-01-12
   end_date: 2023-01-08
   type: lower

@@ -1,0 +1,13 @@
+id: ocd-person/c8a081e6-979f-4ff4-8dac-f891ac19a124
+name: Amanda Staehely
+given_name: Amanda
+family_name: Staehely
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '18'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY

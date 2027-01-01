@@ -1,0 +1,13 @@
+id: ocd-person/bd543993-962d-4773-b3ed-35f1f2484e90
+name: Hank Sanders
+given_name: Hank
+family_name: Sanders
+party:
+- name: Democratic
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '52'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY

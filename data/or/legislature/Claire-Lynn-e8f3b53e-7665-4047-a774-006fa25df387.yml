@@ -1,0 +1,13 @@
+id: ocd-person/e8f3b53e-7665-4047-a774-006fa25df387
+name: Claire Lynn
+given_name: Claire
+family_name: Lynn
+party:
+- name: Republican
+roles:
+- start_date: '2027-01-11'
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:or/government
+  district: '9'
+sources:
+- url: https://results.oregonvotes.gov/resultsSW.aspx?type=HOUSE&map=CTY
