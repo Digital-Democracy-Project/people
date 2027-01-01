@@ -8,7 +8,12 @@ image: https://mgaleg.maryland.gov/2025RS/images/pasteur01.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 11A
 - start_date: 2023-01-11
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: 11A

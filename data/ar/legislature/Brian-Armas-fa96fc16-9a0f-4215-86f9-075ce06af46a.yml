@@ -1,0 +1,21 @@
+id: ocd-person/fa96fc16-9a0f-4215-86f9-075ce06af46a
+name: Brian Armas
+given_name: Brian
+family_name: Armas
+email: Rep-Elect-Brian.Armas@arkansashouse.org
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-11
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ar/government
+  district: '8'
+links:
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=B.+Armas&ddBienniumSession=2027%2F2027R
+other_names:
+- name: Brian D. Armas
+sources:
+- url: https://arkleg.state.ar.us/Legislators/List
+  note: Arkansas Legislature member list, Representative-Elect, district 8
+- url: https://arkleg.state.ar.us/Legislators/Detail?member=B.+Armas&ddBienniumSession=2027%2F2027R
+  note: Arkansas Legislature member page, Representative-Elect Brian D. Armas (R), district 8, 2027 Regular Session (seat starts 2027-01-11)

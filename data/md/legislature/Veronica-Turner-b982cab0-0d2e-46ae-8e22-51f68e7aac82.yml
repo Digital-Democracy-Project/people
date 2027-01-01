@@ -9,7 +9,12 @@ image: http://mgaleg.maryland.gov/2019RS/images/turner01.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '26'
 - start_date: 2019-01-09
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '26'

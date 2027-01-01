@@ -1,0 +1,15 @@
+id: ocd-person/e321a93d-b6ab-4a4d-adc2-7a6a24352301
+name: Christina Hernandez
+given_name: Christina
+family_name: Hernandez
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '5'
+other_names:
+- name: CJ Hernandez
+sources:
+- url: https://electionresults.utah.gov/results/public/Utah/elections/General11032026

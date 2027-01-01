@@ -1,0 +1,13 @@
+id: ocd-person/dc847654-f0bb-46e9-b81e-87e5ebaa7be9
+name: Derek J. Howell
+given_name: Derek J.
+family_name: Howell
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 35B
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

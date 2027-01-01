@@ -1,0 +1,13 @@
+id: ocd-person/7df4c9ed-7e09-4b59-8d52-b236f31ae5b0
+name: Jerry Donald
+given_name: Jerry
+family_name: Donald
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '4'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

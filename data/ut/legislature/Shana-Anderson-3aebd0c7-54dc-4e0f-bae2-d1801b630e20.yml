@@ -1,0 +1,13 @@
+id: ocd-person/3aebd0c7-54dc-4e0f-bae2-d1801b630e20
+name: Shana Anderson
+given_name: Shana
+family_name: Anderson
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-01
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:ut/government
+  district: '19'
+sources:
+- url: https://electionresults.utah.gov/results/public/Utah/elections/General11032026

@@ -1,0 +1,13 @@
+id: ocd-person/6ef20417-1c33-462e-b6b2-ab2fb872f24f
+name: Keenon James
+given_name: Keenon
+family_name: James
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '23'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

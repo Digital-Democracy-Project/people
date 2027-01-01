@@ -9,7 +9,12 @@ image: http://mgaleg.maryland.gov/2019RS/images/forbes01.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: 43B
 - start_date: 2023-01-11
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: 43B

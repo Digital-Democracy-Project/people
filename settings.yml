@@ -1,11 +1,5 @@
 ar:
   vacancies:
-  - chamber: lower
-    district: '8'
-    vacant_until: 2027-02-03
-  - chamber: upper
-    district: '1'
-    vacant_until: 2027-02-03
   - chamber: upper
     district: '18'
     vacant_until: 2027-01-05
@@ -99,6 +93,9 @@ ms:
     district: '77'
     vacant_until: 2027-01-05
   - chamber: upper
+    district: '33'
+    vacant_until: 2027-04-06
+  - chamber: upper
     district: '34'
     vacant_until: 2027-03-10
 nv:
@@ -116,7 +113,10 @@ nd:
 nh:
   vacancies: []
 nm:
-  vacancies: []
+  vacancies:
+  - chamber: lower
+    district: '64'
+    vacant_until: 2027-01-01
 oh:
   vacancies:
   - chamber: upper
@@ -138,11 +138,6 @@ tx:
   - chamber: lower
     district: '96'
     vacant_until: 2027-01-12
-ut:
-  vacancies:
-  - chamber: lower
-    district: '16'
-    vacant_until: 2027-01-01
 us:
   vacancies:
   - chamber: lower

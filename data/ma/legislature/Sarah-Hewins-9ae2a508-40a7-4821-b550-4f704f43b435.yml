@@ -1,0 +1,15 @@
+id: ocd-person/9ae2a508-40a7-4821-b550-4f704f43b435
+name: Sarah Hewins
+given_name: Sarah
+family_name: Hewins
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 2nd Plymouth
+other_names:
+- name: Sarah G. Hewins
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

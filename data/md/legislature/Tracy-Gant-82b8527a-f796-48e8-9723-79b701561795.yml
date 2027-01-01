@@ -1,0 +1,13 @@
+id: ocd-person/82b8527a-f796-48e8-9723-79b701561795
+name: Tracy Gant
+given_name: Tracy
+family_name: Gant
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '22'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_6.html

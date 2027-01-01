@@ -1,0 +1,15 @@
+id: ocd-person/1ccae279-dffb-486e-a649-32786a720427
+name: Celina Reyes
+given_name: Celina
+family_name: Reyes
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 16th Essex
+other_names:
+- name: Celina A. Reyes
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

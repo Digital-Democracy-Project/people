@@ -9,7 +9,12 @@ image: https://bosepublicaffairs.com/wp-content/uploads/2020/12/solomon-768x959.
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '18'
 - start_date: 2019-01-09
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '18'

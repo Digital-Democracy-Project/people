@@ -1,0 +1,15 @@
+id: ocd-person/6ec4737d-b813-44b4-9f65-06b8f8a3da92
+name: Jesse St. Gelais
+given_name: Jesse
+family_name: St. Gelais
+party:
+- name: Republican
+roles:
+- start_date: 2027-01-06
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ma/government
+  district: 8th Bristol
+other_names:
+- name: Jesse W. St. Gelais
+sources:
+- url: https://electionstats.state.ma.us/elections/search/date:2026-11-03

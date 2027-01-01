@@ -1,0 +1,13 @@
+id: ocd-person/5a99df2e-dbf5-45d0-8743-730e4d60c61a
+name: Lara Westdorp
+given_name: Lara
+family_name: Westdorp
+party:
+- name: Democratic
+roles:
+- start_date: 2027-01-13
+  type: upper
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '4'
+sources:
+- url: https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_5.html

@@ -9,7 +9,12 @@ image: http://msa.maryland.gov/msa/mdmanual/06hse/images/1198-1-07944b.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-13
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:md/government
+  district: '46'
 - start_date: 2017-01-10
+  end_date: 2027-01-12
   type: lower
   jurisdiction: ocd-jurisdiction/country:us/state:md/government
   district: '46'
