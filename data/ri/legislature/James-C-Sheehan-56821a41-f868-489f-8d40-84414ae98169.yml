@@ -8,6 +8,10 @@ image: http://www.rilin.state.ri.us/Senators/Pictures/sheehan.jpg
 party:
 - name: Democratic
 roles:
+- start_date: 2027-01-05
+  type: lower
+  jurisdiction: ocd-jurisdiction/country:us/state:ri/government
+  district: '31'
 - end_date: '2020-12-31'
   type: upper
   jurisdiction: ocd-jurisdiction/country:us/state:ri/government
@@ -20,6 +24,8 @@ other_identifiers:
 sources:
 - url: http://webserver.rilin.state.ri.us/Email/SenEmailListDistrict.asp
 - url: http://www.rilin.state.ri.us/senators/Sheehan/
+- url: https://electionresults.ri.gov/results/public/RhodeIsland/elections/2026StatewideGeneralElection
+  note: Official 2026 general election results, read 2026-12-04
 extras:
   name_first: James
   name_last: Sheehan
