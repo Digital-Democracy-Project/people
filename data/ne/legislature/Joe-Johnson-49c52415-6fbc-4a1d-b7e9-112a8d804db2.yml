@@ -1,0 +1,18 @@
+id: ocd-person/49c52415-6fbc-4a1d-b7e9-112a8d804db2
+name: Joe Johnson
+given_name: Joe
+family_name: Johnson
+party:
+- name: Nonpartisan
+roles:
+- start_date: 2027-01-06
+  type: legislature
+  jurisdiction: ocd-jurisdiction/country:us/state:ne/government
+  district: '41'
+sources:
+- url: https://electionresults.nebraska.gov/resultsSW.aspx
+  note: Nebraska Secretary of State official results page, General Election 2026-11-03, Legislative District 41 - Joe Johnson 7,600, Jeremy Heneger 4,407 (page is not race-specific by URL; open it and pick LD 41)
+- url: https://sos.nebraska.gov/sites/default/files/doc/news-releases/Elections%20for%20LD%2041%20and%20Board%20of%20Regents%20District%204%20to%20appear%20on%202026%20primary%20and%20general%20election%20ballots.pdf
+  note: Secretary of State news release 2026-01-16; appointee Meyer serves until 2027-01-05, elected candidate takes office for the rest of the term
+- url: https://www.centralnebraskatoday.com/2026/11/04/joe-johnson-elected-to-two-year-term-to-district-41-in-nebraska-legislature/
+  note: news report of the same result
